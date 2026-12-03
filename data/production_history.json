@@ -31439,6 +31439,4490 @@
         ],
         "visual_theme": "soft morning light, minimalist interior, calm atmosphere, neutral tones"
       }
+    },
+    {
+      "attempt_count": 1,
+      "created_at": "2026-12-03T15:05:30.649275+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q20-14-acc24b64-report.json",
+      "run_id": "2026-12-03-q20-14-acc24b64",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:14",
+          "verse_key": "20:14"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q20-14",
+      "updated_at": "2026-12-03T15:07:58.779729+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 16.135,
+          "topic": {
+            "facts": 0,
+            "id": "q20-14",
+            "question": "لماذا ربط الله الصلاة بذكره «لذكري»؟"
+          },
+          "verses": [
+            {
+              "label": "20:14",
+              "seconds": 16.135,
+              "text": "إِنَّنِىٓ أَنَا ٱللَّهُ لَآ إِلَـٰهَ إِلَّآ أَنَا۠ فَٱعْبُدْنِى وَأَقِمِ ٱلصَّلَوٰةَ لِذِكْرِىٓ",
+              "words": 11
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q20-14",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 2,
+      "created_at": "2026-12-03T15:07:58.873717+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q20-14-926b8d84-report.json",
+      "run_id": "2026-12-03-q20-14-926b8d84",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:14",
+          "verse_key": "20:14"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q20-14",
+      "updated_at": "2026-12-03T15:08:57.377642+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 16.135,
+          "topic": {
+            "facts": 0,
+            "id": "q20-14",
+            "question": "لماذا ربط الله الصلاة بذكره «لذكري»؟"
+          },
+          "verses": [
+            {
+              "label": "20:14",
+              "seconds": 16.135,
+              "text": "إِنَّنِىٓ أَنَا ٱللَّهُ لَآ إِلَـٰهَ إِلَّآ أَنَا۠ فَٱعْبُدْنِى وَأَقِمِ ٱلصَّلَوٰةَ لِذِكْرِىٓ",
+              "words": 11
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q20-14",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 3,
+      "created_at": "2026-12-03T15:08:57.465861+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q20-14-70eee1d3-report.json",
+      "run_id": "2026-12-03-q20-14-70eee1d3",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:14",
+          "verse_key": "20:14"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q20-14",
+      "updated_at": "2026-12-03T15:11:50.517036+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 16.135,
+          "topic": {
+            "facts": 0,
+            "id": "q20-14",
+            "question": "لماذا ربط الله الصلاة بذكره «لذكري»؟"
+          },
+          "verses": [
+            {
+              "label": "20:14",
+              "seconds": 16.135,
+              "text": "إِنَّنِىٓ أَنَا ٱللَّهُ لَآ إِلَـٰهَ إِلَّآ أَنَا۠ فَٱعْبُدْنِى وَأَقِمِ ٱلصَّلَوٰةَ لِذِكْرِىٓ",
+              "words": 11
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q20-14",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 4,
+      "created_at": "2026-12-03T15:11:50.638174+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q20-14-64a1cc28-report.json",
+      "run_id": "2026-12-03-q20-14-64a1cc28",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:14",
+          "verse_key": "20:14"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q20-14",
+      "updated_at": "2026-12-03T15:12:57.906313+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 16.135,
+          "topic": {
+            "facts": 0,
+            "id": "q20-14",
+            "question": "لماذا ربط الله الصلاة بذكره «لذكري»؟"
+          },
+          "verses": [
+            {
+              "label": "20:14",
+              "seconds": 16.135,
+              "text": "إِنَّنِىٓ أَنَا ٱللَّهُ لَآ إِلَـٰهَ إِلَّآ أَنَا۠ فَٱعْبُدْنِى وَأَقِمِ ٱلصَّلَوٰةَ لِذِكْرِىٓ",
+              "words": 11
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q20-14",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 5,
+      "created_at": "2026-12-03T15:12:57.996241+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q20-14-d9ff7761-report.json",
+      "run_id": "2026-12-03-q20-14-d9ff7761",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:14",
+          "verse_key": "20:14"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q20-14",
+      "updated_at": "2026-12-03T15:14:03.114245+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 16.135,
+          "topic": {
+            "facts": 0,
+            "id": "q20-14",
+            "question": "لماذا ربط الله الصلاة بذكره «لذكري»؟"
+          },
+          "verses": [
+            {
+              "label": "20:14",
+              "seconds": 16.135,
+              "text": "إِنَّنِىٓ أَنَا ٱللَّهُ لَآ إِلَـٰهَ إِلَّآ أَنَا۠ فَٱعْبُدْنِى وَأَقِمِ ٱلصَّلَوٰةَ لِذِكْرِىٓ",
+              "words": 11
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q20-14",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 1,
+      "created_at": "2026-12-03T15:14:03.204610+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q20-46-0cf359af-report.json",
+      "run_id": "2026-12-03-q20-46-0cf359af",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:46",
+          "verse_key": "20:46"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q20-46",
+      "updated_at": "2026-12-03T15:15:18.505952+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 9.985,
+          "topic": {
+            "facts": 0,
+            "id": "q20-46",
+            "question": "كيف طمأن الله موسى وهارون؟"
+          },
+          "verses": [
+            {
+              "label": "20:46",
+              "seconds": 9.985,
+              "text": "قَالَ لَا تَخَافَآ ۖ إِنَّنِى مَعَكُمَآ أَسْمَعُ وَأَرَىٰ",
+              "words": 7
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q20-46",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 2,
+      "created_at": "2026-12-03T15:15:18.595839+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q20-46-042ab4ea-report.json",
+      "run_id": "2026-12-03-q20-46-042ab4ea",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:46",
+          "verse_key": "20:46"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q20-46",
+      "updated_at": "2026-12-03T15:16:16.772621+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 9.985,
+          "topic": {
+            "facts": 0,
+            "id": "q20-46",
+            "question": "كيف طمأن الله موسى وهارون؟"
+          },
+          "verses": [
+            {
+              "label": "20:46",
+              "seconds": 9.985,
+              "text": "قَالَ لَا تَخَافَآ ۖ إِنَّنِى مَعَكُمَآ أَسْمَعُ وَأَرَىٰ",
+              "words": 7
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q20-46",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 3,
+      "created_at": "2026-12-03T15:16:16.898996+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q20-46-9a0da4b0-report.json",
+      "run_id": "2026-12-03-q20-46-9a0da4b0",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:46",
+          "verse_key": "20:46"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q20-46",
+      "updated_at": "2026-12-03T15:17:27.625016+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 9.985,
+          "topic": {
+            "facts": 0,
+            "id": "q20-46",
+            "question": "كيف طمأن الله موسى وهارون؟"
+          },
+          "verses": [
+            {
+              "label": "20:46",
+              "seconds": 9.985,
+              "text": "قَالَ لَا تَخَافَآ ۖ إِنَّنِى مَعَكُمَآ أَسْمَعُ وَأَرَىٰ",
+              "words": 7
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q20-46",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 4,
+      "created_at": "2026-12-03T15:17:27.716645+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q20-46-3a58505f-report.json",
+      "run_id": "2026-12-03-q20-46-3a58505f",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:46",
+          "verse_key": "20:46"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q20-46",
+      "updated_at": "2026-12-03T15:18:25.775236+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 9.985,
+          "topic": {
+            "facts": 0,
+            "id": "q20-46",
+            "question": "كيف طمأن الله موسى وهارون؟"
+          },
+          "verses": [
+            {
+              "label": "20:46",
+              "seconds": 9.985,
+              "text": "قَالَ لَا تَخَافَآ ۖ إِنَّنِى مَعَكُمَآ أَسْمَعُ وَأَرَىٰ",
+              "words": 7
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q20-46",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 5,
+      "created_at": "2026-12-03T15:18:25.865608+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q20-46-1fa7e0f8-report.json",
+      "run_id": "2026-12-03-q20-46-1fa7e0f8",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:46",
+          "verse_key": "20:46"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q20-46",
+      "updated_at": "2026-12-03T15:19:27.449079+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 9.985,
+          "topic": {
+            "facts": 0,
+            "id": "q20-46",
+            "question": "كيف طمأن الله موسى وهارون؟"
+          },
+          "verses": [
+            {
+              "label": "20:46",
+              "seconds": 9.985,
+              "text": "قَالَ لَا تَخَافَآ ۖ إِنَّنِى مَعَكُمَآ أَسْمَعُ وَأَرَىٰ",
+              "words": 7
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q20-46",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 1,
+      "created_at": "2026-12-03T15:19:27.542660+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q20-114-395b6b8a-report.json",
+      "run_id": "2026-12-03-q20-114-395b6b8a",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:114",
+          "verse_key": "20:114"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q20-114",
+      "updated_at": "2026-12-03T15:20:27.653745+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 18.255,
+          "topic": {
+            "facts": 0,
+            "id": "q20-114",
+            "question": "لماذا أمر الله نبيه أن يقول «رب زدني علمًا»؟"
+          },
+          "verses": [
+            {
+              "label": "20:114",
+              "seconds": 18.255,
+              "text": "فَتَعَـٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًا",
+              "words": 17
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q20-114",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 2,
+      "created_at": "2026-12-03T15:20:27.744778+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q20-114-ed048990-report.json",
+      "run_id": "2026-12-03-q20-114-ed048990",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:114",
+          "verse_key": "20:114"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q20-114",
+      "updated_at": "2026-12-03T15:21:40.680654+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 18.255,
+          "topic": {
+            "facts": 0,
+            "id": "q20-114",
+            "question": "لماذا أمر الله نبيه أن يقول «رب زدني علمًا»؟"
+          },
+          "verses": [
+            {
+              "label": "20:114",
+              "seconds": 18.255,
+              "text": "فَتَعَـٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًا",
+              "words": 17
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q20-114",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 3,
+      "created_at": "2026-12-03T15:21:40.771767+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q20-114-c939baec-report.json",
+      "run_id": "2026-12-03-q20-114-c939baec",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:114",
+          "verse_key": "20:114"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q20-114",
+      "updated_at": "2026-12-03T15:22:51.689079+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 18.255,
+          "topic": {
+            "facts": 0,
+            "id": "q20-114",
+            "question": "لماذا أمر الله نبيه أن يقول «رب زدني علمًا»؟"
+          },
+          "verses": [
+            {
+              "label": "20:114",
+              "seconds": 18.255,
+              "text": "فَتَعَـٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًا",
+              "words": 17
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q20-114",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 4,
+      "created_at": "2026-12-03T15:22:51.781211+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q20-114-7abbb577-report.json",
+      "run_id": "2026-12-03-q20-114-7abbb577",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:114",
+          "verse_key": "20:114"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q20-114",
+      "updated_at": "2026-12-03T15:25:10.865203+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 18.255,
+          "topic": {
+            "facts": 0,
+            "id": "q20-114",
+            "question": "لماذا أمر الله نبيه أن يقول «رب زدني علمًا»؟"
+          },
+          "verses": [
+            {
+              "label": "20:114",
+              "seconds": 18.255,
+              "text": "فَتَعَـٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًا",
+              "words": 17
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q20-114",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 5,
+      "created_at": "2026-12-03T15:25:10.957930+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q20-114-e390532e-report.json",
+      "run_id": "2026-12-03-q20-114-e390532e",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:114",
+          "verse_key": "20:114"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q20-114",
+      "updated_at": "2026-12-03T15:26:13.611312+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 18.255,
+          "topic": {
+            "facts": 0,
+            "id": "q20-114",
+            "question": "لماذا أمر الله نبيه أن يقول «رب زدني علمًا»؟"
+          },
+          "verses": [
+            {
+              "label": "20:114",
+              "seconds": 18.255,
+              "text": "فَتَعَـٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًا",
+              "words": 17
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q20-114",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 1,
+      "created_at": "2026-12-03T15:26:13.703753+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q20-132-db4d17dd-report.json",
+      "run_id": "2026-12-03-q20-132-db4d17dd",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:132",
+          "verse_key": "20:132"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q20-132",
+      "updated_at": "2026-12-03T15:27:24.138564+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 13.365,
+          "topic": {
+            "facts": 0,
+            "id": "q20-132",
+            "question": "لماذا قرن الله أمر الأهل بالصلاة بالاصطبار عليها؟"
+          },
+          "verses": [
+            {
+              "label": "20:132",
+              "seconds": 13.365,
+              "text": "وَأْمُرْ أَهْلَكَ بِٱلصَّلَوٰةِ وَٱصْطَبِرْ عَلَيْهَا ۖ لَا نَسْـَٔلُكَ رِزْقًا ۖ نَّحْنُ نَرْزُقُكَ ۗ وَٱلْعَـٰقِبَةُ لِلتَّقْوَىٰ",
+              "words": 12
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q20-132",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 2,
+      "created_at": "2026-12-03T15:27:24.229745+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q20-132-88f6d893-report.json",
+      "run_id": "2026-12-03-q20-132-88f6d893",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:132",
+          "verse_key": "20:132"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q20-132",
+      "updated_at": "2026-12-03T15:28:26.180527+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 13.365,
+          "topic": {
+            "facts": 0,
+            "id": "q20-132",
+            "question": "لماذا قرن الله أمر الأهل بالصلاة بالاصطبار عليها؟"
+          },
+          "verses": [
+            {
+              "label": "20:132",
+              "seconds": 13.365,
+              "text": "وَأْمُرْ أَهْلَكَ بِٱلصَّلَوٰةِ وَٱصْطَبِرْ عَلَيْهَا ۖ لَا نَسْـَٔلُكَ رِزْقًا ۖ نَّحْنُ نَرْزُقُكَ ۗ وَٱلْعَـٰقِبَةُ لِلتَّقْوَىٰ",
+              "words": 12
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q20-132",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 3,
+      "created_at": "2026-12-03T15:28:26.308331+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q20-132-18257bc7-report.json",
+      "run_id": "2026-12-03-q20-132-18257bc7",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:132",
+          "verse_key": "20:132"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q20-132",
+      "updated_at": "2026-12-03T15:29:25.445775+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 13.365,
+          "topic": {
+            "facts": 0,
+            "id": "q20-132",
+            "question": "لماذا قرن الله أمر الأهل بالصلاة بالاصطبار عليها؟"
+          },
+          "verses": [
+            {
+              "label": "20:132",
+              "seconds": 13.365,
+              "text": "وَأْمُرْ أَهْلَكَ بِٱلصَّلَوٰةِ وَٱصْطَبِرْ عَلَيْهَا ۖ لَا نَسْـَٔلُكَ رِزْقًا ۖ نَّحْنُ نَرْزُقُكَ ۗ وَٱلْعَـٰقِبَةُ لِلتَّقْوَىٰ",
+              "words": 12
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q20-132",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 4,
+      "created_at": "2026-12-03T15:29:25.537552+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q20-132-91fcf5bf-report.json",
+      "run_id": "2026-12-03-q20-132-91fcf5bf",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:132",
+          "verse_key": "20:132"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q20-132",
+      "updated_at": "2026-12-03T15:31:16.287379+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 13.365,
+          "topic": {
+            "facts": 0,
+            "id": "q20-132",
+            "question": "لماذا قرن الله أمر الأهل بالصلاة بالاصطبار عليها؟"
+          },
+          "verses": [
+            {
+              "label": "20:132",
+              "seconds": 13.365,
+              "text": "وَأْمُرْ أَهْلَكَ بِٱلصَّلَوٰةِ وَٱصْطَبِرْ عَلَيْهَا ۖ لَا نَسْـَٔلُكَ رِزْقًا ۖ نَّحْنُ نَرْزُقُكَ ۗ وَٱلْعَـٰقِبَةُ لِلتَّقْوَىٰ",
+              "words": 12
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q20-132",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 5,
+      "created_at": "2026-12-03T15:31:16.379612+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=504, status=DEADLINE_EXCEEDED: Deadline expired before operation could complete.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q20-132-271d3336-report.json",
+      "run_id": "2026-12-03-q20-132-271d3336",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:132",
+          "verse_key": "20:132"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q20-132",
+      "updated_at": "2026-12-03T15:34:05.786920+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 13.365,
+          "topic": {
+            "facts": 0,
+            "id": "q20-132",
+            "question": "لماذا قرن الله أمر الأهل بالصلاة بالاصطبار عليها؟"
+          },
+          "verses": [
+            {
+              "label": "20:132",
+              "seconds": 13.365,
+              "text": "وَأْمُرْ أَهْلَكَ بِٱلصَّلَوٰةِ وَٱصْطَبِرْ عَلَيْهَا ۖ لَا نَسْـَٔلُكَ رِزْقًا ۖ نَّحْنُ نَرْزُقُكَ ۗ وَٱلْعَـٰقِبَةُ لِلتَّقْوَىٰ",
+              "words": 12
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q20-132",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 1,
+      "created_at": "2026-12-03T15:34:05.881046+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q21-30-a94e0b3e-report.json",
+      "run_id": "2026-12-03-q21-30-a94e0b3e",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:30",
+          "verse_key": "21:30"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q21-30",
+      "updated_at": "2026-12-03T15:35:08.586523+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 23.125,
+          "topic": {
+            "facts": 0,
+            "id": "q21-30",
+            "question": "ماذا تعني «كانتا رتقًا ففتقناهما»؟"
+          },
+          "verses": [
+            {
+              "label": "21:30",
+              "seconds": 23.125,
+              "text": "أَوَلَمْ يَرَ ٱلَّذِينَ كَفَرُوٓا۟ أَنَّ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ كَانَتَا رَتْقًا فَفَتَقْنَـٰهُمَا ۖ وَجَعَلْنَا مِنَ ٱلْمَآءِ كُلَّ شَىْءٍ حَىٍّ ۖ أَفَلَا يُؤْمِنُونَ",
+              "words": 18
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q21-30",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 2,
+      "created_at": "2026-12-03T15:35:08.681523+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q21-30-b665604c-report.json",
+      "run_id": "2026-12-03-q21-30-b665604c",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:30",
+          "verse_key": "21:30"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q21-30",
+      "updated_at": "2026-12-03T15:36:11.685127+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 23.125,
+          "topic": {
+            "facts": 0,
+            "id": "q21-30",
+            "question": "ماذا تعني «كانتا رتقًا ففتقناهما»؟"
+          },
+          "verses": [
+            {
+              "label": "21:30",
+              "seconds": 23.125,
+              "text": "أَوَلَمْ يَرَ ٱلَّذِينَ كَفَرُوٓا۟ أَنَّ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ كَانَتَا رَتْقًا فَفَتَقْنَـٰهُمَا ۖ وَجَعَلْنَا مِنَ ٱلْمَآءِ كُلَّ شَىْءٍ حَىٍّ ۖ أَفَلَا يُؤْمِنُونَ",
+              "words": 18
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q21-30",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 3,
+      "created_at": "2026-12-03T15:36:11.779986+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q21-30-574a28db-report.json",
+      "run_id": "2026-12-03-q21-30-574a28db",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:30",
+          "verse_key": "21:30"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q21-30",
+      "updated_at": "2026-12-03T15:37:50.132435+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 23.125,
+          "topic": {
+            "facts": 0,
+            "id": "q21-30",
+            "question": "ماذا تعني «كانتا رتقًا ففتقناهما»؟"
+          },
+          "verses": [
+            {
+              "label": "21:30",
+              "seconds": 23.125,
+              "text": "أَوَلَمْ يَرَ ٱلَّذِينَ كَفَرُوٓا۟ أَنَّ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ كَانَتَا رَتْقًا فَفَتَقْنَـٰهُمَا ۖ وَجَعَلْنَا مِنَ ٱلْمَآءِ كُلَّ شَىْءٍ حَىٍّ ۖ أَفَلَا يُؤْمِنُونَ",
+              "words": 18
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q21-30",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 4,
+      "created_at": "2026-12-03T15:37:50.225997+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q21-30-06d502d8-report.json",
+      "run_id": "2026-12-03-q21-30-06d502d8",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:30",
+          "verse_key": "21:30"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q21-30",
+      "updated_at": "2026-12-03T15:38:50.039869+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 23.125,
+          "topic": {
+            "facts": 0,
+            "id": "q21-30",
+            "question": "ماذا تعني «كانتا رتقًا ففتقناهما»؟"
+          },
+          "verses": [
+            {
+              "label": "21:30",
+              "seconds": 23.125,
+              "text": "أَوَلَمْ يَرَ ٱلَّذِينَ كَفَرُوٓا۟ أَنَّ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ كَانَتَا رَتْقًا فَفَتَقْنَـٰهُمَا ۖ وَجَعَلْنَا مِنَ ٱلْمَآءِ كُلَّ شَىْءٍ حَىٍّ ۖ أَفَلَا يُؤْمِنُونَ",
+              "words": 18
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q21-30",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 5,
+      "created_at": "2026-12-03T15:38:50.137842+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q21-30-f9636b77-report.json",
+      "run_id": "2026-12-03-q21-30-f9636b77",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:30",
+          "verse_key": "21:30"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q21-30",
+      "updated_at": "2026-12-03T15:40:12.016830+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 23.125,
+          "topic": {
+            "facts": 0,
+            "id": "q21-30",
+            "question": "ماذا تعني «كانتا رتقًا ففتقناهما»؟"
+          },
+          "verses": [
+            {
+              "label": "21:30",
+              "seconds": 23.125,
+              "text": "أَوَلَمْ يَرَ ٱلَّذِينَ كَفَرُوٓا۟ أَنَّ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ كَانَتَا رَتْقًا فَفَتَقْنَـٰهُمَا ۖ وَجَعَلْنَا مِنَ ٱلْمَآءِ كُلَّ شَىْءٍ حَىٍّ ۖ أَفَلَا يُؤْمِنُونَ",
+              "words": 18
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q21-30",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 1,
+      "created_at": "2026-12-03T15:40:12.112306+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q21-35-03bf33ae-report.json",
+      "run_id": "2026-12-03-q21-35-03bf33ae",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:35",
+          "verse_key": "21:35"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q21-35",
+      "updated_at": "2026-12-03T15:41:11.028432+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 18.395,
+          "topic": {
+            "facts": 0,
+            "id": "q21-35",
+            "question": "لماذا جعل الله الابتلاء «بالشر والخير» فتنة؟"
+          },
+          "verses": [
+            {
+              "label": "21:35",
+              "seconds": 18.395,
+              "text": "كُلُّ نَفْسٍ ذَآئِقَةُ ٱلْمَوْتِ ۗ وَنَبْلُوكُم بِٱلشَّرِّ وَٱلْخَيْرِ فِتْنَةً ۖ وَإِلَيْنَا تُرْجَعُونَ",
+              "words": 10
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q21-35",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 2,
+      "created_at": "2026-12-03T15:41:11.123885+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q21-35-aa331c1f-report.json",
+      "run_id": "2026-12-03-q21-35-aa331c1f",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:35",
+          "verse_key": "21:35"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q21-35",
+      "updated_at": "2026-12-03T15:42:09.277971+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 18.395,
+          "topic": {
+            "facts": 0,
+            "id": "q21-35",
+            "question": "لماذا جعل الله الابتلاء «بالشر والخير» فتنة؟"
+          },
+          "verses": [
+            {
+              "label": "21:35",
+              "seconds": 18.395,
+              "text": "كُلُّ نَفْسٍ ذَآئِقَةُ ٱلْمَوْتِ ۗ وَنَبْلُوكُم بِٱلشَّرِّ وَٱلْخَيْرِ فِتْنَةً ۖ وَإِلَيْنَا تُرْجَعُونَ",
+              "words": 10
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q21-35",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 3,
+      "created_at": "2026-12-03T15:42:09.372748+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q21-35-6137c210-report.json",
+      "run_id": "2026-12-03-q21-35-6137c210",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:35",
+          "verse_key": "21:35"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q21-35",
+      "updated_at": "2026-12-03T15:43:08.604839+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 18.395,
+          "topic": {
+            "facts": 0,
+            "id": "q21-35",
+            "question": "لماذا جعل الله الابتلاء «بالشر والخير» فتنة؟"
+          },
+          "verses": [
+            {
+              "label": "21:35",
+              "seconds": 18.395,
+              "text": "كُلُّ نَفْسٍ ذَآئِقَةُ ٱلْمَوْتِ ۗ وَنَبْلُوكُم بِٱلشَّرِّ وَٱلْخَيْرِ فِتْنَةً ۖ وَإِلَيْنَا تُرْجَعُونَ",
+              "words": 10
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q21-35",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 4,
+      "created_at": "2026-12-03T15:43:08.699449+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q21-35-d6e6f2d3-report.json",
+      "run_id": "2026-12-03-q21-35-d6e6f2d3",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:35",
+          "verse_key": "21:35"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q21-35",
+      "updated_at": "2026-12-03T15:45:14.947236+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 18.395,
+          "topic": {
+            "facts": 0,
+            "id": "q21-35",
+            "question": "لماذا جعل الله الابتلاء «بالشر والخير» فتنة؟"
+          },
+          "verses": [
+            {
+              "label": "21:35",
+              "seconds": 18.395,
+              "text": "كُلُّ نَفْسٍ ذَآئِقَةُ ٱلْمَوْتِ ۗ وَنَبْلُوكُم بِٱلشَّرِّ وَٱلْخَيْرِ فِتْنَةً ۖ وَإِلَيْنَا تُرْجَعُونَ",
+              "words": 10
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q21-35",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 5,
+      "created_at": "2026-12-03T15:45:15.043426+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q21-35-e024d3d2-report.json",
+      "run_id": "2026-12-03-q21-35-e024d3d2",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:35",
+          "verse_key": "21:35"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q21-35",
+      "updated_at": "2026-12-03T15:46:35.471848+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 18.395,
+          "topic": {
+            "facts": 0,
+            "id": "q21-35",
+            "question": "لماذا جعل الله الابتلاء «بالشر والخير» فتنة؟"
+          },
+          "verses": [
+            {
+              "label": "21:35",
+              "seconds": 18.395,
+              "text": "كُلُّ نَفْسٍ ذَآئِقَةُ ٱلْمَوْتِ ۗ وَنَبْلُوكُم بِٱلشَّرِّ وَٱلْخَيْرِ فِتْنَةً ۖ وَإِلَيْنَا تُرْجَعُونَ",
+              "words": 10
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q21-35",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 1,
+      "created_at": "2026-12-03T15:46:35.569533+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q21-107-3abf53dc-report.json",
+      "run_id": "2026-12-03-q21-107-3abf53dc",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:107",
+          "verse_key": "21:107"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q21-107",
+      "updated_at": "2026-12-03T15:48:07.492951+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 8.555,
+          "topic": {
+            "facts": 0,
+            "id": "q21-107",
+            "question": "لماذا وصف الله رسوله بأنه «رحمة للعالمين»؟"
+          },
+          "verses": [
+            {
+              "label": "21:107",
+              "seconds": 8.555,
+              "text": "وَمَآ أَرْسَلْنَـٰكَ إِلَّا رَحْمَةً لِّلْعَـٰلَمِينَ",
+              "words": 5
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q21-107",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 2,
+      "created_at": "2026-12-03T15:48:07.588399+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q21-107-de81e12d-report.json",
+      "run_id": "2026-12-03-q21-107-de81e12d",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:107",
+          "verse_key": "21:107"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q21-107",
+      "updated_at": "2026-12-03T15:49:06.092313+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 8.555,
+          "topic": {
+            "facts": 0,
+            "id": "q21-107",
+            "question": "لماذا وصف الله رسوله بأنه «رحمة للعالمين»؟"
+          },
+          "verses": [
+            {
+              "label": "21:107",
+              "seconds": 8.555,
+              "text": "وَمَآ أَرْسَلْنَـٰكَ إِلَّا رَحْمَةً لِّلْعَـٰلَمِينَ",
+              "words": 5
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q21-107",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 3,
+      "created_at": "2026-12-03T15:49:06.188981+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q21-107-e257a3de-report.json",
+      "run_id": "2026-12-03-q21-107-e257a3de",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:107",
+          "verse_key": "21:107"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q21-107",
+      "updated_at": "2026-12-03T15:50:48.181944+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 8.555,
+          "topic": {
+            "facts": 0,
+            "id": "q21-107",
+            "question": "لماذا وصف الله رسوله بأنه «رحمة للعالمين»؟"
+          },
+          "verses": [
+            {
+              "label": "21:107",
+              "seconds": 8.555,
+              "text": "وَمَآ أَرْسَلْنَـٰكَ إِلَّا رَحْمَةً لِّلْعَـٰلَمِينَ",
+              "words": 5
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q21-107",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 4,
+      "created_at": "2026-12-03T15:50:48.281572+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q21-107-0cb6e61b-report.json",
+      "run_id": "2026-12-03-q21-107-0cb6e61b",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:107",
+          "verse_key": "21:107"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q21-107",
+      "updated_at": "2026-12-03T15:52:48.346868+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 8.555,
+          "topic": {
+            "facts": 0,
+            "id": "q21-107",
+            "question": "لماذا وصف الله رسوله بأنه «رحمة للعالمين»؟"
+          },
+          "verses": [
+            {
+              "label": "21:107",
+              "seconds": 8.555,
+              "text": "وَمَآ أَرْسَلْنَـٰكَ إِلَّا رَحْمَةً لِّلْعَـٰلَمِينَ",
+              "words": 5
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q21-107",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 5,
+      "created_at": "2026-12-03T15:52:48.442178+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q21-107-c727a5ed-report.json",
+      "run_id": "2026-12-03-q21-107-c727a5ed",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:107",
+          "verse_key": "21:107"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q21-107",
+      "updated_at": "2026-12-03T15:55:22.494385+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 8.555,
+          "topic": {
+            "facts": 0,
+            "id": "q21-107",
+            "question": "لماذا وصف الله رسوله بأنه «رحمة للعالمين»؟"
+          },
+          "verses": [
+            {
+              "label": "21:107",
+              "seconds": 8.555,
+              "text": "وَمَآ أَرْسَلْنَـٰكَ إِلَّا رَحْمَةً لِّلْعَـٰلَمِينَ",
+              "words": 5
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q21-107",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 1,
+      "created_at": "2026-12-03T15:55:22.590778+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q21-16-a9d507a0-report.json",
+      "run_id": "2026-12-03-q21-16-a9d507a0",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:16",
+          "verse_key": "21:16"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q21-16",
+      "updated_at": "2026-12-03T15:56:20.770482+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 9.125,
+          "topic": {
+            "facts": 0,
+            "id": "q21-16",
+            "question": "لماذا نفى الله أنه خلق السماء والأرض لعبًا؟"
+          },
+          "verses": [
+            {
+              "label": "21:16",
+              "seconds": 9.125,
+              "text": "وَمَا خَلَقْنَا ٱلسَّمَآءَ وَٱلْأَرْضَ وَمَا بَيْنَهُمَا لَـٰعِبِينَ",
+              "words": 7
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q21-16",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 2,
+      "created_at": "2026-12-03T15:56:20.866583+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q21-16-6989cdb5-report.json",
+      "run_id": "2026-12-03-q21-16-6989cdb5",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:16",
+          "verse_key": "21:16"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q21-16",
+      "updated_at": "2026-12-03T15:58:16.048521+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 9.125,
+          "topic": {
+            "facts": 0,
+            "id": "q21-16",
+            "question": "لماذا نفى الله أنه خلق السماء والأرض لعبًا؟"
+          },
+          "verses": [
+            {
+              "label": "21:16",
+              "seconds": 9.125,
+              "text": "وَمَا خَلَقْنَا ٱلسَّمَآءَ وَٱلْأَرْضَ وَمَا بَيْنَهُمَا لَـٰعِبِينَ",
+              "words": 7
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q21-16",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 3,
+      "created_at": "2026-12-03T15:58:16.146169+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q21-16-248d0565-report.json",
+      "run_id": "2026-12-03-q21-16-248d0565",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:16",
+          "verse_key": "21:16"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q21-16",
+      "updated_at": "2026-12-03T16:01:26.729816+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 9.125,
+          "topic": {
+            "facts": 0,
+            "id": "q21-16",
+            "question": "لماذا نفى الله أنه خلق السماء والأرض لعبًا؟"
+          },
+          "verses": [
+            {
+              "label": "21:16",
+              "seconds": 9.125,
+              "text": "وَمَا خَلَقْنَا ٱلسَّمَآءَ وَٱلْأَرْضَ وَمَا بَيْنَهُمَا لَـٰعِبِينَ",
+              "words": 7
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q21-16",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 4,
+      "created_at": "2026-12-03T16:01:26.824947+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q21-16-2475d52d-report.json",
+      "run_id": "2026-12-03-q21-16-2475d52d",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:16",
+          "verse_key": "21:16"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q21-16",
+      "updated_at": "2026-12-03T16:02:35.990007+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 9.125,
+          "topic": {
+            "facts": 0,
+            "id": "q21-16",
+            "question": "لماذا نفى الله أنه خلق السماء والأرض لعبًا؟"
+          },
+          "verses": [
+            {
+              "label": "21:16",
+              "seconds": 9.125,
+              "text": "وَمَا خَلَقْنَا ٱلسَّمَآءَ وَٱلْأَرْضَ وَمَا بَيْنَهُمَا لَـٰعِبِينَ",
+              "words": 7
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q21-16",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 5,
+      "created_at": "2026-12-03T16:02:36.086011+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q21-16-2cf4045b-report.json",
+      "run_id": "2026-12-03-q21-16-2cf4045b",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:16",
+          "verse_key": "21:16"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q21-16",
+      "updated_at": "2026-12-03T16:03:52.423976+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 9.125,
+          "topic": {
+            "facts": 0,
+            "id": "q21-16",
+            "question": "لماذا نفى الله أنه خلق السماء والأرض لعبًا؟"
+          },
+          "verses": [
+            {
+              "label": "21:16",
+              "seconds": 9.125,
+              "text": "وَمَا خَلَقْنَا ٱلسَّمَآءَ وَٱلْأَرْضَ وَمَا بَيْنَهُمَا لَـٰعِبِينَ",
+              "words": 7
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q21-16",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 1,
+      "created_at": "2026-12-03T16:03:52.520771+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q22-46-68b59e09-report.json",
+      "run_id": "2026-12-03-q22-46-68b59e09",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:46",
+          "verse_key": "22:46"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q22-46",
+      "updated_at": "2026-12-03T16:05:13.801157+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 27.375,
+          "topic": {
+            "facts": 0,
+            "id": "q22-46",
+            "question": "كيف تعمى القلوب ولا تعمى الأبصار؟"
+          },
+          "verses": [
+            {
+              "label": "22:46",
+              "seconds": 27.375,
+              "text": "أَفَلَمْ يَسِيرُوا۟ فِى ٱلْأَرْضِ فَتَكُونَ لَهُمْ قُلُوبٌ يَعْقِلُونَ بِهَآ أَوْ ءَاذَانٌ يَسْمَعُونَ بِهَا ۖ فَإِنَّهَا لَا تَعْمَى ٱلْأَبْصَـٰرُ وَلَـٰكِن تَعْمَى ٱلْقُلُوبُ ٱلَّتِى فِى ٱلصُّدُورِ",
+              "words": 23
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q22-46",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 2,
+      "created_at": "2026-12-03T16:05:13.928462+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q22-46-8fc9e930-report.json",
+      "run_id": "2026-12-03-q22-46-8fc9e930",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:46",
+          "verse_key": "22:46"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q22-46",
+      "updated_at": "2026-12-03T16:06:14.640091+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 27.375,
+          "topic": {
+            "facts": 0,
+            "id": "q22-46",
+            "question": "كيف تعمى القلوب ولا تعمى الأبصار؟"
+          },
+          "verses": [
+            {
+              "label": "22:46",
+              "seconds": 27.375,
+              "text": "أَفَلَمْ يَسِيرُوا۟ فِى ٱلْأَرْضِ فَتَكُونَ لَهُمْ قُلُوبٌ يَعْقِلُونَ بِهَآ أَوْ ءَاذَانٌ يَسْمَعُونَ بِهَا ۖ فَإِنَّهَا لَا تَعْمَى ٱلْأَبْصَـٰرُ وَلَـٰكِن تَعْمَى ٱلْقُلُوبُ ٱلَّتِى فِى ٱلصُّدُورِ",
+              "words": 23
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q22-46",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 3,
+      "created_at": "2026-12-03T16:06:14.736100+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q22-46-59cacf0d-report.json",
+      "run_id": "2026-12-03-q22-46-59cacf0d",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:46",
+          "verse_key": "22:46"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q22-46",
+      "updated_at": "2026-12-03T16:07:17.326945+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 27.375,
+          "topic": {
+            "facts": 0,
+            "id": "q22-46",
+            "question": "كيف تعمى القلوب ولا تعمى الأبصار؟"
+          },
+          "verses": [
+            {
+              "label": "22:46",
+              "seconds": 27.375,
+              "text": "أَفَلَمْ يَسِيرُوا۟ فِى ٱلْأَرْضِ فَتَكُونَ لَهُمْ قُلُوبٌ يَعْقِلُونَ بِهَآ أَوْ ءَاذَانٌ يَسْمَعُونَ بِهَا ۖ فَإِنَّهَا لَا تَعْمَى ٱلْأَبْصَـٰرُ وَلَـٰكِن تَعْمَى ٱلْقُلُوبُ ٱلَّتِى فِى ٱلصُّدُورِ",
+              "words": 23
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q22-46",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 4,
+      "created_at": "2026-12-03T16:07:17.425645+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q22-46-d0d86cbf-report.json",
+      "run_id": "2026-12-03-q22-46-d0d86cbf",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:46",
+          "verse_key": "22:46"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q22-46",
+      "updated_at": "2026-12-03T16:08:19.950553+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 27.375,
+          "topic": {
+            "facts": 0,
+            "id": "q22-46",
+            "question": "كيف تعمى القلوب ولا تعمى الأبصار؟"
+          },
+          "verses": [
+            {
+              "label": "22:46",
+              "seconds": 27.375,
+              "text": "أَفَلَمْ يَسِيرُوا۟ فِى ٱلْأَرْضِ فَتَكُونَ لَهُمْ قُلُوبٌ يَعْقِلُونَ بِهَآ أَوْ ءَاذَانٌ يَسْمَعُونَ بِهَا ۖ فَإِنَّهَا لَا تَعْمَى ٱلْأَبْصَـٰرُ وَلَـٰكِن تَعْمَى ٱلْقُلُوبُ ٱلَّتِى فِى ٱلصُّدُورِ",
+              "words": 23
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q22-46",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 5,
+      "created_at": "2026-12-03T16:08:20.053312+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q22-46-d7b720a6-report.json",
+      "run_id": "2026-12-03-q22-46-d7b720a6",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:46",
+          "verse_key": "22:46"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q22-46",
+      "updated_at": "2026-12-03T16:09:22.664099+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 27.375,
+          "topic": {
+            "facts": 0,
+            "id": "q22-46",
+            "question": "كيف تعمى القلوب ولا تعمى الأبصار؟"
+          },
+          "verses": [
+            {
+              "label": "22:46",
+              "seconds": 27.375,
+              "text": "أَفَلَمْ يَسِيرُوا۟ فِى ٱلْأَرْضِ فَتَكُونَ لَهُمْ قُلُوبٌ يَعْقِلُونَ بِهَآ أَوْ ءَاذَانٌ يَسْمَعُونَ بِهَا ۖ فَإِنَّهَا لَا تَعْمَى ٱلْأَبْصَـٰرُ وَلَـٰكِن تَعْمَى ٱلْقُلُوبُ ٱلَّتِى فِى ٱلصُّدُورِ",
+              "words": 23
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q22-46",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 1,
+      "created_at": "2026-12-03T16:09:22.761160+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q22-37-0c11ff3c-report.json",
+      "run_id": "2026-12-03-q22-37-0c11ff3c",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:37",
+          "verse_key": "22:37"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q22-37",
+      "updated_at": "2026-12-03T16:10:23.082436+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 26.415,
+          "topic": {
+            "facts": 0,
+            "id": "q22-37",
+            "question": "ماذا يصل إلى الله من الأضاحي؟"
+          },
+          "verses": [
+            {
+              "label": "22:37",
+              "seconds": 26.415,
+              "text": "لَن يَنَالَ ٱللَّهَ لُحُومُهَا وَلَا دِمَآؤُهَا وَلَـٰكِن يَنَالُهُ ٱلتَّقْوَىٰ مِنكُمْ ۚ كَذَٰلِكَ سَخَّرَهَا لَكُمْ لِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ ۗ وَبَشِّرِ ٱلْمُحْسِنِينَ",
+              "words": 20
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q22-37",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 2,
+      "created_at": "2026-12-03T16:10:23.179406+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q22-37-9bc3b767-report.json",
+      "run_id": "2026-12-03-q22-37-9bc3b767",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:37",
+          "verse_key": "22:37"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q22-37",
+      "updated_at": "2026-12-03T16:11:22.832172+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 26.415,
+          "topic": {
+            "facts": 0,
+            "id": "q22-37",
+            "question": "ماذا يصل إلى الله من الأضاحي؟"
+          },
+          "verses": [
+            {
+              "label": "22:37",
+              "seconds": 26.415,
+              "text": "لَن يَنَالَ ٱللَّهَ لُحُومُهَا وَلَا دِمَآؤُهَا وَلَـٰكِن يَنَالُهُ ٱلتَّقْوَىٰ مِنكُمْ ۚ كَذَٰلِكَ سَخَّرَهَا لَكُمْ لِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ ۗ وَبَشِّرِ ٱلْمُحْسِنِينَ",
+              "words": 20
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q22-37",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 3,
+      "created_at": "2026-12-03T16:11:22.933405+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q22-37-d8fbcaf6-report.json",
+      "run_id": "2026-12-03-q22-37-d8fbcaf6",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:37",
+          "verse_key": "22:37"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q22-37",
+      "updated_at": "2026-12-03T16:12:24.468900+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 26.415,
+          "topic": {
+            "facts": 0,
+            "id": "q22-37",
+            "question": "ماذا يصل إلى الله من الأضاحي؟"
+          },
+          "verses": [
+            {
+              "label": "22:37",
+              "seconds": 26.415,
+              "text": "لَن يَنَالَ ٱللَّهَ لُحُومُهَا وَلَا دِمَآؤُهَا وَلَـٰكِن يَنَالُهُ ٱلتَّقْوَىٰ مِنكُمْ ۚ كَذَٰلِكَ سَخَّرَهَا لَكُمْ لِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ ۗ وَبَشِّرِ ٱلْمُحْسِنِينَ",
+              "words": 20
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q22-37",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 4,
+      "created_at": "2026-12-03T16:12:24.569762+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q22-37-e1898ec6-report.json",
+      "run_id": "2026-12-03-q22-37-e1898ec6",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:37",
+          "verse_key": "22:37"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q22-37",
+      "updated_at": "2026-12-03T16:14:54.438124+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 26.415,
+          "topic": {
+            "facts": 0,
+            "id": "q22-37",
+            "question": "ماذا يصل إلى الله من الأضاحي؟"
+          },
+          "verses": [
+            {
+              "label": "22:37",
+              "seconds": 26.415,
+              "text": "لَن يَنَالَ ٱللَّهَ لُحُومُهَا وَلَا دِمَآؤُهَا وَلَـٰكِن يَنَالُهُ ٱلتَّقْوَىٰ مِنكُمْ ۚ كَذَٰلِكَ سَخَّرَهَا لَكُمْ لِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ ۗ وَبَشِّرِ ٱلْمُحْسِنِينَ",
+              "words": 20
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q22-37",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 5,
+      "created_at": "2026-12-03T16:14:54.536125+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q22-37-ab8ac20b-report.json",
+      "run_id": "2026-12-03-q22-37-ab8ac20b",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:37",
+          "verse_key": "22:37"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q22-37",
+      "updated_at": "2026-12-03T16:16:21.970811+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 26.415,
+          "topic": {
+            "facts": 0,
+            "id": "q22-37",
+            "question": "ماذا يصل إلى الله من الأضاحي؟"
+          },
+          "verses": [
+            {
+              "label": "22:37",
+              "seconds": 26.415,
+              "text": "لَن يَنَالَ ٱللَّهَ لُحُومُهَا وَلَا دِمَآؤُهَا وَلَـٰكِن يَنَالُهُ ٱلتَّقْوَىٰ مِنكُمْ ۚ كَذَٰلِكَ سَخَّرَهَا لَكُمْ لِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ ۗ وَبَشِّرِ ٱلْمُحْسِنِينَ",
+              "words": 20
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q22-37",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 1,
+      "created_at": "2026-12-03T16:16:22.069174+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q22-32-227cb5c0-report.json",
+      "run_id": "2026-12-03-q22-32-227cb5c0",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:32",
+          "verse_key": "22:32"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q22-32",
+      "updated_at": "2026-12-03T16:17:36.791165+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 13.725,
+          "topic": {
+            "facts": 0,
+            "id": "q22-32",
+            "question": "لماذا جعل الله تعظيم الشعائر من «تقوى القلوب»؟"
+          },
+          "verses": [
+            {
+              "label": "22:32",
+              "seconds": 13.725,
+              "text": "ذَٰلِكَ وَمَن يُعَظِّمْ شَعَـٰٓئِرَ ٱللَّهِ فَإِنَّهَا مِن تَقْوَى ٱلْقُلُوبِ",
+              "words": 9
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q22-32",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 2,
+      "created_at": "2026-12-03T16:17:36.890662+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q22-32-1d0d6394-report.json",
+      "run_id": "2026-12-03-q22-32-1d0d6394",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:32",
+          "verse_key": "22:32"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q22-32",
+      "updated_at": "2026-12-03T16:18:38.317620+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 13.725,
+          "topic": {
+            "facts": 0,
+            "id": "q22-32",
+            "question": "لماذا جعل الله تعظيم الشعائر من «تقوى القلوب»؟"
+          },
+          "verses": [
+            {
+              "label": "22:32",
+              "seconds": 13.725,
+              "text": "ذَٰلِكَ وَمَن يُعَظِّمْ شَعَـٰٓئِرَ ٱللَّهِ فَإِنَّهَا مِن تَقْوَى ٱلْقُلُوبِ",
+              "words": 9
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q22-32",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 3,
+      "created_at": "2026-12-03T16:18:38.456180+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q22-32-ade2812e-report.json",
+      "run_id": "2026-12-03-q22-32-ade2812e",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:32",
+          "verse_key": "22:32"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q22-32",
+      "updated_at": "2026-12-03T16:19:57.569284+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 13.725,
+          "topic": {
+            "facts": 0,
+            "id": "q22-32",
+            "question": "لماذا جعل الله تعظيم الشعائر من «تقوى القلوب»؟"
+          },
+          "verses": [
+            {
+              "label": "22:32",
+              "seconds": 13.725,
+              "text": "ذَٰلِكَ وَمَن يُعَظِّمْ شَعَـٰٓئِرَ ٱللَّهِ فَإِنَّهَا مِن تَقْوَى ٱلْقُلُوبِ",
+              "words": 9
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q22-32",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 4,
+      "created_at": "2026-12-03T16:19:57.668024+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q22-32-36be9995-report.json",
+      "run_id": "2026-12-03-q22-32-36be9995",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:32",
+          "verse_key": "22:32"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q22-32",
+      "updated_at": "2026-12-03T16:20:59.576167+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 13.725,
+          "topic": {
+            "facts": 0,
+            "id": "q22-32",
+            "question": "لماذا جعل الله تعظيم الشعائر من «تقوى القلوب»؟"
+          },
+          "verses": [
+            {
+              "label": "22:32",
+              "seconds": 13.725,
+              "text": "ذَٰلِكَ وَمَن يُعَظِّمْ شَعَـٰٓئِرَ ٱللَّهِ فَإِنَّهَا مِن تَقْوَى ٱلْقُلُوبِ",
+              "words": 9
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q22-32",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 5,
+      "created_at": "2026-12-03T16:20:59.674656+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q22-32-e0920188-report.json",
+      "run_id": "2026-12-03-q22-32-e0920188",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:32",
+          "verse_key": "22:32"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q22-32",
+      "updated_at": "2026-12-03T16:21:59.308691+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 13.725,
+          "topic": {
+            "facts": 0,
+            "id": "q22-32",
+            "question": "لماذا جعل الله تعظيم الشعائر من «تقوى القلوب»؟"
+          },
+          "verses": [
+            {
+              "label": "22:32",
+              "seconds": 13.725,
+              "text": "ذَٰلِكَ وَمَن يُعَظِّمْ شَعَـٰٓئِرَ ٱللَّهِ فَإِنَّهَا مِن تَقْوَى ٱلْقُلُوبِ",
+              "words": 9
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q22-32",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 1,
+      "created_at": "2026-12-03T16:21:59.407122+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q22-41-22ad7ab3-report.json",
+      "run_id": "2026-12-03-q22-41-22ad7ab3",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:41",
+          "verse_key": "22:41"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q22-41",
+      "updated_at": "2026-12-03T16:23:16.274635+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 23.565,
+          "topic": {
+            "facts": 0,
+            "id": "q22-41",
+            "question": "ما صفات من يمكّنهم الله في الأرض؟"
+          },
+          "verses": [
+            {
+              "label": "22:41",
+              "seconds": 23.565,
+              "text": "ٱلَّذِينَ إِن مَّكَّنَّـٰهُمْ فِى ٱلْأَرْضِ أَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ وَأَمَرُوا۟ بِٱلْمَعْرُوفِ وَنَهَوْا۟ عَنِ ٱلْمُنكَرِ ۗ وَلِلَّهِ عَـٰقِبَةُ ٱلْأُمُورِ",
+              "words": 17
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q22-41",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 2,
+      "created_at": "2026-12-03T16:23:16.374046+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q22-41-fda6f978-report.json",
+      "run_id": "2026-12-03-q22-41-fda6f978",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:41",
+          "verse_key": "22:41"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q22-41",
+      "updated_at": "2026-12-03T16:24:25.103352+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 23.565,
+          "topic": {
+            "facts": 0,
+            "id": "q22-41",
+            "question": "ما صفات من يمكّنهم الله في الأرض؟"
+          },
+          "verses": [
+            {
+              "label": "22:41",
+              "seconds": 23.565,
+              "text": "ٱلَّذِينَ إِن مَّكَّنَّـٰهُمْ فِى ٱلْأَرْضِ أَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ وَأَمَرُوا۟ بِٱلْمَعْرُوفِ وَنَهَوْا۟ عَنِ ٱلْمُنكَرِ ۗ وَلِلَّهِ عَـٰقِبَةُ ٱلْأُمُورِ",
+              "words": 17
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q22-41",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 3,
+      "created_at": "2026-12-03T16:24:25.204060+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=504, status=DEADLINE_EXCEEDED: Deadline expired before operation could complete.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q22-41-009d8eaf-report.json",
+      "run_id": "2026-12-03-q22-41-009d8eaf",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:41",
+          "verse_key": "22:41"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q22-41",
+      "updated_at": "2026-12-03T16:27:00.831955+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 23.565,
+          "topic": {
+            "facts": 0,
+            "id": "q22-41",
+            "question": "ما صفات من يمكّنهم الله في الأرض؟"
+          },
+          "verses": [
+            {
+              "label": "22:41",
+              "seconds": 23.565,
+              "text": "ٱلَّذِينَ إِن مَّكَّنَّـٰهُمْ فِى ٱلْأَرْضِ أَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ وَأَمَرُوا۟ بِٱلْمَعْرُوفِ وَنَهَوْا۟ عَنِ ٱلْمُنكَرِ ۗ وَلِلَّهِ عَـٰقِبَةُ ٱلْأُمُورِ",
+              "words": 17
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q22-41",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 4,
+      "created_at": "2026-12-03T16:27:00.931655+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q22-41-b5005717-report.json",
+      "run_id": "2026-12-03-q22-41-b5005717",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:41",
+          "verse_key": "22:41"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q22-41",
+      "updated_at": "2026-12-03T16:27:59.880291+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 23.565,
+          "topic": {
+            "facts": 0,
+            "id": "q22-41",
+            "question": "ما صفات من يمكّنهم الله في الأرض؟"
+          },
+          "verses": [
+            {
+              "label": "22:41",
+              "seconds": 23.565,
+              "text": "ٱلَّذِينَ إِن مَّكَّنَّـٰهُمْ فِى ٱلْأَرْضِ أَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ وَأَمَرُوا۟ بِٱلْمَعْرُوفِ وَنَهَوْا۟ عَنِ ٱلْمُنكَرِ ۗ وَلِلَّهِ عَـٰقِبَةُ ٱلْأُمُورِ",
+              "words": 17
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q22-41",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 5,
+      "created_at": "2026-12-03T16:27:59.979667+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q22-41-424676d0-report.json",
+      "run_id": "2026-12-03-q22-41-424676d0",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:41",
+          "verse_key": "22:41"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q22-41",
+      "updated_at": "2026-12-03T16:29:06.610200+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 23.565,
+          "topic": {
+            "facts": 0,
+            "id": "q22-41",
+            "question": "ما صفات من يمكّنهم الله في الأرض؟"
+          },
+          "verses": [
+            {
+              "label": "22:41",
+              "seconds": 23.565,
+              "text": "ٱلَّذِينَ إِن مَّكَّنَّـٰهُمْ فِى ٱلْأَرْضِ أَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ وَأَمَرُوا۟ بِٱلْمَعْرُوفِ وَنَهَوْا۟ عَنِ ٱلْمُنكَرِ ۗ وَلِلَّهِ عَـٰقِبَةُ ٱلْأُمُورِ",
+              "words": 17
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q22-41",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 1,
+      "created_at": "2026-12-03T16:29:06.709570+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q23-115-5c792dee-report.json",
+      "run_id": "2026-12-03-q23-115-5c792dee",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/23:115",
+          "verse_key": "23:115"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q23-115",
+      "updated_at": "2026-12-03T16:30:08.403127+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 12.885,
+          "topic": {
+            "facts": 0,
+            "id": "q23-115",
+            "question": "لماذا نفى الله أنه خلقنا عبثًا؟"
+          },
+          "verses": [
+            {
+              "label": "23:115",
+              "seconds": 12.885,
+              "text": "أَفَحَسِبْتُمْ أَنَّمَا خَلَقْنَـٰكُمْ عَبَثًا وَأَنَّكُمْ إِلَيْنَا لَا تُرْجَعُونَ",
+              "words": 8
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q23-115",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 2,
+      "created_at": "2026-12-03T16:30:08.502106+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q23-115-4bd3a2d1-report.json",
+      "run_id": "2026-12-03-q23-115-4bd3a2d1",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/23:115",
+          "verse_key": "23:115"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q23-115",
+      "updated_at": "2026-12-03T16:31:08.832722+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 12.885,
+          "topic": {
+            "facts": 0,
+            "id": "q23-115",
+            "question": "لماذا نفى الله أنه خلقنا عبثًا؟"
+          },
+          "verses": [
+            {
+              "label": "23:115",
+              "seconds": 12.885,
+              "text": "أَفَحَسِبْتُمْ أَنَّمَا خَلَقْنَـٰكُمْ عَبَثًا وَأَنَّكُمْ إِلَيْنَا لَا تُرْجَعُونَ",
+              "words": 8
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q23-115",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 3,
+      "created_at": "2026-12-03T16:31:08.932633+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q23-115-6f51d735-report.json",
+      "run_id": "2026-12-03-q23-115-6f51d735",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/23:115",
+          "verse_key": "23:115"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q23-115",
+      "updated_at": "2026-12-03T16:32:15.994333+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 12.885,
+          "topic": {
+            "facts": 0,
+            "id": "q23-115",
+            "question": "لماذا نفى الله أنه خلقنا عبثًا؟"
+          },
+          "verses": [
+            {
+              "label": "23:115",
+              "seconds": 12.885,
+              "text": "أَفَحَسِبْتُمْ أَنَّمَا خَلَقْنَـٰكُمْ عَبَثًا وَأَنَّكُمْ إِلَيْنَا لَا تُرْجَعُونَ",
+              "words": 8
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q23-115",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 4,
+      "created_at": "2026-12-03T16:32:16.131642+00:00",
+      "last_error": "فشل استدعاء Gemini بعد 5 محاولات: ServerError, code=503, status=UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "permanent_failure": false,
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q23-115-63a4ccd1-report.json",
+      "run_id": "2026-12-03-q23-115-63a4ccd1",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/23:115",
+          "verse_key": "23:115"
+        }
+      ],
+      "status": "failed",
+      "topic_id": "q23-115",
+      "updated_at": "2026-12-03T16:34:27.022742+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 12.885,
+          "topic": {
+            "facts": 0,
+            "id": "q23-115",
+            "question": "لماذا نفى الله أنه خلقنا عبثًا؟"
+          },
+          "verses": [
+            {
+              "label": "23:115",
+              "seconds": 12.885,
+              "text": "أَفَحَسِبْتُمْ أَنَّمَا خَلَقْنَـٰكُمْ عَبَثًا وَأَنَّكُمْ إِلَيْنَا لَا تُرْجَعُونَ",
+              "words": 8
+            }
+          ]
+        },
+        "status": "failed"
+      },
+      "verse_key": "topic:q23-115",
+      "video_path": null,
+      "video_sha256": null
+    },
+    {
+      "attempt_count": 5,
+      "created_at": "2026-12-03T16:34:27.122905+00:00",
+      "last_error": null,
+      "local_date": "2026-12-03",
+      "media_sources": [],
+      "mode": "auto",
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "not_started",
+          "video_id": null
+        }
+      },
+      "publication_metadata": null,
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-03-q23-115-f80afdd6-report.json",
+      "run_id": "2026-12-03-q23-115-f80afdd6",
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/23:115",
+          "verse_key": "23:115"
+        }
+      ],
+      "status": "started",
+      "topic_id": "q23-115",
+      "updated_at": "2026-12-03T16:34:30.539361+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "recitation_total_seconds": 12.885,
+          "topic": {
+            "facts": 0,
+            "id": "q23-115",
+            "question": "لماذا نفى الله أنه خلقنا عبثًا؟"
+          },
+          "verses": [
+            {
+              "label": "23:115",
+              "seconds": 12.885,
+              "text": "أَفَحَسِبْتُمْ أَنَّمَا خَلَقْنَـٰكُمْ عَبَثًا وَأَنَّكُمْ إِلَيْنَا لَا تُرْجَعُونَ",
+              "words": 8
+            }
+          ]
+        },
+        "status": "not_run"
+      },
+      "verse_key": "topic:q23-115",
+      "video_path": null,
+      "video_sha256": null
     }
   ],
   "version": 1

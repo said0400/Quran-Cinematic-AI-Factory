@@ -35923,6 +35923,1093 @@
       "verse_key": "topic:q23-115",
       "video_path": null,
       "video_sha256": null
+    },
+    {
+      "attempt_count": 1,
+      "created_at": "2026-12-04T20:52:25.209901+00:00",
+      "last_error": null,
+      "local_date": "2026-12-04",
+      "media_sources": [
+        {
+          "external_assets": false,
+          "kind": "procedural_background",
+          "metadata": {
+            "asset_notes": [],
+            "duration_seconds": 78.219,
+            "external_assets": false,
+            "fps": 30,
+            "height": 1920,
+            "image_scenes": 27,
+            "kind": "script_synced_scenes",
+            "operator_supplied_assets": [],
+            "render_height": 960,
+            "render_scale": 0.5,
+            "render_width": 540,
+            "scenes": [
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 3.725,
+                "image": true,
+                "mood": "calm",
+                "name": "hook-1",
+                "start": 0.0
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 7.451,
+                "image": true,
+                "mood": "calm",
+                "name": "hook-2",
+                "start": 3.725
+              },
+              {
+                "elements": [
+                  "sun"
+                ],
+                "end": 10.639,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-1",
+                "start": 7.451
+              },
+              {
+                "elements": [
+                  "sun"
+                ],
+                "end": 13.828,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-2",
+                "start": 10.639
+              },
+              {
+                "elements": [
+                  "sun"
+                ],
+                "end": 17.016,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-3",
+                "start": 13.828
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 20.422,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-4",
+                "start": 17.016
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 23.649,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-5",
+                "start": 20.422
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 26.876,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-6",
+                "start": 23.649
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 30.103,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-7",
+                "start": 26.876
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 33.33,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-8",
+                "start": 30.103
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 36.557,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-9",
+                "start": 33.33
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 39.087,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-10",
+                "start": 36.557
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 41.618,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-11",
+                "start": 39.087
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 44.148,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-12",
+                "start": 41.618
+              },
+              {
+                "elements": [
+                  "seed"
+                ],
+                "end": 46.708,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-13",
+                "start": 44.148
+              },
+              {
+                "elements": [
+                  "seed"
+                ],
+                "end": 49.267,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-14",
+                "start": 46.708
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 51.959,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-15",
+                "start": 49.267
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 54.651,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-16",
+                "start": 51.959
+              },
+              {
+                "elements": [
+                  "hands"
+                ],
+                "end": 58.44,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-17",
+                "start": 54.651
+              },
+              {
+                "elements": [
+                  "heart"
+                ],
+                "end": 60.6,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-18",
+                "start": 58.44
+              },
+              {
+                "elements": [
+                  "heart"
+                ],
+                "end": 62.761,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-19",
+                "start": 60.6
+              },
+              {
+                "elements": [
+                  "clock"
+                ],
+                "end": 65.287,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-20",
+                "start": 62.761
+              },
+              {
+                "elements": [
+                  "clock"
+                ],
+                "end": 67.813,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-21",
+                "start": 65.287
+              },
+              {
+                "elements": [
+                  "clock"
+                ],
+                "end": 70.339,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-22",
+                "start": 67.813
+              },
+              {
+                "elements": [
+                  "person"
+                ],
+                "end": 72.966,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-23",
+                "start": 70.339
+              },
+              {
+                "elements": [
+                  "person"
+                ],
+                "end": 75.592,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-24",
+                "start": 72.966
+              },
+              {
+                "elements": [
+                  "person"
+                ],
+                "end": 78.219,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-25",
+                "start": 75.592
+              }
+            ],
+            "speech_timing_sources": {
+              "closing": "estimated",
+              "hook": "estimated",
+              "talk-1": "estimated",
+              "talk-2": "estimated"
+            },
+            "theme_hash": "03b1315fa03a04c6",
+            "width": 1080
+          },
+          "provider": "Pillow + FFmpeg"
+        },
+        {
+          "fragment": "20:14",
+          "kind": "quran_text",
+          "license_status": "operator-confirmed right to reproduce source text in published video",
+          "license_url": "https://quran.foundation/",
+          "provider": "Quran Foundation Content API v4",
+          "source_url": "https://apis.quran.foundation/content/api/v4/verses/by_key/20:14",
+          "verse_key": "20:14"
+        },
+        {
+          "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/20.mp3",
+          "fragment": "20:14",
+          "kind": "recitation",
+          "license_status": "operator-confirmed commercial reproduction permission",
+          "license_url": "https://quran.com/privacy",
+          "provider": "Quran Foundation Content API v4",
+          "reciter_id": 7,
+          "reciter_name": "Mishari Rashid al-`Afasy",
+          "source_url": "https://apis.quran.foundation/content/api/v4/chapter_recitations/7/20?segments=true",
+          "verse_key": "20:14"
+        },
+        {
+          "kind": "tafsir",
+          "license_status": "operator-confirmed commercial reproduction permission",
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:14",
+          "verse_key": "20:14"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A close up of a person's hands resting peacefully on a wooden surface in a quiet room, soft morning sunlight filtering through a window, a single small plant in the background.",
+          "provider": "cloudflare",
+          "scene": "opening-1",
+          "sha256": "b857d93ed19eb1763b3d8ab0a9bef2d84ea36188397708ffd7d6c6749c139e74"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A wide shot of an empty, clean, and minimalist prayer space with a soft rug, sunlight creating long shadows on the floor, a sense of stillness and peace.",
+          "provider": "cloudflare",
+          "scene": "opening-2",
+          "sha256": "cec96166c39f7fbd3355800b3fc94cf12037714a4394c50cbb01b3ca5ea473a4"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A view from a window looking out at a calm garden at dawn, the sky transitioning from dark blue to soft orange, a symbol of a rising sun.",
+          "provider": "cloudflare",
+          "scene": "scene-1",
+          "sha256": "91236569ad4839a2be082b0b328fa15f1e4b627900aaabee0d8a5539e08a7328"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A close up of a wooden door slightly ajar, light rays streaming through the gap into a dark room, suggesting an opening to knowledge.",
+          "provider": "cloudflare",
+          "scene": "scene-2",
+          "sha256": "f017fdf898ce0de7f648397dc977ba1475b71b1d0631525ac37ff3dc937a0193"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A close up of a single seed resting on a palm, soft focus background of a garden, representing the beginning of growth and devotion.",
+          "provider": "cloudflare",
+          "scene": "scene-4",
+          "sha256": "4b26d3b18a1b16b36c03a27e0cdc0ee842008e0e21b6231e506add9efe4872cd"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A person sitting in a quiet room, seen from behind, looking towards a bright window, a sense of deep connection and stillness.",
+          "provider": "cloudflare",
+          "scene": "scene-5",
+          "sha256": "4dcc261665cad17c3d72573bc706c1306abeb1af018b222183fb637e13e39cf6"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "Two hands gently held together, soft lighting, a sense of unity and connection, minimalist background.",
+          "provider": "cloudflare",
+          "scene": "scene-6",
+          "sha256": "a0a46a3e797f76c88e948411381cddd6696ac251db0312275c306e3cc6d7ed80"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A close up of a heart-shaped leaf on a branch, morning dew drops reflecting the light, representing a living and present heart.",
+          "provider": "cloudflare",
+          "scene": "scene-7",
+          "sha256": "4ce118a31185284cfc82e5ebf06f479c1257871b5469960cdb4c75e45e4f2634"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A clock on a wall in a quiet room, soft light, representing the rhythmic nature of time and prayer.",
+          "provider": "cloudflare",
+          "scene": "scene-8",
+          "sha256": "777feab642576b1954327ec6facfafed91338ad00744471fc3b8a14179a57c5c"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A person walking slowly on a quiet path at dawn, moving towards the light, a symbol of continuous learning and reflection.",
+          "provider": "cloudflare",
+          "scene": "scene-9",
+          "sha256": "23a3cb01f8c545885b094cc43c30c330ccb85a6586886d68dc46429201e070c3"
+        },
+        {
+          "kind": "tts",
+          "license_status": "operator-confirmed current usage terms",
+          "license_url": "https://ai.google.dev/gemini-api/terms",
+          "provider": "gemini-tts (gemini-2.5-flash-preview-tts)",
+          "voice": "Algieba"
+        },
+        {
+          "kind": "font",
+          "license": "SIL Open Font License 1.1",
+          "license_url": "https://scripts.sil.org/OFL",
+          "name": "Noto Arabic font package",
+          "path": "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf"
+        }
+      ],
+      "mode": "auto",
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "disabled",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 1,
+          "delivered_to": "make.com",
+          "sha256": "3e87fa47f93d835528f734ed9425bd13a7a50f4ad9bd0bde11a1b2bd8e642a20",
+          "status": "published",
+          "video_id": "video-3e87fa47f93d8355",
+          "video_url": "https://github.com/said0400/Quran-Cinematic-AI-Factory/releases/download/video-3e87fa47f93d8355/video-3e87fa47f93d8355.mp4"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "disabled",
+          "video_id": null
+        }
+      },
+      "publication_metadata": {
+        "description": "هل تساءلت يوماً عن الحكمة من اقتران الصلاة بذكر الله؟ في هذا الفيديو، نتأمل في آية قرآنية توضح الغاية العميقة من إقامة الصلاة، وكيف أنها ليست مجرد طقوس، بل هي وسيلة لاستحضار ذكر الله في قلب المؤمن. اكتشف كيف يربط القرآن بين العبادة والغاية منها، لتعيد اكتشاف صلاتك بمنظور جديد يملأ قلبك بالسكينة واليقين. تابعنا للمزيد من التدبر في آيات القرآن الكريم.\n\nالكلمات المفتاحية: الصلاة في القرآن، ذكر الله، معاني الصلاة، تدبر القرآن، العبادة في الإسلام، غاية الصلاة، آيات طه، الخشوع في الصلاة، فهم القرآن، الصلة بالله\n\n#تدبر #القرآن_الكريم #الصلاة #ذكر_الله #تأملات_قرآنية #إسلاميات #الخشوع #معاني_الآيات #روحانيات #Quran",
+        "title": "السر الحقيقي وراء الصلاة في القرآن"
+      },
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-04-q20-14-b37b8f8b-report.json",
+      "run_id": "2026-12-04-q20-14-b37b8f8b",
+      "script": {
+        "call_to_action": "تابعني لنتدبّر معاني القرآن بعمق.",
+        "hook": "لماذا ربط الله الصلاة بذكره تحديداً في قوله: لأقيم الصلاة لذكري؟",
+        "parts": [
+          {
+            "text": "لماذا ربط الله الصلاة بذكره تحديداً في قوله: لأقيم الصلاة لذكري؟ الجواب يغير نظرتك لصلاتك. استمع إلى هذا التوجيه الرباني:",
+            "type": "speech"
+          },
+          {
+            "type": "verse",
+            "verse_index": 1
+          },
+          {
+            "text": "هنا يظهر المعنى بوضوح، فالله لا معبود بحق سواه، ولا شريك له في ملكه. والغاية من إقامة الصلاة ليست مجرد أداء حركات، بل هي وسيلة جوهرية لتذكر الله في كل لحظة من صلاتك. إنها صلة مباشرة بين العبد وخالقه، تجعل القلب حاضراً ومستحضراً لعظمة الله. فكلما أقمنا الصلاة، استعدنا هذا الذكر الذي يحيي الروح ويجدد الصلة. تابعني لنتدبّر معاني القرآن بعمق.",
+            "type": "speech"
+          }
+        ],
+        "spoken_word_budget": [
+          75,
+          100
+        ],
+        "spoken_words": 97
+      },
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:14",
+          "verse_key": "20:14"
+        }
+      ],
+      "status": "published",
+      "topic_id": "q20-14",
+      "updated_at": "2026-12-04T20:55:35.927422+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "background": {
+            "asset_notes": [],
+            "duration_seconds": 78.219,
+            "external_assets": false,
+            "fps": 30,
+            "height": 1920,
+            "image_scenes": 27,
+            "kind": "script_synced_scenes",
+            "operator_supplied_assets": [],
+            "render_height": 960,
+            "render_scale": 0.5,
+            "render_width": 540,
+            "scenes": [
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 3.725,
+                "image": true,
+                "mood": "calm",
+                "name": "hook-1",
+                "start": 0.0
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 7.451,
+                "image": true,
+                "mood": "calm",
+                "name": "hook-2",
+                "start": 3.725
+              },
+              {
+                "elements": [
+                  "sun"
+                ],
+                "end": 10.639,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-1",
+                "start": 7.451
+              },
+              {
+                "elements": [
+                  "sun"
+                ],
+                "end": 13.828,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-2",
+                "start": 10.639
+              },
+              {
+                "elements": [
+                  "sun"
+                ],
+                "end": 17.016,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-3",
+                "start": 13.828
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 20.422,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-4",
+                "start": 17.016
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 23.649,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-5",
+                "start": 20.422
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 26.876,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-6",
+                "start": 23.649
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 30.103,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-7",
+                "start": 26.876
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 33.33,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-8",
+                "start": 30.103
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 36.557,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-9",
+                "start": 33.33
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 39.087,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-10",
+                "start": 36.557
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 41.618,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-11",
+                "start": 39.087
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 44.148,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-12",
+                "start": 41.618
+              },
+              {
+                "elements": [
+                  "seed"
+                ],
+                "end": 46.708,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-13",
+                "start": 44.148
+              },
+              {
+                "elements": [
+                  "seed"
+                ],
+                "end": 49.267,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-14",
+                "start": 46.708
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 51.959,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-15",
+                "start": 49.267
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 54.651,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-16",
+                "start": 51.959
+              },
+              {
+                "elements": [
+                  "hands"
+                ],
+                "end": 58.44,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-17",
+                "start": 54.651
+              },
+              {
+                "elements": [
+                  "heart"
+                ],
+                "end": 60.6,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-18",
+                "start": 58.44
+              },
+              {
+                "elements": [
+                  "heart"
+                ],
+                "end": 62.761,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-19",
+                "start": 60.6
+              },
+              {
+                "elements": [
+                  "clock"
+                ],
+                "end": 65.287,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-20",
+                "start": 62.761
+              },
+              {
+                "elements": [
+                  "clock"
+                ],
+                "end": 67.813,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-21",
+                "start": 65.287
+              },
+              {
+                "elements": [
+                  "clock"
+                ],
+                "end": 70.339,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-22",
+                "start": 67.813
+              },
+              {
+                "elements": [
+                  "person"
+                ],
+                "end": 72.966,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-23",
+                "start": 70.339
+              },
+              {
+                "elements": [
+                  "person"
+                ],
+                "end": 75.592,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-24",
+                "start": 72.966
+              },
+              {
+                "elements": [
+                  "person"
+                ],
+                "end": 78.219,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-25",
+                "start": 75.592
+              }
+            ],
+            "speech_timing_sources": {
+              "closing": "estimated",
+              "hook": "estimated",
+              "talk-1": "estimated",
+              "talk-2": "estimated"
+            },
+            "theme_hash": "03b1315fa03a04c6",
+            "width": 1080
+          },
+          "content": {
+            "hashtags": 10,
+            "hook_words": 11,
+            "keywords": 10,
+            "parts": [
+              "speech",
+              "verse",
+              "speech"
+            ],
+            "spoken_word_budget": [
+              75,
+              100
+            ],
+            "spoken_words": 97,
+            "visual_shots": 9
+          },
+          "honorific_occurrences_in_generated_text": 0,
+          "model_content_schema": true,
+          "model_source_review": {
+            "grounded_in_source": true,
+            "needs_review": false,
+            "no_contradiction": true,
+            "no_unsupported_claims": true,
+            "reason": "النص يعتمد على الآية والتفسير المرفق في شرح الغاية من الصلاة، ولم يضف أحكاماً شرعية أو ادعاءات غيبية خارجة عن سياق التفسير المقدم."
+          },
+          "recitation_total_seconds": 16.135,
+          "scene_images": {
+            "entries_reusing_a_neighbour_picture": 0,
+            "generated": 10,
+            "notes": [],
+            "providers": [
+              "cloudflare"
+            ],
+            "requested": 10,
+            "shots": 10,
+            "timeline_entries": 27
+          },
+          "topic": {
+            "facts": 0,
+            "id": "q20-14",
+            "question": "لماذا ربط الله الصلاة بذكره «لذكري»؟"
+          },
+          "verses": [
+            {
+              "label": "20:14",
+              "seconds": 16.135,
+              "text": "إِنَّنِىٓ أَنَا ٱللَّهُ لَآ إِلَـٰهَ إِلَّآ أَنَا۠ فَٱعْبُدْنِى وَأَقِمِ ٱلصَّلَوٰةَ لِذِكْرِىٓ",
+              "words": 11
+            }
+          ],
+          "video": {
+            "audio_codec": "aac",
+            "audio_duration_seconds": 78.219,
+            "audio_segments": {
+              "closing": {
+                "end": 78.219,
+                "start": 74.248
+              },
+              "hook": {
+                "end": 7.451,
+                "start": 0.0
+              },
+              "talk-1": {
+                "end": 20.422,
+                "start": 7.451
+              },
+              "talk-2": {
+                "end": 74.248,
+                "start": 36.557
+              },
+              "verse-1": {
+                "end": 36.557,
+                "start": 20.422
+              }
+            },
+            "commentary_pages": {
+              "closing": 1,
+              "hook": 3,
+              "talk-1": 4,
+              "talk-2": 13
+            },
+            "commentary_style": "captions",
+            "dim_strength": 0.3,
+            "duration_seconds": 78.233,
+            "file_size_bytes": 34570741,
+            "font_source": {
+              "license": "SIL Open Font License 1.1",
+              "license_url": "https://scripts.sil.org/OFL",
+              "name": "Noto Arabic font package",
+              "path": "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf"
+            },
+            "fps": 30.0,
+            "height": 1920,
+            "padding_seconds": 0,
+            "path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/final_output.mp4",
+            "recitation_total_seconds": 16.135,
+            "sha256_ready": true,
+            "target_duration_met": true,
+            "tts_word_timing": {
+              "closing": "estimated",
+              "hook": "estimated",
+              "talk-1": "estimated",
+              "talk-2": "estimated"
+            },
+            "valid": true,
+            "verse_count": 1,
+            "video_codec": "h264",
+            "width": 1080
+          }
+        },
+        "status": "validated"
+      },
+      "verse_key": "topic:q20-14",
+      "video_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/final_output.mp4",
+      "video_sha256": "3e87fa47f93d835528f734ed9425bd13a7a50f4ad9bd0bde11a1b2bd8e642a20",
+      "visual_plan": {
+        "opening": {
+          "shots": [
+            {
+              "elements": [
+                {
+                  "animation": "fade_in",
+                  "position": "center",
+                  "size": "medium",
+                  "type": "light_rays"
+                }
+              ],
+              "image_prompt": "A close up of a person's hands resting peacefully on a wooden surface in a quiet room, soft morning sunlight filtering through a window, a single small plant in the background.",
+              "mood": "calm"
+            },
+            {
+              "elements": [
+                {
+                  "animation": "fade_in",
+                  "position": "center",
+                  "size": "medium",
+                  "type": "light_rays"
+                }
+              ],
+              "image_prompt": "A wide shot of an empty, clean, and minimalist prayer space with a soft rug, sunlight creating long shadows on the floor, a sense of stillness and peace.",
+              "mood": "calm"
+            }
+          ]
+        },
+        "scenes": [
+          {
+            "elements": [
+              {
+                "animation": "rise",
+                "position": "center",
+                "size": "medium",
+                "type": "sun"
+              }
+            ],
+            "image_prompt": "A view from a window looking out at a calm garden at dawn, the sky transitioning from dark blue to soft orange, a symbol of a rising sun.",
+            "mood": "warm",
+            "text_span": "الجواب يغير نظرتك",
+            "word_start": 11
+          },
+          {
+            "elements": [
+              {
+                "animation": "fade_in",
+                "position": "center",
+                "size": "medium",
+                "type": "light_rays"
+              }
+            ],
+            "image_prompt": "A close up of a wooden door slightly ajar, light rays streaming through the gap into a dark room, suggesting an opening to knowledge.",
+            "mood": "calm",
+            "text_span": "استمع إلى هذا",
+            "word_start": 15
+          },
+          {
+            "elements": [
+              {
+                "animation": "none",
+                "position": "center",
+                "size": "medium",
+                "type": "path"
+              }
+            ],
+            "image_prompt": "A wide landscape of a mountain range under a clear sky, a single path winding through the valley, representing clarity and direction.",
+            "mood": "calm",
+            "text_span": "هنا يظهر المعنى",
+            "word_start": 20
+          },
+          {
+            "elements": [
+              {
+                "animation": "pulse",
+                "position": "center",
+                "size": "medium",
+                "type": "seed"
+              }
+            ],
+            "image_prompt": "A close up of a single seed resting on a palm, soft focus background of a garden, representing the beginning of growth and devotion.",
+            "mood": "calm",
+            "text_span": "والغاية من إقامة",
+            "word_start": 34
+          },
+          {
+            "elements": [
+              {
+                "animation": "none",
+                "position": "center",
+                "size": "medium",
+                "type": "sitting_person"
+              }
+            ],
+            "image_prompt": "A person sitting in a quiet room, seen from behind, looking towards a bright window, a sense of deep connection and stillness.",
+            "mood": "warm",
+            "text_span": "بل هي وسيلة",
+            "word_start": 42
+          },
+          {
+            "elements": [
+              {
+                "animation": "float",
+                "position": "center",
+                "size": "medium",
+                "type": "hands"
+              }
+            ],
+            "image_prompt": "Two hands gently held together, soft lighting, a sense of unity and connection, minimalist background.",
+            "mood": "calm",
+            "text_span": "إنها صلة مباشرة",
+            "word_start": 53
+          },
+          {
+            "elements": [
+              {
+                "animation": "fade_in",
+                "position": "center",
+                "size": "medium",
+                "type": "heart"
+              }
+            ],
+            "image_prompt": "A close up of a heart-shaped leaf on a branch, morning dew drops reflecting the light, representing a living and present heart.",
+            "mood": "warm",
+            "text_span": "تجعل القلب حاضراً",
+            "word_start": 59
+          },
+          {
+            "elements": [
+              {
+                "animation": "none",
+                "position": "center",
+                "size": "medium",
+                "type": "clock"
+              }
+            ],
+            "image_prompt": "A clock on a wall in a quiet room, soft light, representing the rhythmic nature of time and prayer.",
+            "mood": "calm",
+            "text_span": "فكلما أقمنا الصلاة",
+            "word_start": 65
+          },
+          {
+            "elements": [
+              {
+                "animation": "walk",
+                "position": "center",
+                "size": "medium",
+                "type": "person"
+              }
+            ],
+            "image_prompt": "A person walking slowly on a quiet path at dawn, moving towards the light, a symbol of continuous learning and reflection.",
+            "mood": "calm",
+            "text_span": "تابعني لنتدبّر معاني",
+            "word_start": 76
+          }
+        ],
+        "visual_theme": "soft morning light, minimalist interior, serene atmosphere, warm tones, high quality cinematic focus"
+      }
     }
   ],
   "version": 1

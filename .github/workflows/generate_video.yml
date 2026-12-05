@@ -1,4 +1,4 @@
-name: Quran Cinematic AI Factory&
+name: Quran Cinematic AI Factory
 
 on:
   schedule:
@@ -77,6 +77,16 @@ jobs:
       CF_IMAGE_MODEL: ${{ vars.CF_IMAGE_MODEL }}
       CF_IMAGE_SIZE_PARAMS: ${{ vars.CF_IMAGE_SIZE_PARAMS }}
       MAX_SCENE_IMAGES: ${{ vars.MAX_SCENE_IMAGES || '14' }}
+      # Free stock photos used per shot when the AI picture is missing (Pexels / Pixabay).
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      STOCK_PROVIDERS: ${{ vars.STOCK_PROVIDERS || 'pexels,pixabay' }}
+      STOCK_LICENSE_CONFIRMED: ${{ vars.STOCK_LICENSE_CONFIRMED }}
+      # Recitation audio styling (pitch shift + gentle tail gate). Needs the licence confirmation below.
+      RECITATION_FX: ${{ vars.RECITATION_FX || 'on' }}
+      RECITATION_PITCH_SEMITONES: ${{ vars.RECITATION_PITCH_SEMITONES || '-3' }}
+      RECITATION_DEREVERB: ${{ vars.RECITATION_DEREVERB || 'light' }}
+      RECITATION_FX_LICENSE_CONFIRMED: ${{ vars.RECITATION_FX_LICENSE_CONFIRMED }}
       VISUAL_ASSETS_LICENSE_CONFIRMED: ${{ vars.VISUAL_ASSETS_LICENSE_CONFIRMED }}
       VISUAL_ASSETS_LICENSE_URL: ${{ vars.VISUAL_ASSETS_LICENSE_URL }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -158,6 +168,7 @@ jobs:
         run: |
           python topics.py
           python scene_images.py
+          python audio_fx.py
           python procedural_background.py
           python services.py
           python video_engine.py

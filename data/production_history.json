@@ -37010,6 +37010,1021 @@
         ],
         "visual_theme": "soft morning light, minimalist interior, serene atmosphere, warm tones, high quality cinematic focus"
       }
+    },
+    {
+      "attempt_count": 1,
+      "created_at": "2026-12-05T20:30:53.181206+00:00",
+      "last_error": null,
+      "local_date": "2026-12-05",
+      "media_sources": [
+        {
+          "external_assets": false,
+          "kind": "procedural_background",
+          "metadata": {
+            "asset_notes": [],
+            "duration_seconds": 74.069,
+            "external_assets": false,
+            "fps": 30,
+            "height": 1920,
+            "image_scenes": 27,
+            "kind": "script_synced_scenes",
+            "operator_supplied_assets": [],
+            "render_height": 960,
+            "render_scale": 0.5,
+            "render_width": 540,
+            "scenes": [
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 3.645,
+                "image": true,
+                "mood": "warm",
+                "name": "hook-1",
+                "start": 0.0
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 7.291,
+                "image": true,
+                "mood": "calm",
+                "name": "hook-2",
+                "start": 3.645
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 9.925,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-1",
+                "start": 7.291
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 12.559,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-2",
+                "start": 9.925
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 15.194,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-3",
+                "start": 12.559
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 17.828,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-4",
+                "start": 15.194
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 20.462,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-5",
+                "start": 17.828
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 23.79,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-6",
+                "start": 20.462
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 27.119,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-7",
+                "start": 23.79
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 30.447,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-8",
+                "start": 27.119
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 32.819,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-9",
+                "start": 30.447
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 35.192,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-10",
+                "start": 32.819
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 37.564,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-11",
+                "start": 35.192
+              },
+              {
+                "elements": [
+                  "person"
+                ],
+                "end": 39.78,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-12",
+                "start": 37.564
+              },
+              {
+                "elements": [
+                  "person"
+                ],
+                "end": 41.997,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-13",
+                "start": 39.78
+              },
+              {
+                "elements": [
+                  "person"
+                ],
+                "end": 44.213,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-14",
+                "start": 41.997
+              },
+              {
+                "elements": [
+                  "mountain"
+                ],
+                "end": 46.734,
+                "image": true,
+                "mood": "day",
+                "name": "scene-15",
+                "start": 44.213
+              },
+              {
+                "elements": [
+                  "mountain"
+                ],
+                "end": 49.255,
+                "image": true,
+                "mood": "day",
+                "name": "scene-16",
+                "start": 46.734
+              },
+              {
+                "elements": [
+                  "mountain"
+                ],
+                "end": 51.776,
+                "image": true,
+                "mood": "day",
+                "name": "scene-17",
+                "start": 49.255
+              },
+              {
+                "elements": [
+                  "mountain"
+                ],
+                "end": 54.297,
+                "image": true,
+                "mood": "day",
+                "name": "scene-18",
+                "start": 51.776
+              },
+              {
+                "elements": [
+                  "tree"
+                ],
+                "end": 57.026,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-19",
+                "start": 54.297
+              },
+              {
+                "elements": [
+                  "tree"
+                ],
+                "end": 59.755,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-20",
+                "start": 57.026
+              },
+              {
+                "elements": [
+                  "tree"
+                ],
+                "end": 62.484,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-21",
+                "start": 59.755
+              },
+              {
+                "elements": [
+                  "tree"
+                ],
+                "end": 65.213,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-22",
+                "start": 62.484
+              },
+              {
+                "elements": [
+                  "stars"
+                ],
+                "end": 68.165,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-23",
+                "start": 65.213
+              },
+              {
+                "elements": [
+                  "stars"
+                ],
+                "end": 71.117,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-24",
+                "start": 68.165
+              },
+              {
+                "elements": [
+                  "stars"
+                ],
+                "end": 74.069,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-25",
+                "start": 71.117
+              }
+            ],
+            "speech_timing_sources": {
+              "closing": "estimated",
+              "hook": "estimated",
+              "talk-1": "estimated",
+              "talk-2": "estimated"
+            },
+            "theme_hash": "80e705e2394a2723",
+            "width": 1080
+          },
+          "provider": "Pillow + FFmpeg"
+        },
+        {
+          "fragment": "20:46",
+          "kind": "quran_text",
+          "license_status": "operator-confirmed right to reproduce source text in published video",
+          "license_url": "https://quran.foundation/",
+          "provider": "Quran Foundation Content API v4",
+          "source_url": "https://apis.quran.foundation/content/api/v4/verses/by_key/20:46",
+          "verse_key": "20:46"
+        },
+        {
+          "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/20.mp3",
+          "fragment": "20:46",
+          "kind": "recitation",
+          "license_status": "operator-confirmed commercial reproduction permission",
+          "license_url": "https://quran.com/privacy",
+          "provider": "Quran Foundation Content API v4",
+          "reciter_id": 7,
+          "reciter_name": "Mishari Rashid al-`Afasy",
+          "source_url": "https://apis.quran.foundation/content/api/v4/chapter_recitations/7/20?segments=true",
+          "verse_key": "20:46"
+        },
+        {
+          "kind": "tafsir",
+          "license_status": "operator-confirmed commercial reproduction permission",
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:46",
+          "verse_key": "20:46"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A silhouette of two figures standing before a massive, imposing stone gate in the desert at sunset, looking towards a distant horizon, golden light reflecting on the sand.",
+          "provider": "cloudflare",
+          "scene": "opening-1",
+          "sha256": "c616abf9431d587fc4920fcece3a257aafe863026454159e8fbe34f386bfe470"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "Close up of a pair of hands resting calmly on a rough stone surface, soft light filtering through, a single small bird flying in the distance.",
+          "provider": "cloudflare",
+          "scene": "opening-2",
+          "sha256": "2a2ef944c2d91d0a3dc8398951abdbfcab05cb398e9e7cfd911393afa33b1a5b"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A wide shot of a vast, quiet desert landscape under a clear sky, a single path winding through the dunes towards the light.",
+          "provider": "cloudflare",
+          "scene": "scene-1",
+          "sha256": "c2b592541cf0eeedd1903b73d68380b16acaf45031a05390aaca33c16e025fa3"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "Two shadows cast on a sandy ground, walking side by side, representing companionship and support in a vast, open space.",
+          "provider": "cloudflare",
+          "scene": "scene-3",
+          "sha256": "815644c72e59768fe2a066d632a7bc09461d441d4f3fa00121f45bf780397806"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A distant view of a mountain peak under the morning sun, symbolizing the journey towards a difficult task with clarity.",
+          "provider": "cloudflare",
+          "scene": "scene-4",
+          "sha256": "58d004e9f5d5600ed42800de2fa6b3095a7e845eaf048a1c120da98dfb26542d"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A single, sturdy tree standing alone in a field, bathed in the golden light of the setting sun, representing strength and protection.",
+          "provider": "cloudflare",
+          "scene": "scene-5",
+          "sha256": "0bb1e8ecc5d6b430d0cd8df38da79211aab436f297e1abaafd494cb6557afdc4"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A peaceful view of the horizon where the sky meets the earth, a single star appearing, symbolizing guidance and reflection.",
+          "provider": "cloudflare",
+          "scene": "scene-6",
+          "sha256": "6ca62f7d92ff1d8fd6fd33b1658cd7fb77efb2ece5beccdd7c1fbcdaf3fa842f"
+        },
+        {
+          "kind": "tts",
+          "license_status": "operator-confirmed current usage terms",
+          "license_url": "https://ai.google.dev/gemini-api/terms",
+          "provider": "gemini-tts (gemini-2.5-flash-preview-tts)",
+          "voice": "Algieba"
+        },
+        {
+          "kind": "font",
+          "license": "SIL Open Font License 1.1",
+          "license_url": "https://scripts.sil.org/OFL",
+          "name": "Noto Arabic font package",
+          "path": "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf"
+        }
+      ],
+      "mode": "auto",
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "disabled",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 1,
+          "delivered_to": "make.com",
+          "sha256": "cbfe9c180d19041058a228fce74f599ff791bd0f1ecfeb909a9c32b1898f346f",
+          "status": "published",
+          "video_id": "video-cbfe9c180d190410",
+          "video_url": "https://github.com/said0400/Quran-Cinematic-AI-Factory/releases/download/video-cbfe9c180d190410/video-cbfe9c180d190410.mp4"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "disabled",
+          "video_id": null
+        }
+      },
+      "publication_metadata": {
+        "description": "في هذا الفيديو، نكشف عن سر الطمأنينة الإلهية التي أُنزلت على موسى وهارون قبل مواجهة فرعون. كيف واجها الطغيان بقلب ثابت؟ نتدبر الآية الكريمة التي توضح معنى المعية الإلهية، وكيف أن الله يسمع ويرى كل شيء، مما يمنح الإنسان قوة وثباتًا في أصعب الظروف. اكتشف كيف يربط القرآن بين الإيمان واليقين في مواجهة التحديات الكبرى. تابعني للمزيد من التدبر في آيات القرآن الكريم.\n\nالكلمات المفتاحية: موسى وهارون، مواجهة فرعون، طمأنينة القلب، تدبر القرآن، المعية الإلهية، قصص القرآن، تفسير آيات، الثبات في الحق، آيات الطمأنينة، القرآن الكريم، معنى المعية، مواساة القلوب\n\n#تدبر #القرآن_الكريم #موسى_عليه_السلام #طمأنينة #قصص_القرآن #تفسير #آيات #ثبات #يقين #تدبر_آية",
+        "title": "كيف طمأن الله موسى وهارون قبل مواجهة فرعون؟"
+      },
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-05-q20-46-5e52782d-report.json",
+      "run_id": "2026-12-05-q20-46-5e52782d",
+      "script": {
+        "call_to_action": "تابعني لنتدبّر دقة القرآن في مواساة القلوب.",
+        "hook": "بماذا رد الله على موسى وهارون حين خافا من جبروت فرعون؟",
+        "parts": [
+          {
+            "text": "ما هي الكلمات التي أزالت الخوف من قلب موسى وهارون أمام فرعون؟ الجواب يكمن في آية واحدة غيرت مجرى المواجهة. اسمع، قال تعالى:",
+            "type": "speech"
+          },
+          {
+            "type": "verse",
+            "verse_index": 1
+          },
+          {
+            "text": "تأمل هذا الرد الإلهي، الله يخبرهما أنه معهما، يسمع كلامهما ويرى أفعالهما. هذا يعني أنهما ليسا وحدهما في مواجهة فرعون، بل هما تحت رعاية الله وحفظه. لذا أمرهما بالذهاب إليه، وقول الحق له، والمطالبة بإطلاق بني إسرائيل، مع تقديم الدلالة المعجزة على صدقهما. هذه المعية ليست مجرد كلمة، بل هي طمأنينة مطلقة بأن الله يراقب كل تفاصيل المواجهة، وأن عذابه ينتظر من كذب وأعرض عن الحق. تابعني لنتدبّر دقة القرآن في مواساة القلوب.",
+            "type": "speech"
+          }
+        ],
+        "spoken_word_budget": [
+          86,
+          115
+        ],
+        "spoken_words": 114
+      },
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:46",
+          "verse_key": "20:46"
+        }
+      ],
+      "status": "published",
+      "topic_id": "q20-46",
+      "updated_at": "2026-12-05T20:34:10.422246+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "background": {
+            "asset_notes": [],
+            "duration_seconds": 74.069,
+            "external_assets": false,
+            "fps": 30,
+            "height": 1920,
+            "image_scenes": 27,
+            "kind": "script_synced_scenes",
+            "operator_supplied_assets": [],
+            "render_height": 960,
+            "render_scale": 0.5,
+            "render_width": 540,
+            "scenes": [
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 3.645,
+                "image": true,
+                "mood": "warm",
+                "name": "hook-1",
+                "start": 0.0
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 7.291,
+                "image": true,
+                "mood": "calm",
+                "name": "hook-2",
+                "start": 3.645
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 9.925,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-1",
+                "start": 7.291
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 12.559,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-2",
+                "start": 9.925
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 15.194,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-3",
+                "start": 12.559
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 17.828,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-4",
+                "start": 15.194
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 20.462,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-5",
+                "start": 17.828
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 23.79,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-6",
+                "start": 20.462
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 27.119,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-7",
+                "start": 23.79
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 30.447,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-8",
+                "start": 27.119
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 32.819,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-9",
+                "start": 30.447
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 35.192,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-10",
+                "start": 32.819
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 37.564,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-11",
+                "start": 35.192
+              },
+              {
+                "elements": [
+                  "person"
+                ],
+                "end": 39.78,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-12",
+                "start": 37.564
+              },
+              {
+                "elements": [
+                  "person"
+                ],
+                "end": 41.997,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-13",
+                "start": 39.78
+              },
+              {
+                "elements": [
+                  "person"
+                ],
+                "end": 44.213,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-14",
+                "start": 41.997
+              },
+              {
+                "elements": [
+                  "mountain"
+                ],
+                "end": 46.734,
+                "image": true,
+                "mood": "day",
+                "name": "scene-15",
+                "start": 44.213
+              },
+              {
+                "elements": [
+                  "mountain"
+                ],
+                "end": 49.255,
+                "image": true,
+                "mood": "day",
+                "name": "scene-16",
+                "start": 46.734
+              },
+              {
+                "elements": [
+                  "mountain"
+                ],
+                "end": 51.776,
+                "image": true,
+                "mood": "day",
+                "name": "scene-17",
+                "start": 49.255
+              },
+              {
+                "elements": [
+                  "mountain"
+                ],
+                "end": 54.297,
+                "image": true,
+                "mood": "day",
+                "name": "scene-18",
+                "start": 51.776
+              },
+              {
+                "elements": [
+                  "tree"
+                ],
+                "end": 57.026,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-19",
+                "start": 54.297
+              },
+              {
+                "elements": [
+                  "tree"
+                ],
+                "end": 59.755,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-20",
+                "start": 57.026
+              },
+              {
+                "elements": [
+                  "tree"
+                ],
+                "end": 62.484,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-21",
+                "start": 59.755
+              },
+              {
+                "elements": [
+                  "tree"
+                ],
+                "end": 65.213,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-22",
+                "start": 62.484
+              },
+              {
+                "elements": [
+                  "stars"
+                ],
+                "end": 68.165,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-23",
+                "start": 65.213
+              },
+              {
+                "elements": [
+                  "stars"
+                ],
+                "end": 71.117,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-24",
+                "start": 68.165
+              },
+              {
+                "elements": [
+                  "stars"
+                ],
+                "end": 74.069,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-25",
+                "start": 71.117
+              }
+            ],
+            "speech_timing_sources": {
+              "closing": "estimated",
+              "hook": "estimated",
+              "talk-1": "estimated",
+              "talk-2": "estimated"
+            },
+            "theme_hash": "80e705e2394a2723",
+            "width": 1080
+          },
+          "content": {
+            "hashtags": 10,
+            "hook_words": 11,
+            "keywords": 12,
+            "parts": [
+              "speech",
+              "verse",
+              "speech"
+            ],
+            "spoken_word_budget": [
+              86,
+              115
+            ],
+            "spoken_words": 114,
+            "visual_shots": 6
+          },
+          "honorific_occurrences_in_generated_text": 0,
+          "model_content_schema": true,
+          "model_source_review": {
+            "grounded_in_source": true,
+            "needs_review": false,
+            "no_contradiction": true,
+            "no_unsupported_claims": true,
+            "reason": "النص ملتزم بالآية والتفسير المرفق، والادعاءات الواردة فيه مستمدة مباشرة من المصادر المقدمة دون إضافة أحكام شرعية أو ادعاءات غيبية خارج سياق التفسير."
+          },
+          "recitation_total_seconds": 9.985,
+          "scene_images": {
+            "entries_reusing_a_neighbour_picture": 0,
+            "generated": 7,
+            "notes": [],
+            "providers": [
+              "cloudflare"
+            ],
+            "requested": 7,
+            "shots": 7,
+            "timeline_entries": 27
+          },
+          "topic": {
+            "facts": 0,
+            "id": "q20-46",
+            "question": "كيف طمأن الله موسى وهارون؟"
+          },
+          "verses": [
+            {
+              "label": "20:46",
+              "seconds": 9.985,
+              "text": "قَالَ لَا تَخَافَآ ۖ إِنَّنِى مَعَكُمَآ أَسْمَعُ وَأَرَىٰ",
+              "words": 7
+            }
+          ],
+          "video": {
+            "audio_codec": "aac",
+            "audio_duration_seconds": 74.069,
+            "audio_segments": {
+              "closing": {
+                "end": 74.069,
+                "start": 69.378
+              },
+              "hook": {
+                "end": 7.291,
+                "start": 0.0
+              },
+              "talk-1": {
+                "end": 20.462,
+                "start": 7.291
+              },
+              "talk-2": {
+                "end": 69.378,
+                "start": 30.447
+              },
+              "verse-1": {
+                "end": 30.447,
+                "start": 20.462
+              }
+            },
+            "commentary_pages": {
+              "closing": 2,
+              "hook": 3,
+              "talk-1": 5,
+              "talk-2": 16
+            },
+            "commentary_style": "captions",
+            "dim_strength": 0.3,
+            "duration_seconds": 74.1,
+            "file_size_bytes": 38545119,
+            "font_source": {
+              "license": "SIL Open Font License 1.1",
+              "license_url": "https://scripts.sil.org/OFL",
+              "name": "Noto Arabic font package",
+              "path": "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf"
+            },
+            "fps": 30.0,
+            "height": 1920,
+            "padding_seconds": 0,
+            "path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/final_output.mp4",
+            "recitation_total_seconds": 9.985,
+            "sha256_ready": true,
+            "target_duration_met": true,
+            "tts_word_timing": {
+              "closing": "estimated",
+              "hook": "estimated",
+              "talk-1": "estimated",
+              "talk-2": "estimated"
+            },
+            "valid": true,
+            "verse_count": 1,
+            "video_codec": "h264",
+            "width": 1080
+          }
+        },
+        "status": "validated"
+      },
+      "verse_key": "topic:q20-46",
+      "video_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/final_output.mp4",
+      "video_sha256": "cbfe9c180d19041058a228fce74f599ff791bd0f1ecfeb909a9c32b1898f346f",
+      "visual_plan": {
+        "opening": {
+          "shots": [
+            {
+              "elements": [
+                {
+                  "animation": "fade_in",
+                  "position": "center",
+                  "size": "medium",
+                  "type": "light_rays"
+                }
+              ],
+              "image_prompt": "A silhouette of two figures standing before a massive, imposing stone gate in the desert at sunset, looking towards a distant horizon, golden light reflecting on the sand.",
+              "mood": "warm"
+            },
+            {
+              "elements": [
+                {
+                  "animation": "fade_in",
+                  "position": "center",
+                  "size": "medium",
+                  "type": "light_rays"
+                }
+              ],
+              "image_prompt": "Close up of a pair of hands resting calmly on a rough stone surface, soft light filtering through, a single small bird flying in the distance.",
+              "mood": "calm"
+            }
+          ]
+        },
+        "scenes": [
+          {
+            "elements": [
+              {
+                "animation": "fade_in",
+                "position": "center",
+                "size": "medium",
+                "type": "path"
+              }
+            ],
+            "image_prompt": "A wide shot of a vast, quiet desert landscape under a clear sky, a single path winding through the dunes towards the light.",
+            "mood": "calm",
+            "text_span": "اسمع، قال تعالى:",
+            "word_start": 20
+          },
+          {
+            "elements": [
+              {
+                "animation": "pulse",
+                "position": "center",
+                "size": "medium",
+                "type": "light_rays"
+              }
+            ],
+            "image_prompt": "A close up of a stone wall with ancient carvings, illuminated by a soft, warm light ray coming from above, representing divine presence.",
+            "mood": "warm",
+            "text_span": "تأمل هذا الرد",
+            "word_start": 23
+          },
+          {
+            "elements": [
+              {
+                "animation": "walk",
+                "position": "center",
+                "size": "medium",
+                "type": "person"
+              }
+            ],
+            "image_prompt": "Two shadows cast on a sandy ground, walking side by side, representing companionship and support in a vast, open space.",
+            "mood": "calm",
+            "text_span": "هذا يعني أنهما",
+            "word_start": 35
+          },
+          {
+            "elements": [
+              {
+                "animation": "none",
+                "position": "center",
+                "size": "medium",
+                "type": "mountain"
+              }
+            ],
+            "image_prompt": "A distant view of a mountain peak under the morning sun, symbolizing the journey towards a difficult task with clarity.",
+            "mood": "day",
+            "text_span": "لذا أمرهما بالذهاب",
+            "word_start": 49
+          },
+          {
+            "elements": [
+              {
+                "animation": "float",
+                "position": "center",
+                "size": "medium",
+                "type": "tree"
+              }
+            ],
+            "image_prompt": "A single, sturdy tree standing alone in a field, bathed in the golden light of the setting sun, representing strength and protection.",
+            "mood": "warm",
+            "text_span": "هذه المعية ليست",
+            "word_start": 66
+          },
+          {
+            "elements": [
+              {
+                "animation": "fade_in",
+                "position": "center",
+                "size": "medium",
+                "type": "stars"
+              }
+            ],
+            "image_prompt": "A peaceful view of the horizon where the sky meets the earth, a single star appearing, symbolizing guidance and reflection.",
+            "mood": "calm",
+            "text_span": "تابعني لنتدبّر دقة",
+            "word_start": 89
+          }
+        ],
+        "visual_theme": "cinematic warm light, desert horizon, ancient stone textures, soft golden hour glow"
+      }
     }
   ],
   "version": 1

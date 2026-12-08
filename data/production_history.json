@@ -38912,6 +38912,1025 @@
         ],
         "visual_theme": "soft morning light, minimalist library, ancient parchment textures, calm and scholarly atmosphere"
       }
+    },
+    {
+      "attempt_count": 1,
+      "created_at": "2026-12-08T02:00:57.778900+00:00",
+      "last_error": null,
+      "local_date": "2026-12-08",
+      "media_sources": [
+        {
+          "external_assets": false,
+          "kind": "procedural_background",
+          "metadata": {
+            "asset_notes": [],
+            "duration_seconds": 79.969,
+            "external_assets": false,
+            "fps": 30,
+            "height": 1920,
+            "image_scenes": 26,
+            "kind": "script_synced_scenes",
+            "operator_supplied_assets": [],
+            "render_height": 960,
+            "render_scale": 0.5,
+            "render_width": 540,
+            "scenes": [
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 3.217,
+                "image": true,
+                "mood": "night",
+                "name": "hook-1",
+                "start": 0.0
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 6.434,
+                "image": true,
+                "mood": "night",
+                "name": "hook-2",
+                "start": 3.217
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 9.651,
+                "image": true,
+                "mood": "day",
+                "name": "hook-3",
+                "start": 6.434
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 12.437,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-1",
+                "start": 9.651
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 15.223,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-2",
+                "start": 12.437
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 18.01,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-3",
+                "start": 15.223
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 20.796,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-4",
+                "start": 18.01
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 23.582,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-5",
+                "start": 20.796
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 27.436,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-6",
+                "start": 23.582
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 31.29,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-7",
+                "start": 27.436
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 35.145,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-8",
+                "start": 31.29
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 38.999,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-9",
+                "start": 35.145
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 42.853,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-10",
+                "start": 38.999
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 46.707,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-11",
+                "start": 42.853
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 49.778,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-12",
+                "start": 46.707
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 52.85,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-13",
+                "start": 49.778
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 55.921,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-14",
+                "start": 52.85
+              },
+              {
+                "elements": [
+                  "seed"
+                ],
+                "end": 58.434,
+                "image": true,
+                "mood": "day",
+                "name": "scene-15",
+                "start": 55.921
+              },
+              {
+                "elements": [
+                  "seed"
+                ],
+                "end": 60.947,
+                "image": true,
+                "mood": "day",
+                "name": "scene-16",
+                "start": 58.434
+              },
+              {
+                "elements": [
+                  "seed"
+                ],
+                "end": 63.46,
+                "image": true,
+                "mood": "day",
+                "name": "scene-17",
+                "start": 60.947
+              },
+              {
+                "elements": [
+                  "rain"
+                ],
+                "end": 65.949,
+                "image": true,
+                "mood": "day",
+                "name": "scene-18",
+                "start": 63.46
+              },
+              {
+                "elements": [
+                  "rain"
+                ],
+                "end": 68.437,
+                "image": true,
+                "mood": "day",
+                "name": "scene-19",
+                "start": 65.949
+              },
+              {
+                "elements": [
+                  "rain"
+                ],
+                "end": 70.926,
+                "image": true,
+                "mood": "day",
+                "name": "scene-20",
+                "start": 68.437
+              },
+              {
+                "elements": [
+                  "mountain"
+                ],
+                "end": 73.382,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-21",
+                "start": 70.926
+              },
+              {
+                "elements": [
+                  "mountain"
+                ],
+                "end": 75.838,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-22",
+                "start": 73.382
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 79.969,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-23",
+                "start": 75.838
+              }
+            ],
+            "speech_timing_sources": {
+              "closing": "estimated",
+              "hook": "estimated",
+              "talk-1": "estimated",
+              "talk-2": "estimated"
+            },
+            "theme_hash": "d41361317e0edace",
+            "width": 1080
+          },
+          "provider": "Pillow + FFmpeg"
+        },
+        {
+          "fragment": "21:30",
+          "kind": "quran_text",
+          "license_status": "operator-confirmed right to reproduce source text in published video",
+          "license_url": "https://quran.foundation/",
+          "provider": "Quran Foundation Content API v4",
+          "source_url": "https://apis.quran.foundation/content/api/v4/verses/by_key/21:30",
+          "verse_key": "21:30"
+        },
+        {
+          "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/21.mp3",
+          "fragment": "21:30",
+          "kind": "recitation",
+          "license_status": "operator-confirmed commercial reproduction permission",
+          "license_url": "https://quran.com/privacy",
+          "provider": "Quran Foundation Content API v4",
+          "reciter_id": 7,
+          "reciter_name": "Mishari Rashid al-`Afasy",
+          "source_url": "https://apis.quran.foundation/content/api/v4/chapter_recitations/7/21?segments=true",
+          "verse_key": "21:30"
+        },
+        {
+          "kind": "tafsir",
+          "license_status": "operator-confirmed commercial reproduction permission",
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:30",
+          "verse_key": "21:30"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A close up of an ancient parchment texture with faint glowing lines, dark blue background, mysterious atmosphere.",
+          "provider": "cloudflare",
+          "scene": "opening-1",
+          "sha256": "b20fb06610b14fb42afdb12e29cfbc7b1c9dec7fc98f7af7d7d53689d62b429f"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "Two abstract celestial spheres slowly drifting apart in a dark void, soft golden light emanating from the gap.",
+          "provider": "cloudflare",
+          "scene": "opening-2",
+          "sha256": "6e331d9709d146b9133ae032951fa545c5f8a678622ba2a8574b04f6428aa988"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A wide shot of a vast horizon where the sky meets the earth, clear blue sky, golden sun rays breaking through clouds.",
+          "provider": "cloudflare",
+          "scene": "opening-3",
+          "sha256": "00ad1ebe787f779957d6ddbd5666c2718c23c649432fcea99d31497d714a352e"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A silhouette of a person sitting in a quiet, dimly lit room, looking out of a large window at the stars.",
+          "provider": "cloudflare",
+          "scene": "scene-1",
+          "sha256": "31daf781f37b9376af6caea686ec65e90e03b03078bf75ea7007d745f0758b43"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A crack of brilliant light appearing between two dark masses, revealing a vibrant green sprout growing from the earth below.",
+          "provider": "cloudflare",
+          "scene": "scene-3",
+          "sha256": "c9fa6eb9e8ade015b620abfb2860f5b1c95f39336d5e916500beb0d32a3e6ee4"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A close up of clear water droplets falling onto dry soil, creating small ripples and life emerging.",
+          "provider": "cloudflare",
+          "scene": "scene-4",
+          "sha256": "7fd34600520be4d1ec18b05d4de8882682aa326316cd83d8942b527d4dd330a2"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A vast mountain landscape under a clear sky, light rays illuminating the valley, sense of peace and order.",
+          "provider": "cloudflare",
+          "scene": "scene-5",
+          "sha256": "111572f5e78599d71ac578bb632f65acc7a8208935b96d2557ae63d3d1a76fe6"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A path leading towards a bright horizon, soft golden light, inviting and serene atmosphere.",
+          "provider": "cloudflare",
+          "scene": "scene-6",
+          "sha256": "41d9ffb0f709083e7c2856d573167c5d71b29253b694660667441c6efaffc023"
+        },
+        {
+          "kind": "tts",
+          "license_status": "operator-confirmed current usage terms",
+          "license_url": "https://ai.google.dev/gemini-api/terms",
+          "provider": "gemini-tts (gemini-2.5-flash-preview-tts)",
+          "voice": "Algieba"
+        },
+        {
+          "kind": "font",
+          "license": "SIL Open Font License 1.1",
+          "license_url": "https://scripts.sil.org/OFL",
+          "name": "Noto Arabic font package",
+          "path": "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf"
+        }
+      ],
+      "mode": "auto",
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "disabled",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 1,
+          "delivered_to": "make.com",
+          "sha256": "fc29f471c4728a245f32b5326f1821956eaffa455adfdad571cfc2d4571455a7",
+          "status": "published",
+          "video_id": "video-fc29f471c4728a24",
+          "video_url": "https://github.com/said0400/Quran-Cinematic-AI-Factory/releases/download/video-fc29f471c4728a24/video-fc29f471c4728a24.mp4"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "disabled",
+          "video_id": null
+        }
+      },
+      "publication_metadata": {
+        "description": "هل تساءلت يومًا عن معنى الرتق والفتق في القرآن الكريم؟ في هذا الفيديو، نغوص في دلالات الآية التي تصف حالة السماء والأرض قبل أن تصبحا كما نراهما اليوم. نكشف كيف كانت هذه العناصر ملتصقة لا فاصل بينها، وكيف أدى الفتق إلى نزول المطر وخروج النبات، مما جعل الماء أصلًا لكل شيء حي. رحلة تدبرية قصيرة في آيات الخلق لنتأمل عظمة التكوين ودقة البيان الإلهي. تابعني للمزيد من التدبر.\n\nالكلمات المفتاحية: القرآن الكريم، تفسير القرآن، نشأة الكون، الرتق والفتق، آيات الخلق، تدبر القرآن، معاني القرآن، السماء والأرض، إعجاز قرآني، تأملات قرآنية، خلق الكون، الماء والحياة\n\n#القرآن_الكريم #تدبر #تفسير_القرآن #خلق_الكون #آيات #تأمل #الكون #البيان_القرآني",
+        "title": "سر وصف القرآن لنشأة السماء والأرض"
+      },
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-08-q21-30-19d63fc0-report.json",
+      "run_id": "2026-12-08-q21-30-19d63fc0",
+      "script": {
+        "call_to_action": "تابعني لنتدبّر دقة القرآن بحُسبان.",
+        "hook": "ماذا تعني عبارة كانتا رتقًا ففتقناهما في القرآن؟ الجواب يغير نظرتك للكون.",
+        "parts": [
+          {
+            "text": "ماذا تعني عبارة كانتا رتقًا ففتقناهما في القرآن؟ الجواب يغير نظرتك للكون. استمع لهذا الوصف القرآني الدقيق، قال تعالى:",
+            "type": "speech"
+          },
+          {
+            "type": "verse",
+            "verse_index": 1
+          },
+          {
+            "text": "الرتق يعني أنهما كانتا ملتصقتين لا فاصل بينهما، فلا مطر ينزل ولا نبات يخرج. ثم جاء الفتق بقدرة الله، فانفصلتا ليصبح المطر سببًا لكل شيء حي. تأمل كيف تحولت الأرض من كتلة صماء إلى حياة تنبض بفضل هذا الفصل. هذا المشهد يدعونا للتفكر في دقة الخلق.",
+            "type": "speech"
+          }
+        ],
+        "spoken_word_budget": [
+          63,
+          84
+        ],
+        "spoken_words": 82
+      },
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/21:30",
+          "verse_key": "21:30"
+        }
+      ],
+      "status": "published",
+      "topic_id": "q21-30",
+      "updated_at": "2026-12-08T02:05:45.066244+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "background": {
+            "asset_notes": [],
+            "duration_seconds": 79.969,
+            "external_assets": false,
+            "fps": 30,
+            "height": 1920,
+            "image_scenes": 26,
+            "kind": "script_synced_scenes",
+            "operator_supplied_assets": [],
+            "render_height": 960,
+            "render_scale": 0.5,
+            "render_width": 540,
+            "scenes": [
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 3.217,
+                "image": true,
+                "mood": "night",
+                "name": "hook-1",
+                "start": 0.0
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 6.434,
+                "image": true,
+                "mood": "night",
+                "name": "hook-2",
+                "start": 3.217
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 9.651,
+                "image": true,
+                "mood": "day",
+                "name": "hook-3",
+                "start": 6.434
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 12.437,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-1",
+                "start": 9.651
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 15.223,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-2",
+                "start": 12.437
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 18.01,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-3",
+                "start": 15.223
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 20.796,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-4",
+                "start": 18.01
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 23.582,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-5",
+                "start": 20.796
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 27.436,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-6",
+                "start": 23.582
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 31.29,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-7",
+                "start": 27.436
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 35.145,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-8",
+                "start": 31.29
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 38.999,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-9",
+                "start": 35.145
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 42.853,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-10",
+                "start": 38.999
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 46.707,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-11",
+                "start": 42.853
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 49.778,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-12",
+                "start": 46.707
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 52.85,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-13",
+                "start": 49.778
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 55.921,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-14",
+                "start": 52.85
+              },
+              {
+                "elements": [
+                  "seed"
+                ],
+                "end": 58.434,
+                "image": true,
+                "mood": "day",
+                "name": "scene-15",
+                "start": 55.921
+              },
+              {
+                "elements": [
+                  "seed"
+                ],
+                "end": 60.947,
+                "image": true,
+                "mood": "day",
+                "name": "scene-16",
+                "start": 58.434
+              },
+              {
+                "elements": [
+                  "seed"
+                ],
+                "end": 63.46,
+                "image": true,
+                "mood": "day",
+                "name": "scene-17",
+                "start": 60.947
+              },
+              {
+                "elements": [
+                  "rain"
+                ],
+                "end": 65.949,
+                "image": true,
+                "mood": "day",
+                "name": "scene-18",
+                "start": 63.46
+              },
+              {
+                "elements": [
+                  "rain"
+                ],
+                "end": 68.437,
+                "image": true,
+                "mood": "day",
+                "name": "scene-19",
+                "start": 65.949
+              },
+              {
+                "elements": [
+                  "rain"
+                ],
+                "end": 70.926,
+                "image": true,
+                "mood": "day",
+                "name": "scene-20",
+                "start": 68.437
+              },
+              {
+                "elements": [
+                  "mountain"
+                ],
+                "end": 73.382,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-21",
+                "start": 70.926
+              },
+              {
+                "elements": [
+                  "mountain"
+                ],
+                "end": 75.838,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-22",
+                "start": 73.382
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 79.969,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-23",
+                "start": 75.838
+              }
+            ],
+            "speech_timing_sources": {
+              "closing": "estimated",
+              "hook": "estimated",
+              "talk-1": "estimated",
+              "talk-2": "estimated"
+            },
+            "theme_hash": "d41361317e0edace",
+            "width": 1080
+          },
+          "content": {
+            "hashtags": 8,
+            "hook_words": 12,
+            "keywords": 12,
+            "parts": [
+              "speech",
+              "verse",
+              "speech"
+            ],
+            "spoken_word_budget": [
+              63,
+              84
+            ],
+            "spoken_words": 82,
+            "visual_shots": 6
+          },
+          "honorific_occurrences_in_generated_text": 0,
+          "model_content_schema": true,
+          "model_source_review": {
+            "grounded_in_source": true,
+            "needs_review": false,
+            "no_contradiction": true,
+            "no_unsupported_claims": true,
+            "reason": "النص يتوافق مع الآية والتفسير المرفق، حيث شرح معنى الرتق والفتق وعلاقة الماء بالحياة كما ورد في التفسير، ولم يضف ادعاءات خارجية أو أحكاماً شرعية."
+          },
+          "recitation_total_seconds": 23.125,
+          "scene_images": {
+            "entries_reusing_a_neighbour_picture": 0,
+            "generated": 8,
+            "notes": [
+              "الصور الاحتياطية معطلة: اضبط STOCK_LICENSE_CONFIRMED=true بعد مراجعة شروط Pexels وPixabay."
+            ],
+            "providers": [
+              "cloudflare"
+            ],
+            "requested": 8,
+            "shots": 8,
+            "timeline_entries": 26
+          },
+          "topic": {
+            "facts": 0,
+            "id": "q21-30",
+            "question": "ماذا تعني «كانتا رتقًا ففتقناهما»؟"
+          },
+          "verses": [
+            {
+              "label": "21:30",
+              "seconds": 23.125,
+              "text": "أَوَلَمْ يَرَ ٱلَّذِينَ كَفَرُوٓا۟ أَنَّ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ كَانَتَا رَتْقًا فَفَتَقْنَـٰهُمَا ۖ وَجَعَلْنَا مِنَ ٱلْمَآءِ كُلَّ شَىْءٍ حَىٍّ ۖ أَفَلَا يُؤْمِنُونَ",
+              "words": 18
+            }
+          ],
+          "video": {
+            "audio_codec": "aac",
+            "audio_duration_seconds": 79.969,
+            "audio_segments": {
+              "closing": {
+                "end": 79.969,
+                "start": 75.758
+              },
+              "hook": {
+                "end": 9.651,
+                "start": 0.0
+              },
+              "talk-1": {
+                "end": 23.582,
+                "start": 9.651
+              },
+              "talk-2": {
+                "end": 75.758,
+                "start": 46.707
+              },
+              "verse-1": {
+                "end": 46.707,
+                "start": 23.582
+              }
+            },
+            "commentary_pages": {
+              "closing": 1,
+              "hook": 3,
+              "talk-1": 4,
+              "talk-2": 10
+            },
+            "commentary_style": "captions",
+            "dim_strength": 0.3,
+            "duration_seconds": 80.0,
+            "file_size_bytes": 42700462,
+            "font_source": {
+              "license": "SIL Open Font License 1.1",
+              "license_url": "https://scripts.sil.org/OFL",
+              "name": "Noto Arabic font package",
+              "path": "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf"
+            },
+            "fps": 30.0,
+            "height": 1920,
+            "padding_seconds": 0,
+            "path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/final_output.mp4",
+            "recitation_total_seconds": 23.125,
+            "sha256_ready": true,
+            "target_duration_met": true,
+            "tts_word_timing": {
+              "closing": "estimated",
+              "hook": "estimated",
+              "talk-1": "estimated",
+              "talk-2": "estimated"
+            },
+            "valid": true,
+            "verse_count": 1,
+            "video_codec": "h264",
+            "width": 1080
+          }
+        },
+        "status": "validated"
+      },
+      "verse_key": "topic:q21-30",
+      "video_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/final_output.mp4",
+      "video_sha256": "fc29f471c4728a245f32b5326f1821956eaffa455adfdad571cfc2d4571455a7",
+      "visual_plan": {
+        "opening": {
+          "shots": [
+            {
+              "elements": [
+                {
+                  "animation": "fade_in",
+                  "position": "center",
+                  "size": "medium",
+                  "type": "light_rays"
+                }
+              ],
+              "image_prompt": "A close up of an ancient parchment texture with faint glowing lines, dark blue background, mysterious atmosphere.",
+              "mood": "night"
+            },
+            {
+              "elements": [
+                {
+                  "animation": "fade_in",
+                  "position": "center",
+                  "size": "medium",
+                  "type": "light_rays"
+                }
+              ],
+              "image_prompt": "Two abstract celestial spheres slowly drifting apart in a dark void, soft golden light emanating from the gap.",
+              "mood": "night"
+            },
+            {
+              "elements": [
+                {
+                  "animation": "fade_in",
+                  "position": "center",
+                  "size": "medium",
+                  "type": "light_rays"
+                }
+              ],
+              "image_prompt": "A wide shot of a vast horizon where the sky meets the earth, clear blue sky, golden sun rays breaking through clouds.",
+              "mood": "day"
+            }
+          ]
+        },
+        "scenes": [
+          {
+            "elements": [
+              {
+                "animation": "none",
+                "position": "center",
+                "size": "medium",
+                "type": "sitting_person"
+              }
+            ],
+            "image_prompt": "A silhouette of a person sitting in a quiet, dimly lit room, looking out of a large window at the stars.",
+            "mood": "calm",
+            "text_span": "استمع لهذا الوصف",
+            "word_start": 12
+          },
+          {
+            "elements": [
+              {
+                "animation": "pulse",
+                "position": "center",
+                "size": "medium",
+                "type": "cloud"
+              }
+            ],
+            "image_prompt": "Two dark, solid rock-like masses pressed tightly together in space, no light between them, heavy texture.",
+            "mood": "night",
+            "text_span": "الرتق يعني أنهما",
+            "word_start": 19
+          },
+          {
+            "elements": [
+              {
+                "animation": "grow",
+                "position": "center",
+                "size": "medium",
+                "type": "seed"
+              }
+            ],
+            "image_prompt": "A crack of brilliant light appearing between two dark masses, revealing a vibrant green sprout growing from the earth below.",
+            "mood": "day",
+            "text_span": "ثم جاء الفتق",
+            "word_start": 33
+          },
+          {
+            "elements": [
+              {
+                "animation": "fall",
+                "position": "center",
+                "size": "medium",
+                "type": "rain"
+              }
+            ],
+            "image_prompt": "A close up of clear water droplets falling onto dry soil, creating small ripples and life emerging.",
+            "mood": "day",
+            "text_span": "تأمل كيف تحولت",
+            "word_start": 45
+          },
+          {
+            "elements": [
+              {
+                "animation": "none",
+                "position": "center",
+                "size": "medium",
+                "type": "mountain"
+              }
+            ],
+            "image_prompt": "A vast mountain landscape under a clear sky, light rays illuminating the valley, sense of peace and order.",
+            "mood": "calm",
+            "text_span": "هذا المشهد يدعونا",
+            "word_start": 58
+          },
+          {
+            "elements": [
+              {
+                "animation": "walk",
+                "position": "center",
+                "size": "medium",
+                "type": "path"
+              }
+            ],
+            "image_prompt": "A path leading towards a bright horizon, soft golden light, inviting and serene atmosphere.",
+            "mood": "warm",
+            "text_span": "تابعني لنتدبّر دقة",
+            "word_start": 65
+          }
+        ],
+        "visual_theme": "cinematic cosmic atmosphere, deep blue and gold lighting, ethereal nebula textures, calm and meditative pace"
+      }
     }
   ],
   "version": 1

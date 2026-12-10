@@ -39931,6 +39931,899 @@
         ],
         "visual_theme": "cinematic cosmic atmosphere, deep blue and gold lighting, ethereal nebula textures, calm and meditative pace"
       }
+    },
+    {
+      "attempt_count": 1,
+      "created_at": "2026-12-10T03:03:36.798676+00:00",
+      "last_error": null,
+      "local_date": "2026-12-10",
+      "media_sources": [
+        {
+          "external_assets": false,
+          "kind": "procedural_background",
+          "metadata": {
+            "asset_notes": [],
+            "duration_seconds": 69.329,
+            "external_assets": false,
+            "fps": 30,
+            "height": 1920,
+            "image_scenes": 22,
+            "kind": "script_synced_scenes",
+            "operator_supplied_assets": [],
+            "render_height": 960,
+            "render_scale": 0.5,
+            "render_width": 540,
+            "scenes": [
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 4.265,
+                "image": true,
+                "mood": "calm",
+                "name": "hook-1",
+                "start": 0.0
+              },
+              {
+                "elements": [
+                  "house"
+                ],
+                "end": 8.531,
+                "image": true,
+                "mood": "warm",
+                "name": "hook-2",
+                "start": 4.265
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 11.645,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-1",
+                "start": 8.531
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 14.759,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-2",
+                "start": 11.645
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 17.874,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-3",
+                "start": 14.759
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 20.988,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-4",
+                "start": 17.874
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 24.102,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-5",
+                "start": 20.988
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 27.443,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-6",
+                "start": 24.102
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 30.785,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-7",
+                "start": 27.443
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 34.126,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-8",
+                "start": 30.785
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 37.467,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-9",
+                "start": 34.126
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 40.086,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-10",
+                "start": 37.467
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 42.706,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-11",
+                "start": 40.086
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 45.325,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-12",
+                "start": 42.706
+              },
+              {
+                "elements": [
+                  "tree"
+                ],
+                "end": 48.237,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-13",
+                "start": 45.325
+              },
+              {
+                "elements": [
+                  "tree"
+                ],
+                "end": 51.148,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-14",
+                "start": 48.237
+              },
+              {
+                "elements": [
+                  "tree"
+                ],
+                "end": 54.06,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-15",
+                "start": 51.148
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 57.188,
+                "image": true,
+                "mood": "day",
+                "name": "scene-16",
+                "start": 54.06
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 60.316,
+                "image": true,
+                "mood": "day",
+                "name": "scene-17",
+                "start": 57.188
+              },
+              {
+                "elements": [
+                  "stars"
+                ],
+                "end": 63.32,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-18",
+                "start": 60.316
+              },
+              {
+                "elements": [
+                  "stars"
+                ],
+                "end": 66.325,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-19",
+                "start": 63.32
+              },
+              {
+                "elements": [
+                  "stars"
+                ],
+                "end": 69.329,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-20",
+                "start": 66.325
+              }
+            ],
+            "speech_timing_sources": {
+              "closing": "estimated",
+              "hook": "estimated",
+              "talk-1": "estimated",
+              "talk-2": "estimated"
+            },
+            "theme_hash": "a96be696dce471ca",
+            "width": 1080
+          },
+          "provider": "Pillow + FFmpeg"
+        },
+        {
+          "fragment": "20:132",
+          "kind": "quran_text",
+          "license_status": "operator-confirmed right to reproduce source text in published video",
+          "license_url": "https://quran.foundation/",
+          "provider": "Quran Foundation Content API v4",
+          "source_url": "https://apis.quran.foundation/content/api/v4/verses/by_key/20:132",
+          "verse_key": "20:132"
+        },
+        {
+          "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/20.mp3",
+          "fragment": "20:132",
+          "kind": "recitation",
+          "license_status": "operator-confirmed commercial reproduction permission",
+          "license_url": "https://quran.com/privacy",
+          "provider": "Quran Foundation Content API v4",
+          "reciter_id": 7,
+          "reciter_name": "Mishari Rashid al-`Afasy",
+          "source_url": "https://apis.quran.foundation/content/api/v4/chapter_recitations/7/20?segments=true",
+          "verse_key": "20:132"
+        },
+        {
+          "kind": "tafsir",
+          "license_status": "operator-confirmed commercial reproduction permission",
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:132",
+          "verse_key": "20:132"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A close-up of a wooden table with a soft morning sunbeam hitting a small plant, creating a peaceful and reflective mood.",
+          "provider": "cloudflare",
+          "scene": "opening-1",
+          "sha256": "5bd4161c3d627d680134139bc6b4ca0cf7e7a529874c8bc666ec6e2450feb8d3"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A wide shot of a quiet, tidy living room corner with soft curtains blowing gently, suggesting a peaceful home environment.",
+          "provider": "cloudflare",
+          "scene": "opening-2",
+          "sha256": "57c4775382ecb2275541019b87ec19e6f2727f4e7f1aef0956b6c66846e221a7"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A person sitting by a window looking out at a calm garden at dawn, holding a cup of tea, reflecting on life.",
+          "provider": "cloudflare",
+          "scene": "scene-1",
+          "sha256": "6691f13452396d0d2b4ab67b4263a5dba811d3ec4e30bed2afb45c770d9d9810"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A soft light illuminating a simple wooden shelf with a small green plant, symbolizing growth and guidance.",
+          "provider": "cloudflare",
+          "scene": "scene-3",
+          "sha256": "42eaf9800a412eb4bfc3bda2696ee55d0f9e80f819dd12c6b171d25efde236fe"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A path leading through a field of flowers towards a bright horizon, symbolizing a good outcome and hope.",
+          "provider": "cloudflare",
+          "scene": "scene-4",
+          "sha256": "32e27cdeb4382e1aa6b61ce4c80476d8cc4363e37e8d6cc3722695415395b3fd"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A calm sky at dawn with a single star fading, representing the clarity and beauty of deep reflection.",
+          "provider": "cloudflare",
+          "scene": "scene-5",
+          "sha256": "a12baffc6fd0ddb782f6be815e9d8f497f17ab057259aff8524a677f126dd8b4"
+        },
+        {
+          "kind": "tts",
+          "license_status": "operator-confirmed current usage terms",
+          "license_url": "https://ai.google.dev/gemini-api/terms",
+          "provider": "gemini-tts (gemini-2.5-flash-preview-tts)",
+          "voice": "Algieba"
+        },
+        {
+          "kind": "font",
+          "license": "SIL Open Font License 1.1",
+          "license_url": "https://scripts.sil.org/OFL",
+          "name": "Noto Arabic font package",
+          "path": "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf"
+        }
+      ],
+      "mode": "auto",
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "disabled",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 1,
+          "delivered_to": "make.com",
+          "sha256": "804856ba46d784f43a0d713a3b91f6cce8a56591485ae33ec0a08ed1332a6200",
+          "status": "published",
+          "video_id": "video-804856ba46d784f4",
+          "video_url": "https://github.com/said0400/Quran-Cinematic-AI-Factory/releases/download/video-804856ba46d784f4/video-804856ba46d784f4.mp4"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "disabled",
+          "video_id": null
+        }
+      },
+      "publication_metadata": {
+        "description": "هل فكرت يوماً في سر اقتران الأمر بالصلاة بالاصطبار في القرآن؟ في هذا الفيديو نغوص في دلالات الآية الكريمة من سورة طه، لنفهم كيف يوجهنا القرآن نحو المداومة على العبادة داخل البيت، وكيف يربط ذلك بالرزق والتقوى. اكتشف المعنى العميق الذي يغير نظرتك لمسؤوليتك اليومية تجاه أهلك، وكيف أن الاصطبار هو مفتاح العاقبة الصالحة. محتوى هادف ومبسط لتدبر آيات الله في حياتنا اليومية. تابعني للمزيد من التدبر.\n\nالكلمات المفتاحية: الصلاة، الاصطبار، تفسير القرآن، تربية الأهل، تدبر آيات، سورة طه، الرزق والتقوى، المداومة على الصلاة، توجيهات قرآنية، الاستقامة، البيت المسلم\n\n#تدبر #القرآن_الكريم #الصلاة #سورة_طه #تأملات_قرآنية #الاستقامة #الرزق #التقوى #تربية_الأبناء #البيت_المسلم",
+        "title": "لماذا قرن الله أمر الأهل بالصلاة بالاصطبار عليها؟"
+      },
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-10-q20-132-44b3ff55-report.json",
+      "run_id": "2026-12-10-q20-132-44b3ff55",
+      "script": {
+        "call_to_action": "تابعني لنتدبّر دقة القرآن في توجيه حياتنا.",
+        "hook": "لماذا قرن الله أمر الأهل بالصلاة بالاصطبار عليها؟ الجواب يغير نظرتك لمسؤوليتك اليومية.",
+        "parts": [
+          {
+            "text": "لماذا قرن الله أمر الأهل بالصلاة بالاصطبار عليها؟ الجواب يغير نظرتك لمسؤوليتك اليومية. تأمل معي هذا التوجيه الرباني، اسمع، قال تعالى:",
+            "type": "speech"
+          },
+          {
+            "type": "verse",
+            "verse_index": 1
+          },
+          {
+            "text": "الأمر بالصلاة يحتاج إلى نفس طويل، فالاصطبار يعني المداومة والملازمة على أدائها. القرآن يوجهك هنا لتركيز جهدك على العبادة، ويطمئنك بأن الرزق ليس من مسؤوليتك، بل هو وعد إلهي. فالعاقبة الصالحة في الدنيا والآخرة هي ثمرة هذا التقوى والاصطبار. تابعني لنتدبّر دقة القرآن في توجيه حياتنا.",
+            "type": "speech"
+          }
+        ],
+        "spoken_word_budget": [
+          80,
+          107
+        ],
+        "spoken_words": 87
+      },
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/20:132",
+          "verse_key": "20:132"
+        }
+      ],
+      "status": "published",
+      "topic_id": "q20-132",
+      "updated_at": "2026-12-10T03:08:46.848172+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "background": {
+            "asset_notes": [],
+            "duration_seconds": 69.329,
+            "external_assets": false,
+            "fps": 30,
+            "height": 1920,
+            "image_scenes": 22,
+            "kind": "script_synced_scenes",
+            "operator_supplied_assets": [],
+            "render_height": 960,
+            "render_scale": 0.5,
+            "render_width": 540,
+            "scenes": [
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 4.265,
+                "image": true,
+                "mood": "calm",
+                "name": "hook-1",
+                "start": 0.0
+              },
+              {
+                "elements": [
+                  "house"
+                ],
+                "end": 8.531,
+                "image": true,
+                "mood": "warm",
+                "name": "hook-2",
+                "start": 4.265
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 11.645,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-1",
+                "start": 8.531
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 14.759,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-2",
+                "start": 11.645
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 17.874,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-3",
+                "start": 14.759
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 20.988,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-4",
+                "start": 17.874
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 24.102,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-5",
+                "start": 20.988
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 27.443,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-6",
+                "start": 24.102
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 30.785,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-7",
+                "start": 27.443
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 34.126,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-8",
+                "start": 30.785
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 37.467,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-9",
+                "start": 34.126
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 40.086,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-10",
+                "start": 37.467
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 42.706,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-11",
+                "start": 40.086
+              },
+              {
+                "elements": [
+                  "sitting_person"
+                ],
+                "end": 45.325,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-12",
+                "start": 42.706
+              },
+              {
+                "elements": [
+                  "tree"
+                ],
+                "end": 48.237,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-13",
+                "start": 45.325
+              },
+              {
+                "elements": [
+                  "tree"
+                ],
+                "end": 51.148,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-14",
+                "start": 48.237
+              },
+              {
+                "elements": [
+                  "tree"
+                ],
+                "end": 54.06,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-15",
+                "start": 51.148
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 57.188,
+                "image": true,
+                "mood": "day",
+                "name": "scene-16",
+                "start": 54.06
+              },
+              {
+                "elements": [
+                  "path"
+                ],
+                "end": 60.316,
+                "image": true,
+                "mood": "day",
+                "name": "scene-17",
+                "start": 57.188
+              },
+              {
+                "elements": [
+                  "stars"
+                ],
+                "end": 63.32,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-18",
+                "start": 60.316
+              },
+              {
+                "elements": [
+                  "stars"
+                ],
+                "end": 66.325,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-19",
+                "start": 63.32
+              },
+              {
+                "elements": [
+                  "stars"
+                ],
+                "end": 69.329,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-20",
+                "start": 66.325
+              }
+            ],
+            "speech_timing_sources": {
+              "closing": "estimated",
+              "hook": "estimated",
+              "talk-1": "estimated",
+              "talk-2": "estimated"
+            },
+            "theme_hash": "a96be696dce471ca",
+            "width": 1080
+          },
+          "content": {
+            "hashtags": 10,
+            "hook_words": 13,
+            "keywords": 11,
+            "parts": [
+              "speech",
+              "verse",
+              "speech"
+            ],
+            "spoken_word_budget": [
+              80,
+              107
+            ],
+            "spoken_words": 87,
+            "visual_shots": 5
+          },
+          "honorific_occurrences_in_generated_text": 0,
+          "model_content_schema": true,
+          "model_source_review": {
+            "grounded_in_source": true,
+            "needs_review": false,
+            "no_contradiction": true,
+            "no_unsupported_claims": true,
+            "reason": "النص ملتزم بالآية والتفسير المرفق، حيث ربط بين الأمر بالصلاة والاصطبار وبين كفاية الله للرزق والعاقبة الحسنة للتقوى، وهي معانٍ موجودة بوضوح في التفسير."
+          },
+          "recitation_total_seconds": 13.365,
+          "scene_images": {
+            "entries_reusing_a_neighbour_picture": 0,
+            "generated": 6,
+            "notes": [
+              "الصور الاحتياطية معطلة: اضبط STOCK_LICENSE_CONFIRMED=true بعد مراجعة شروط Pexels وPixabay."
+            ],
+            "providers": [
+              "cloudflare"
+            ],
+            "requested": 6,
+            "shots": 6,
+            "timeline_entries": 22
+          },
+          "topic": {
+            "facts": 0,
+            "id": "q20-132",
+            "question": "لماذا قرن الله أمر الأهل بالصلاة بالاصطبار عليها؟"
+          },
+          "verses": [
+            {
+              "label": "20:132",
+              "seconds": 13.365,
+              "text": "وَأْمُرْ أَهْلَكَ بِٱلصَّلَوٰةِ وَٱصْطَبِرْ عَلَيْهَا ۖ لَا نَسْـَٔلُكَ رِزْقًا ۖ نَّحْنُ نَرْزُقُكَ ۗ وَٱلْعَـٰقِبَةُ لِلتَّقْوَىٰ",
+              "words": 12
+            }
+          ],
+          "video": {
+            "audio_codec": "aac",
+            "audio_duration_seconds": 69.329,
+            "audio_segments": {
+              "closing": {
+                "end": 69.329,
+                "start": 64.438
+              },
+              "hook": {
+                "end": 8.531,
+                "start": 0.0
+              },
+              "talk-1": {
+                "end": 24.102,
+                "start": 8.531
+              },
+              "talk-2": {
+                "end": 64.438,
+                "start": 37.467
+              },
+              "verse-1": {
+                "end": 37.467,
+                "start": 24.102
+              }
+            },
+            "commentary_pages": {
+              "closing": 2,
+              "hook": 3,
+              "talk-1": 5,
+              "talk-2": 10
+            },
+            "commentary_style": "captions",
+            "dim_strength": 0.3,
+            "duration_seconds": 69.333,
+            "file_size_bytes": 31910254,
+            "font_source": {
+              "license": "SIL Open Font License 1.1",
+              "license_url": "https://scripts.sil.org/OFL",
+              "name": "Noto Arabic font package",
+              "path": "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf"
+            },
+            "fps": 30.0,
+            "height": 1920,
+            "padding_seconds": 0,
+            "path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/final_output.mp4",
+            "recitation_total_seconds": 13.365,
+            "sha256_ready": true,
+            "target_duration_met": true,
+            "tts_word_timing": {
+              "closing": "estimated",
+              "hook": "estimated",
+              "talk-1": "estimated",
+              "talk-2": "estimated"
+            },
+            "valid": true,
+            "verse_count": 1,
+            "video_codec": "h264",
+            "width": 1080
+          }
+        },
+        "status": "validated"
+      },
+      "verse_key": "topic:q20-132",
+      "video_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/final_output.mp4",
+      "video_sha256": "804856ba46d784f43a0d713a3b91f6cce8a56591485ae33ec0a08ed1332a6200",
+      "visual_plan": {
+        "opening": {
+          "shots": [
+            {
+              "elements": [
+                {
+                  "animation": "float",
+                  "position": "center",
+                  "size": "medium",
+                  "type": "light_rays"
+                }
+              ],
+              "image_prompt": "A close-up of a wooden table with a soft morning sunbeam hitting a small plant, creating a peaceful and reflective mood.",
+              "mood": "calm"
+            },
+            {
+              "elements": [
+                {
+                  "animation": "none",
+                  "position": "center",
+                  "size": "medium",
+                  "type": "house"
+                }
+              ],
+              "image_prompt": "A wide shot of a quiet, tidy living room corner with soft curtains blowing gently, suggesting a peaceful home environment.",
+              "mood": "warm"
+            }
+          ]
+        },
+        "scenes": [
+          {
+            "elements": [
+              {
+                "animation": "none",
+                "position": "right",
+                "size": "medium",
+                "type": "sitting_person"
+              }
+            ],
+            "image_prompt": "A person sitting by a window looking out at a calm garden at dawn, holding a cup of tea, reflecting on life.",
+            "mood": "calm",
+            "text_span": "تأمل معي هذا",
+            "word_start": 13
+          },
+          {
+            "elements": [
+              {
+                "animation": "pulse",
+                "position": "center",
+                "size": "medium",
+                "type": "clock"
+              }
+            ],
+            "image_prompt": "A close-up of an hourglass on a wooden surface, sand flowing steadily, representing the passage of time and patience.",
+            "mood": "day",
+            "text_span": "الأمر بالصلاة يحتاج",
+            "word_start": 21
+          },
+          {
+            "elements": [
+              {
+                "animation": "grow",
+                "position": "center",
+                "size": "medium",
+                "type": "tree"
+              }
+            ],
+            "image_prompt": "A soft light illuminating a simple wooden shelf with a small green plant, symbolizing growth and guidance.",
+            "mood": "warm",
+            "text_span": "القرآن يوجهك هنا",
+            "word_start": 33
+          },
+          {
+            "elements": [
+              {
+                "animation": "walk",
+                "position": "center",
+                "size": "medium",
+                "type": "path"
+              }
+            ],
+            "image_prompt": "A path leading through a field of flowers towards a bright horizon, symbolizing a good outcome and hope.",
+            "mood": "day",
+            "text_span": "فالعاقبة الصالحة في",
+            "word_start": 50
+          },
+          {
+            "elements": [
+              {
+                "animation": "fade_in",
+                "position": "center",
+                "size": "medium",
+                "type": "stars"
+              }
+            ],
+            "image_prompt": "A calm sky at dawn with a single star fading, representing the clarity and beauty of deep reflection.",
+            "mood": "calm",
+            "text_span": "تابعني لنتدبّر دقة",
+            "word_start": 60
+          }
+        ],
+        "visual_theme": "soft morning light, minimalist home interior, warm wooden textures, peaceful atmosphere"
+      }
     }
   ],
   "version": 1

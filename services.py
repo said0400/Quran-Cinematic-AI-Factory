@@ -25,7 +25,7 @@ from urllib.parse import urljoin, urlparse
 
 import requests
 from procedural_background import ANIMATIONS, ELEMENT_TYPES, MOODS, POSITIONS, SIZES, SKY_TYPES
-from scene_images import sanitize_image_prompt, sanitize_theme
+from scene_images import sanitize_image_prompt, sanitize_theme, sanitize_stock_query
 from topics import Topic
 
 QF_API = "https://apis.quran.foundation/content/api/v4"
@@ -622,6 +622,7 @@ _ELEMENT_SCHEMA = {"type": "OBJECT", "properties": {
 }, "required": ["type", "position", "animation"]}
 _SHOT_SCHEMA = {"type": "OBJECT", "properties": {
     "text_span": {"type": "STRING"}, "mood": {"type": "STRING"}, "image_prompt": {"type": "STRING"},
+    "stock_query": {"type": "STRING"},
     "elements": {"type": "ARRAY", "items": _ELEMENT_SCHEMA},
 }, "required": ["text_span", "mood", "image_prompt"]}
 
@@ -742,7 +743,7 @@ MESSAGE_SHOTS = (4, 18)
 
 
 def _clean_scene(raw: Any, label: str) -> dict[str, Any]:
-    """One shot: mood, optional fallback elements, and the (possibly empty) image prompt."""
+    """One shot: mood, optional fallback elements, and the (possibly empty) image prompt and stock query."""
     if not isinstance(raw, dict) or raw.get("mood") not in MOODS:
         raise ContentValidationError(f"مزاج اللقطة {label} غير مسموح أو مفقود.")
     elements = raw.get("elements")
@@ -762,10 +763,11 @@ def _clean_scene(raw: Any, label: str) -> dict[str, Any]:
         taken.add(slot)
         size = item.get("size") if item.get("size") in SIZES else "medium"
         clean.append({"type": item["type"], "position": item["position"], "animation": item["animation"], "size": size})
-    # An unusable prompt only costs this shot its own picture (it reuses a neighbour's or is drawn
-    # procedurally); it never fails the video.
+    # An unusable prompt only costs this shot its own picture (it reuses a neighbour's, is replaced by a stock
+    # photo or is drawn procedurally); it never fails the video.
     return {"mood": raw["mood"], "elements": clean or [dict(DEFAULT_SHOT_ELEMENT)],
-            "image_prompt": sanitize_image_prompt(raw.get("image_prompt"))}
+            "image_prompt": sanitize_image_prompt(raw.get("image_prompt")),
+            "stock_query": sanitize_stock_query(raw.get("stock_query"))}
 
 
 def _shot_list(value: Any, label: str, bounds: tuple[int, int]) -> list[Any]:
@@ -828,6 +830,19 @@ def _verse_quoted_in(speech_tokens: list[str], verse_tokens: list[str]) -> bool:
         return False
     runs = {tuple(verse_tokens[i:i + size]) for i in range(len(verse_tokens) - size + 1)}
     return any(tuple(speech_tokens[i:i + size]) in runs for i in range(len(speech_tokens) - size + 1))
+
+
+REPEAT_RUN_WORDS = 4          # this many consecutive words repeated = the hook/closing was repeated inside the parts
+REPEAT_WINDOW_WORDS = 30      # zone checked: start of the first speech part, end of the last one
+
+
+def _repeats_run(zone: list[str], source: list[str]) -> bool:
+    # True when REPEAT_RUN_WORDS consecutive words of `source` appear in a row inside `zone`.
+    size = min(REPEAT_RUN_WORDS, len(source))
+    if size < 3:
+        return False
+    runs = {tuple(source[i:i + size]) for i in range(len(source) - size + 1)}
+    return any(tuple(zone[i:i + size]) in runs for i in range(len(zone) - size + 1))
 
 
 def validate_generated_script(data: Any, verse_texts: list[str], speech_words: tuple[int, int]) -> dict[str, Any]:
@@ -933,6 +948,14 @@ def validate_generated_script(data: Any, verse_texts: list[str], speech_words: t
     if len(description) < DESCRIPTION_MIN_CHARS:
         raise ContentValidationError("الوصف أقصر من الحد الأدنى.")
     best = max(normalized, key=lambda item: (item["total_score"], item["scores"]["non_misleading"], item["scores"]["relevance"]))
+    hook_tokens = [token for _, token in _norm_tokens(best["text"])]
+    cta_tokens = [token for _, token in _norm_tokens(cta)]
+    first_tokens = [token for _, token in _norm_tokens(speech_texts[0])]
+    last_tokens = [token for _, token in _norm_tokens(speech_texts[-1])]
+    if _repeats_run(first_tokens[:REPEAT_WINDOW_WORDS], hook_tokens):
+        raise ContentValidationError("الهوك مكرر داخل أول جزء كلام؛ يجب أن يبدأ الجزء بالتمهيد للآية مباشرة.")
+    if _repeats_run(last_tokens[-REPEAT_WINDOW_WORDS:], cta_tokens):
+        raise ContentValidationError("الختام مكرر داخل آخر جزء كلام؛ الجملة الختامية حقل مستقل.")
     spoken_words = len(best["text"].split()) + sum(len(text.split()) for text in speech_texts) + len(cta.split())
     low, high = speech_words
     if spoken_words > high + SPEECH_SLACK_WORDS or spoken_words < max(30, low - SPEECH_SLACK_WORDS):
@@ -1017,6 +1040,7 @@ EXAMPLE_SCRIPT = (
     "[كلام] في نفس الآية، وبعدها مباشرة، قال تعالى:\n"
     "[آية] ﴿قُلِ اللَّهُ أَعْلَمُ بِمَا لَبِثُوا﴾\n"
     "[ختام] تابعني لنتدبّر دقة القرآن بحُسبان."
+    "\n(ملاحظة: الهوك والختام حقلان منفصلان، ولا يُكرَّران داخل أجزاء [كلام].)"
 )
 
 
@@ -1133,6 +1157,9 @@ class GeminiContentService:
             "ابدأ بكلام يمهّد للآية الأولى بجملة قصيرة مثل «اسمع، قال تعالى:» (ونوّع الصياغة)، ثم جزء الآية، ثم كلام يعلّق عليها ويشرح ويربطها بالفكرة، وهكذا. "
             "استعمل كل آية مرة واحدة بالترتيب المعطى، ولا تضع آيتين متتاليتين دون كلام بينهما، وانتهِ بجزء كلام. "
             "لا تكتب نص الآية داخل الكلام فالقارئ سيتلوه. "
+            "الهوك والجملة الختامية حقلان مستقلان يُنطقان خارج parts: فلا يبدأ أول جزء كلام بالهوك أو بإعادة صياغته "
+            "(يبدأ مباشرة بالتمهيد مثل «اسمع، قال تعالى:»)، ولا ينتهي آخر جزء كلام بالجملة الختامية أو بما يشبهها، "
+            "بل ينتهي بفكرة الشرح نفسها. "
             f"مجموع الكلمات التي ينطقها المعلّق (الهوك وكل أجزاء الكلام والجملة الختامية) من {low} إلى {high} كلمة، "
             "وزمن تلاوة الآيات محسوب خارج هذا العدد.\n"
             f"3) call_to_action: جملة ختامية قصيرة من {CTA_MIN_WORDS} إلى 30 كلمة تدعو للمتابعة على غرار «تابعني لنتدبّر دقة القرآن بحُسبان»، "
@@ -1151,7 +1178,7 @@ class GeminiContentService:
             "- scenes: لقطة لكل جملة أو عبارة قصيرة من كلامك بعد الهوك (أجزاء الكلام والجملة الختامية) بالترتيب، أي لقطة كل 6 إلى 8 كلمات تقريبًا "
             "(من 6 إلى 16 لقطة)، وتُقسَّم الجملة الطويلة عند الفاصلة. لكل لقطة text_span = أول 3 كلمات من عبارتها منسوخة حرفيًا من كلامك كما كُتب "
             "(لا من نص الآية). وأثناء تلاوة الآية تبقى اللقطة الحالية تحت طبقة داكنة فلا تحتاج لقطة خاصة بها.\n"
-            f"لكل لقطة: text_span، وmood من [{moods}]، وimage_prompt، وعناصر elements اختيارية (حتى 3) تُستعمل رسمًا احتياطيًا فقط: "
+            f"لكل لقطة: text_span، وmood من [{moods}]، وimage_prompt، وstock_query، وعناصر elements اختيارية (حتى 3) تُستعمل رسمًا احتياطيًا فقط: "
             f"type من [{kinds}]، position من [{places}]، animation من [{moves}].\n"
             "قواعد image_prompt (بالإنجليزية فقط، من 20 إلى 60 كلمة، وأقل من 400 حرف): صوّر المعنى الحرفي لتلك العبارة بالذات، "
             "أي ما الذي سيراه المشاهد لو تحولت هذه الجملة إلى مشهد؟ اذكر موضوعًا محددًا (شخص من الخلف أو ظل بعيد، طريق، نافذة، بيت، "
@@ -1161,6 +1188,8 @@ class GeminiContentService:
             "مثال سيئ: The feeling of patience and hope. نوّع الزاوية بين اللقطات المتتالية (واسعة، قريبة على شيء، من الأعلى)، ولا تكرر الصورة نفسها. "
             "ممنوع ذكر الأنبياء والملائكة والصحابة والكعبة والمصحف والوجوه والأشخاص القريبين والكتابة والشعارات والأعلام والروابط، "
             "ولا تذكر الأسلوب الفني فهو يُضاف تلقائيًا، ولا تضف حقائق ليست في المصادر.\n\n"
+            "stock_query لكل لقطة: من كلمتين إلى أربع بالإنجليزية تصف مشهدًا طبيعيًا أو جمادًا يصلح للبحث عن صورة فوتوغرافية "
+            "(مثل «palm tree sunset» أو «open book window light»)، بلا أشخاص ولا وجوه ولا أسماء.\n\n"
             "قبل الإخراج راجع بصمت: هل السؤال الأول يثير الفضول فعلًا؟ هل توجد مفارقة تجعل المشاهد يريد الجواب؟ هل تُكشف المعلومات تدريجيًا؟ "
             "هل في الكلام لحظة مدهشة مصدرها الحقائق أو التفسير؟ هل كل جملة تضيف معلومة جديدة؟ هل يفهم الموضوع من لا يعرفه؟ "
             "هل تدل الآية فعلًا على الفكرة وتبدو برهانًا لها؟ هل كل ادعاء موجود في المصادر؟ هل النهاية تستحق أن يُكمل المشاهد حتى آخر ثانية؟ "
@@ -2317,6 +2346,18 @@ if __name__ == "__main__":
                 with self.assertRaisesRegex(ContentValidationError, "مستهلكة", msg=field):
                     self.validate(**{field: bad})
 
+        def test_hook_and_closing_must_not_be_repeated_inside_the_parts(self):
+            good = self.valid_content()
+            parts = good["parts"]
+            parts[0] = {"type": "speech", "text": good["hook_candidates"][0]["text"] + " اسمع، قال تعالى:"}
+            with self.assertRaisesRegex(ContentValidationError, "الهوك"):
+                self.validate(parts=parts)
+            parts = self.valid_content()["parts"]
+            parts[-1] = {"type": "speech", "text": parts[-1]["text"] + " تابعني لنتدبر دقة القرآن بحسبان"}
+            with self.assertRaisesRegex(ContentValidationError, "الختام"):
+                self.validate(parts=parts)
+            self.validate()
+
         def test_other_field_rules(self):
             good = self.valid_content()
             def broken(**overrides):
@@ -2365,6 +2406,16 @@ if __name__ == "__main__":
             plan = self.validate()["visual_plan"]
             self.assertEqual(plan["scenes"][2]["elements"][0]["type"], "light_rays")      # none given -> default
             self.assertEqual(plan["scenes"][1]["elements"][0]["type"], "cloud")           # given -> kept
+
+        def test_stock_query_is_kept_only_when_it_is_safe_english(self):
+            plan = json.loads(json.dumps(self.valid_content()["visual_plan"]))
+            plan["scenes"][0]["stock_query"] = "Palm tree sunset"
+            plan["scenes"][1]["stock_query"] = "a woman walking"
+            plan["scenes"][2]["stock_query"] = "شجرة نخيل"
+            result = self.validate(visual_plan=plan)["visual_plan"]
+            self.assertEqual(result["scenes"][0]["stock_query"], "palm tree sunset")
+            self.assertEqual((result["scenes"][1]["stock_query"], result["scenes"][2]["stock_query"],
+                              result["scenes"][3]["stock_query"]), ("", "", ""))
 
         def test_a_later_shot_with_unfindable_words_is_dropped_but_too_few_shots_are_rejected(self):
             plan = json.loads(json.dumps(self.valid_content()["visual_plan"]))
@@ -2416,6 +2467,8 @@ if __name__ == "__main__":
             shot = plan["properties"]["scenes"]["items"]
             self.assertTrue({"text_span", "mood", "image_prompt"} <= set(shot["required"]))
             self.assertNotIn("elements", shot["required"])
+            self.assertIn("stock_query", shot["properties"])
+            self.assertNotIn("stock_query", shot["required"])
             self.assertIs(plan["properties"]["opening"]["properties"]["shots"]["items"], shot)
 
         # ----- Prompt and generation loop -----
@@ -2436,6 +2489,8 @@ if __name__ == "__main__":
             self.assertIn("قبل الإخراج راجع بصمت", prompt)
             self.assertIn("image_prompt", prompt)
             self.assertIn("visual_theme", prompt)
+            self.assertIn("stock_query", prompt)
+            self.assertIn("حقلان مستقلان يُنطقان خارج parts", prompt)
             self.assertNotIn("الزاوية المقترحة", prompt)
             bare = GeminiContentService._generation_prompt(
                 self.sample_topic().__class__("t-1", "سؤال طويل بما يكفي هنا؟", self.sample_topic().verses, (), "زاوية خاصة"),

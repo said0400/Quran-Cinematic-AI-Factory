@@ -25,6 +25,7 @@ from procedural_background import (
     apply_images, build_script_timeline, pick_image_keys, render_background, shot_index, timeline_image_keys,
 )
 from scene_images import SceneImageService
+from audio_fx import fx_settings_from_env, process_recitation_clip
 from topics import Topic, TopicError, find_topic, load_topics
 from video_engine import (
     VideoError, align_speech_words, build_script_video, build_verse_layout, media_duration, validate_video,
@@ -206,10 +207,12 @@ class ProductionHistory:
         self.lock_path.parent.mkdir(parents=True, exist_ok=True)
         with self.lock_path.open("a+", encoding="utf-8") as lock:
             fcntl.flock(lock.fileno(), fcntl.LOCK_EX)
-            result = self._read_unlocked()
-            if not self.path.exists():
-                self._write_unlocked(result)
-            fcntl.flock(lock.fileno(), fcntl.LOCK_UN)
+            try:
+                result = self._read_unlocked()
+                if not self.path.exists():
+                    self._write_unlocked(result)
+            finally:
+                fcntl.flock(lock.fileno(), fcntl.LOCK_UN)
         return result
 
     def _write_unlocked(self, payload: dict[str, Any]) -> None:
@@ -235,21 +238,23 @@ class ProductionHistory:
         self.path.parent.mkdir(parents=True, exist_ok=True)
         with self.lock_path.open("a+", encoding="utf-8") as lock:
             fcntl.flock(lock.fileno(), fcntl.LOCK_EX)
-            payload = self._read_unlocked()
-            runs = payload["runs"]
-            index = next((i for i, row in enumerate(runs) if row.get("run_id") == run.get("run_id")), None)
-            if index is None:
-                runs.append(run)
-            else:
-                # Preserve earlier confirmed platform IDs and source data if a later update omitted them.
-                prior = runs[index]
-                merged = {**prior, **run}
-                old_platforms = prior.get("platforms", {})
-                new_platforms = run.get("platforms", {})
-                merged["platforms"] = {**old_platforms, **new_platforms}
-                runs[index] = merged
-            self._write_unlocked(payload)
-            fcntl.flock(lock.fileno(), fcntl.LOCK_UN)
+            try:
+                payload = self._read_unlocked()
+                runs = payload["runs"]
+                index = next((i for i, row in enumerate(runs) if row.get("run_id") == run.get("run_id")), None)
+                if index is None:
+                    runs.append(run)
+                else:
+                    # Preserve earlier confirmed platform IDs and source data if a later update omitted them.
+                    prior = runs[index]
+                    merged = {**prior, **run}
+                    old_platforms = prior.get("platforms", {})
+                    new_platforms = run.get("platforms", {})
+                    merged["platforms"] = {**old_platforms, **new_platforms}
+                    runs[index] = merged
+                self._write_unlocked(payload)
+            finally:
+                fcntl.flock(lock.fileno(), fcntl.LOCK_UN)
 
     def get_runs(self) -> list[dict[str, Any]]:
         return self.load()["runs"]
@@ -561,6 +566,22 @@ def generate_candidate(topic: Topic, attempt: int, mode: str, config: Config, hi
                           "text": fragment_text, "seconds": seconds, "timed_words": timed_words})
             if verse.key not in tafsirs:
                 tafsirs[verse.key] = quran.get_tafsir(verse.key)
+        # Optional styling of the recited audio: all clips or none (never two different voices in one video).
+        fx_settings, fx_reason = fx_settings_from_env()
+        fx_reports: list[dict[str, Any]] = []
+        fx_notes: list[str] = []
+        if fx_settings:
+            try:
+                processed = [process_recitation_clip(item["audio"], work_dir / "fx" / f"{item['audio'].stem}.wav",
+                                                     fx_settings["semitones"], fx_settings["dereverb"]) for item in items]
+            except VideoError as exc:
+                processed = []
+                fx_notes.append(f"عُطّلت المعالجة وبقي الصوت الأصلي: {str(exc)[:200]}")
+            for item, (path, report) in zip(items, processed):
+                item["audio"], item["seconds"] = path, media_duration(path)
+                fx_reports.append({"label": item["label"], **report})
+        checks["recitation_fx"] = {"status": "applied" if fx_reports else "skipped", "reason": fx_reason,
+                                   "clips": fx_reports, "notes": fx_notes}
         recitation_total = sum(item["seconds"] for item in items)
         if mode == "auto" and recitation_total > config.max_recitation_seconds:
             raise CandidateRejected(
@@ -645,29 +666,38 @@ def generate_candidate(topic: Topic, attempt: int, mode: str, config: Config, hi
         video_duration = max(cursor, float(config.target_min))
 
         # 5) Pictures: a new one about every 2.5-3 s. Cut the shots first, then generate only the ones that survive the cut.
+        #    Each shot gets an AI picture, else a free stock photo (stock_query), else it is drawn procedurally.
         timeline = build_script_timeline(ai["visual_plan"], timeline_segments, video_duration)
         shots = shot_index(ai["visual_plan"])
         wanted = pick_image_keys(timeline_image_keys(timeline), config.max_scene_images)
         images = SceneImageService()
         scene_images = images.generate_jobs(
-            [(key, shots[key].get("image_prompt")) for key in wanted], work_dir / "images",
-            config.width, config.height, theme=ai["visual_plan"].get("visual_theme", ""))
+            [(key, shots[key].get("image_prompt"), shots[key].get("stock_query", "")) for key in wanted],
+            work_dir / "images", config.width, config.height, theme=ai["visual_plan"].get("visual_theme", ""))
         apply_images(timeline, scene_images)
         checks["scene_images"] = {
             "shots": len(timeline_image_keys(timeline)),
             "timeline_entries": len(timeline),
             "requested": len(wanted),
             "generated": len(scene_images),
+            "stock_photos": sum(1 for item in scene_images.values() if item.get("kind") == "stock_photo"),
             "entries_reusing_a_neighbour_picture": sum(1 for entry in timeline if entry.get("reused_image")),
             "providers": sorted({item["provider"] for item in scene_images.values()}),
             "notes": images.notes[:12],
         }
         media_items: list[dict[str, Any]] = []
         for key, item in scene_images.items():
-            media_items.append({"kind": "ai_generated_image", "scene": key, "provider": item["provider"],
-                                "model": item["model"], "prompt": item["prompt"], "sha256": item["sha256"],
-                                "license_url": os.getenv("IMAGE_GEN_LICENSE_URL"),
-                                "license_status": "operator-confirmed current provider terms; AI-generated"})
+            if item.get("kind") == "stock_photo":
+                media_items.append({"kind": "stock_photo", "scene": key, "provider": item["provider"],
+                                    "asset_id": item["asset_id"], "creator": item.get("creator"),
+                                    "source_page": item.get("source_page"), "query": item["prompt"],
+                                    "sha256": item["sha256"], "license_url": item["license_url"],
+                                    "license_status": "operator-confirmed provider license; stock photo"})
+            else:
+                media_items.append({"kind": "ai_generated_image", "scene": key, "provider": item["provider"],
+                                    "model": item["model"], "prompt": item["prompt"], "sha256": item["sha256"],
+                                    "license_url": os.getenv("IMAGE_GEN_LICENSE_URL"),
+                                    "license_status": "operator-confirmed current provider terms; AI-generated"})
         background = work_dir / "background.mp4"
         background_info = render_background(
             background, config.width, config.height, config.fps, video_duration, timeline,
@@ -692,6 +722,10 @@ def generate_candidate(topic: Topic, attempt: int, mode: str, config: Config, hi
             tafsirs, media_items, tts.terms_url, tts.voice, getattr(tts, "provider", "edge-tts"))
         row["media_sources"].insert(0, {"kind": "procedural_background", "provider": "Pillow + FFmpeg",
                                         "external_assets": False, "metadata": background_info})
+        if fx_reports:
+            row["media_sources"].append({"kind": "recitation_processing", "provider": "FFmpeg",
+                                         "settings": fx_settings, "clips": fx_reports,
+                                         "license_status": "operator-confirmed right to modify the recitation audio"})
         font_source = video_validation.get("font_source", {})
         row["media_sources"].append({"kind": "font", **font_source})
         validated_video = True
@@ -1113,12 +1147,13 @@ if __name__ == "__main__":
                     "QURAN_TEXT_LICENSE_CONFIRMED": "true", "RECITATION_LICENSE_CONFIRMED": "true",
                     "TAFSIR_COMMERCIAL_LICENSE_VERIFIED": "true", "TTS_TERMS_CONFIRMED": "true",
                     "MAKE_PUBLISH_ENABLED": "false", "CLOUDFLARE_ACCOUNT_ID": "", "CLOUDFLARE_API_TOKEN": "",
-                    "IMAGE_GEN_LICENSE_CONFIRMED": "", "IMAGE_GEN_LICENSE_URL": "",
+                    "IMAGE_GEN_LICENSE_CONFIRMED": "", "IMAGE_GEN_LICENSE_URL": "", "STOCK_LICENSE_CONFIRMED": "",
                 }
                 with patch.dict(os.environ, base):
                     validate_generation_environment()
                     service = SceneImageService()
                     self.assertEqual(service.providers, [])
+                    self.assertEqual(service.stock_providers, [])
                     self.assertEqual(service.generate_jobs([("scene-1", "A quiet road at dawn with mist over the hills")],
                                                            Path("/tmp/none"), 1080, 1920), {})
 
@@ -1344,7 +1379,8 @@ if __name__ == "__main__":
                     patches, captured = self._stand_ins(temp, **fake)
                     environment = {"OUTPUT_DIR": temp, "HISTORY_FILE": temp + "/history.json", "VIDEO_WIDTH": "360",
                                    "VIDEO_HEIGHT": "640", "TARGET_MIN_DURATION": "10", "TARGET_MAX_DURATION": "60",
-                                   "IMAGE_GEN_LICENSE_CONFIRMED": "", **(env or {})}
+                                   "IMAGE_GEN_LICENSE_CONFIRMED": "", "STOCK_LICENSE_CONFIRMED": "",
+                                   "RECITATION_FX_LICENSE_CONFIRMED": "", **(env or {})}
                     with patch.dict(os.environ, environment), ExitStack() as stack:
                         for item in patches:
                             stack.enter_context(item)
@@ -1385,7 +1421,20 @@ if __name__ == "__main__":
                 self.assertTrue(row["video_sha256"])
                 self.assertEqual(checks["scene_images"]["generated"], 0)             # no image provider configured: procedural scenes
                 self.assertTrue(checks["scene_images"]["notes"])
+                self.assertEqual(checks["recitation_fx"]["status"], "skipped")        # not licence-confirmed: original audio
                 self.assertEqual(len(seen["history_rows"]), 1)
+
+            def test_recitation_styling_is_applied_to_every_clip_when_confirmed_and_keeps_the_timings_valid(self):
+                from topics import VerseRef
+                topic = Topic("cave-309", "لماذا لم يقل القرآن ثلاثمائة وتسع سنين مباشرة؟",
+                              (VerseRef(18, 25), VerseRef(18, 26, 1, 3)), ())
+                row, validated, _ = self._generate(topic, env={"RECITATION_FX": "on", "RECITATION_FX_LICENSE_CONFIRMED": "true",
+                                                              "RECITATION_PITCH_SEMITONES": "-3", "RECITATION_DEREVERB": "light"})
+                self.assertTrue(validated)
+                fx = row["verification"]["checks"]["recitation_fx"]
+                self.assertEqual((fx["status"], len(fx["clips"])), ("applied", 2))
+                self.assertTrue(all(abs(c["seconds_after"] - c["seconds_before"]) < 0.12 for c in fx["clips"]))
+                self.assertEqual([s["kind"] for s in row["media_sources"]].count("recitation_processing"), 1)
 
             def test_generated_pictures_are_requested_only_for_the_shots_that_survive_the_cut_and_recorded(self):
                 import io as _io
@@ -1406,7 +1455,7 @@ if __name__ == "__main__":
                 real_service = SceneImageService
 
                 def service():
-                    result = real_service(providers=[Provider()])
+                    result = real_service(providers=[Provider()], stock_providers=[])
                     result._sleep = lambda seconds: None
                     return result
                 topic = Topic("cave-309", "لماذا لم يقل القرآن ثلاثمائة وتسع سنين مباشرة؟", (VerseRef(18, 25), VerseRef(18, 26, 1, 3)), ())

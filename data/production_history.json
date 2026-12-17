@@ -46938,6 +46938,973 @@
         ],
         "visual_theme": "warm golden hour light, soft focus, serene natural landscapes, minimalist aesthetic"
       }
+    },
+    {
+      "attempt_count": 1,
+      "created_at": "2026-12-17T17:57:05.202896+00:00",
+      "last_error": null,
+      "local_date": "2026-12-17",
+      "media_sources": [
+        {
+          "external_assets": false,
+          "kind": "procedural_background",
+          "metadata": {
+            "asset_notes": [],
+            "duration_seconds": 64.969,
+            "external_assets": false,
+            "fps": 30,
+            "height": 1920,
+            "image_scenes": 20,
+            "kind": "script_synced_scenes",
+            "operator_supplied_assets": [],
+            "render_height": 960,
+            "render_scale": 0.5,
+            "render_width": 540,
+            "scenes": [
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 4.165,
+                "image": true,
+                "mood": "day",
+                "name": "hook-1",
+                "start": 0.0
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 8.331,
+                "image": true,
+                "mood": "day",
+                "name": "hook-2",
+                "start": 4.165
+              },
+              {
+                "elements": [
+                  "book"
+                ],
+                "end": 10.982,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-1",
+                "start": 8.331
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 14.909,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-2",
+                "start": 10.982
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 18.837,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-3",
+                "start": 14.909
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 22.764,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-4",
+                "start": 18.837
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 26.692,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-5",
+                "start": 22.764
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 30.619,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-6",
+                "start": 26.692
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 34.547,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-7",
+                "start": 30.619
+              },
+              {
+                "elements": [
+                  "book"
+                ],
+                "end": 36.791,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-8",
+                "start": 34.547
+              },
+              {
+                "elements": [
+                  "book"
+                ],
+                "end": 39.036,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-9",
+                "start": 36.791
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 42.996,
+                "image": true,
+                "mood": "day",
+                "name": "scene-10",
+                "start": 39.036
+              },
+              {
+                "elements": [
+                  "hands"
+                ],
+                "end": 45.312,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-11",
+                "start": 42.996
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 48.974,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-12",
+                "start": 45.312
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 52.336,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-13",
+                "start": 48.974
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 54.615,
+                "image": true,
+                "mood": "day",
+                "name": "scene-14",
+                "start": 52.336
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 56.894,
+                "image": true,
+                "mood": "day",
+                "name": "scene-15",
+                "start": 54.615
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 60.158,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-16",
+                "start": 56.894
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 62.563,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-17",
+                "start": 60.158
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 64.969,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-18",
+                "start": 62.563
+              }
+            ],
+            "speech_timing_sources": {
+              "closing": "estimated",
+              "hook": "estimated",
+              "talk-1": "estimated",
+              "talk-2": "estimated"
+            },
+            "theme_hash": "a2e7ad8a8e717385",
+            "width": 1080
+          },
+          "provider": "Pillow + FFmpeg"
+        },
+        {
+          "fragment": "22:41",
+          "kind": "quran_text",
+          "license_status": "operator-confirmed right to reproduce source text in published video",
+          "license_url": "https://quran.foundation/",
+          "provider": "Quran Foundation Content API v4",
+          "source_url": "https://apis.quran.foundation/content/api/v4/verses/by_key/22:41",
+          "verse_key": "22:41"
+        },
+        {
+          "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/22.mp3",
+          "fragment": "22:41",
+          "kind": "recitation",
+          "license_status": "operator-confirmed commercial reproduction permission",
+          "license_url": "https://quran.com/privacy",
+          "provider": "Quran Foundation Content API v4",
+          "reciter_id": 7,
+          "reciter_name": "Mishari Rashid al-`Afasy",
+          "source_url": "https://apis.quran.foundation/content/api/v4/chapter_recitations/7/22?segments=true",
+          "verse_key": "22:41"
+        },
+        {
+          "kind": "tafsir",
+          "license_status": "operator-confirmed commercial reproduction permission",
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:41",
+          "verse_key": "22:41"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A wide shot of a vast, golden wheat field swaying in the gentle breeze under a clear blue sky, symbolizing potential and growth.",
+          "provider": "cloudflare",
+          "scene": "opening-1",
+          "sha256": "3fbd464a045f2e6396b389d9ea15202486a0405866e03a166e87b8cd1ceed4af"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "Close up of a single ancient stone pillar standing firm in a desert landscape, representing stability and foundation.",
+          "provider": "cloudflare",
+          "scene": "opening-2",
+          "sha256": "eb967b9714812562760f02b1932220613d790c5c941f0ab0a5c113925e14f24d"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "An open antique book resting on a wooden table near a window, with soft sunlight streaming through, creating a peaceful atmosphere.",
+          "provider": "cloudflare",
+          "scene": "scene-1",
+          "sha256": "31e4c739a855cafbb9989f54565eb3b073807f56f10ceb4c3bf545147a55c4b9"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A view from above of a lush green valley with a winding river, representing the earth and the responsibility of stewardship.",
+          "provider": "cloudflare",
+          "scene": "scene-3",
+          "sha256": "b9760bd6612d1ac9bf07d3147dc9ce285fab009e92e46bb5f9dbe5c36fa7e2c4"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A pair of hands gently holding a small plant, symbolizing humility and care for what is entrusted.",
+          "provider": "cloudflare",
+          "scene": "scene-4",
+          "sha256": "7b37ccb2494beeba03f8b63c1f225af443505711f192ff468d90bc9be372eee0"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A quiet, empty space with soft light rays filtering through, suggesting a place of reflection and connection.",
+          "provider": "cloudflare",
+          "scene": "scene-5",
+          "sha256": "26331acfde11db7d4df0e6af3f0c530bd6a6650d9f9ea964e45e0cab694c9090"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A simple wooden bowl with grains, symbolizing sharing and the act of giving to those in need.",
+          "provider": "cloudflare",
+          "scene": "scene-6",
+          "sha256": "4a1fc0d0c1b25c91f5e0396a34b6f1ed57c63c0cdfebf9953f1d139e7ed09a3e"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "Two roads diverging in a forest, representing the choice between good and bad paths.",
+          "provider": "cloudflare",
+          "scene": "scene-7",
+          "sha256": "86f9e3a4acc187865e4a116cc4392538cf8509895b1090b5109b434147ce4275"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A mountain peak reaching towards the sun, symbolizing the ultimate goal and the strength of righteousness.",
+          "provider": "cloudflare",
+          "scene": "scene-8",
+          "sha256": "a1810795d2e0a357666d3fdbcb03a8d9fac4602172cb930dc4c453c61941a206"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A peaceful sunset over a calm sea, reflecting light and tranquility.",
+          "provider": "cloudflare",
+          "scene": "scene-9",
+          "sha256": "e91a0f6b80f54d26749f675fb70d70546ae6eaec02254edc9d71eb2a5e5870d1"
+        },
+        {
+          "kind": "tts",
+          "license_status": "operator-confirmed current usage terms",
+          "license_url": "https://ai.google.dev/gemini-api/terms",
+          "provider": "gemini-tts (gemini-2.5-flash-preview-tts)",
+          "voice": "Algieba"
+        },
+        {
+          "kind": "font",
+          "license": "SIL Open Font License 1.1",
+          "license_url": "https://scripts.sil.org/OFL",
+          "name": "Noto Arabic font package",
+          "path": "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf"
+        }
+      ],
+      "mode": "auto",
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "disabled",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 1,
+          "delivered_to": "make.com",
+          "sha256": "5496aa63aa2b18d4669b2262ebfd3b136ae76dc927ed3f46cf5e0628954cc661",
+          "status": "published",
+          "video_id": "video-5496aa63aa2b18d4",
+          "video_url": "https://github.com/said0400/Quran-Cinematic-AI-Factory/releases/download/video-5496aa63aa2b18d4/video-5496aa63aa2b18d4.mp4"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "disabled",
+          "video_id": null
+        }
+      },
+      "publication_metadata": {
+        "description": "هل التمكين في الأرض مجرد سلطة وقوة؟ نكشف في هذا الفيديو المعايير القرآنية الدقيقة لمن يستخلفهم الله في الأرض. من خلال تدبر الآية الواحدة والأربعين من سورة الحج، نوضح كيف يربط القرآن بين التمكين وبين أفعال محددة كإقامة الصلاة وإيتاء الزكاة والأمر بالمعروف والنهي عن المنكر. اكتشف كيف تكون العاقبة للتقوى في هذا المفهوم القرآني العميق. تابعني لنتدبّر معاني القرآن الكريم في حياتنا.\n\nالكلمات المفتاحية: التمكين في الأرض، تفسير سورة الحج، معاني القرآن، تدبر آيات الله، صفات المؤمنين، الاستخلاف في الأرض، إقامة الصلاة، إيتاء الزكاة، الأمر بالمعروف، النهي عن المنكر، العاقبة للتقوى، فهم القرآن\n\n#القرآن_الكريم #تدبر #سورة_الحج #التمكين #تفسير #آيات #قيم_إسلامية #تأملات_قرآنية #التقوى #استخلاف",
+        "title": "صفات من يمكّنهم الله في الأرض"
+      },
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-17-q22-41-3900a30f-report.json",
+      "run_id": "2026-12-17-q22-41-3900a30f",
+      "script": {
+        "call_to_action": "تابعني لنتدبّر معاني القرآن الكريم في حياتنا.",
+        "hook": "ما هي الصفات الحقيقية التي تجعل الإنسان مستحقاً للتمكين في الأرض؟ الجواب يغير نظرتك تماماً.",
+        "parts": [
+          {
+            "text": "اسمع، قال تعالى:",
+            "type": "speech"
+          },
+          {
+            "type": "verse",
+            "verse_index": 1
+          },
+          {
+            "text": "هؤلاء هم من وعدهم الله بالنصر، فإذا مكنهم في الأرض واستخلفهم فيها، لا يغترون بالقوة، بل يقيمون الصلاة في أوقاتها، ويؤدون الزكاة لمستحقيها، ويأمرون بالمعروف وينهون عن المنكر، فالعاقبة دائماً للتقوى.",
+            "type": "speech"
+          }
+        ],
+        "spoken_word_budget": [
+          62,
+          83
+        ],
+        "spoken_words": 56
+      },
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/22:41",
+          "verse_key": "22:41"
+        }
+      ],
+      "status": "published",
+      "topic_id": "q22-41",
+      "updated_at": "2026-12-17T18:00:07.915684+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "background": {
+            "asset_notes": [],
+            "duration_seconds": 64.969,
+            "external_assets": false,
+            "fps": 30,
+            "height": 1920,
+            "image_scenes": 20,
+            "kind": "script_synced_scenes",
+            "operator_supplied_assets": [],
+            "render_height": 960,
+            "render_scale": 0.5,
+            "render_width": 540,
+            "scenes": [
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 4.165,
+                "image": true,
+                "mood": "day",
+                "name": "hook-1",
+                "start": 0.0
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 8.331,
+                "image": true,
+                "mood": "day",
+                "name": "hook-2",
+                "start": 4.165
+              },
+              {
+                "elements": [
+                  "book"
+                ],
+                "end": 10.982,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-1",
+                "start": 8.331
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 14.909,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-2",
+                "start": 10.982
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 18.837,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-3",
+                "start": 14.909
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 22.764,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-4",
+                "start": 18.837
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 26.692,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-5",
+                "start": 22.764
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 30.619,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-6",
+                "start": 26.692
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 34.547,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-7",
+                "start": 30.619
+              },
+              {
+                "elements": [
+                  "book"
+                ],
+                "end": 36.791,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-8",
+                "start": 34.547
+              },
+              {
+                "elements": [
+                  "book"
+                ],
+                "end": 39.036,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-9",
+                "start": 36.791
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 42.996,
+                "image": true,
+                "mood": "day",
+                "name": "scene-10",
+                "start": 39.036
+              },
+              {
+                "elements": [
+                  "hands"
+                ],
+                "end": 45.312,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-11",
+                "start": 42.996
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 48.974,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-12",
+                "start": 45.312
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 52.336,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-13",
+                "start": 48.974
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 54.615,
+                "image": true,
+                "mood": "day",
+                "name": "scene-14",
+                "start": 52.336
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 56.894,
+                "image": true,
+                "mood": "day",
+                "name": "scene-15",
+                "start": 54.615
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 60.158,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-16",
+                "start": 56.894
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 62.563,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-17",
+                "start": 60.158
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 64.969,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-18",
+                "start": 62.563
+              }
+            ],
+            "speech_timing_sources": {
+              "closing": "estimated",
+              "hook": "estimated",
+              "talk-1": "estimated",
+              "talk-2": "estimated"
+            },
+            "theme_hash": "a2e7ad8a8e717385",
+            "width": 1080
+          },
+          "content": {
+            "hashtags": 10,
+            "hook_words": 15,
+            "keywords": 12,
+            "parts": [
+              "speech",
+              "verse",
+              "speech"
+            ],
+            "spoken_word_budget": [
+              62,
+              83
+            ],
+            "spoken_words": 56,
+            "visual_shots": 9
+          },
+          "honorific_occurrences_in_generated_text": 0,
+          "model_content_schema": true,
+          "model_source_review": {
+            "grounded_in_source": true,
+            "needs_review": false,
+            "no_contradiction": true,
+            "no_unsupported_claims": true,
+            "reason": "النص ملتزم بالآية والتفسير المرفق، والادعاءات الواردة فيه مستمدة منهما، ولا يوجد أي خروج عن المصادر المحددة."
+          },
+          "recitation_fx": {
+            "clips": [],
+            "notes": [],
+            "reason": "معطل: أكد أن ترخيص التلاوة يسمح بتعديل الصوت عبر RECITATION_FX_LICENSE_CONFIRMED=true",
+            "status": "skipped"
+          },
+          "recitation_total_seconds": 23.565,
+          "scene_images": {
+            "entries_reusing_a_neighbour_picture": 0,
+            "generated": 10,
+            "notes": [
+              "الصور الاحتياطية معطلة: اضبط STOCK_LICENSE_CONFIRMED=true بعد مراجعة شروط Pexels وPixabay."
+            ],
+            "providers": [
+              "cloudflare"
+            ],
+            "requested": 10,
+            "shots": 10,
+            "stock_photos": 0,
+            "timeline_entries": 20
+          },
+          "topic": {
+            "facts": 0,
+            "id": "q22-41",
+            "question": "ما صفات من يمكّنهم الله في الأرض؟"
+          },
+          "verses": [
+            {
+              "label": "22:41",
+              "seconds": 23.565,
+              "text": "ٱلَّذِينَ إِن مَّكَّنَّـٰهُمْ فِى ٱلْأَرْضِ أَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ وَأَمَرُوا۟ بِٱلْمَعْرُوفِ وَنَهَوْا۟ عَنِ ٱلْمُنكَرِ ۗ وَلِلَّهِ عَـٰقِبَةُ ٱلْأُمُورِ",
+              "words": 17
+            }
+          ],
+          "video": {
+            "audio_codec": "aac",
+            "audio_duration_seconds": 64.969,
+            "audio_segments": {
+              "closing": {
+                "end": 64.969,
+                "start": 60.078
+              },
+              "hook": {
+                "end": 8.331,
+                "start": 0.0
+              },
+              "talk-1": {
+                "end": 10.982,
+                "start": 8.331
+              },
+              "talk-2": {
+                "end": 60.078,
+                "start": 34.547
+              },
+              "verse-1": {
+                "end": 34.547,
+                "start": 10.982
+              }
+            },
+            "commentary_pages": {
+              "closing": 2,
+              "hook": 3,
+              "talk-1": 1,
+              "talk-2": 7
+            },
+            "commentary_style": "captions",
+            "dim_strength": 0.3,
+            "duration_seconds": 65.0,
+            "file_size_bytes": 27413485,
+            "font_source": {
+              "license": "SIL Open Font License 1.1",
+              "license_url": "https://scripts.sil.org/OFL",
+              "name": "Noto Arabic font package",
+              "path": "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf"
+            },
+            "fps": 30.0,
+            "height": 1920,
+            "padding_seconds": 0,
+            "path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/final_output.mp4",
+            "recitation_total_seconds": 23.565,
+            "sha256_ready": true,
+            "target_duration_met": true,
+            "tts_word_timing": {
+              "closing": "estimated",
+              "hook": "estimated",
+              "talk-1": "estimated",
+              "talk-2": "estimated"
+            },
+            "valid": true,
+            "verse_count": 1,
+            "video_codec": "h264",
+            "width": 1080
+          }
+        },
+        "status": "validated"
+      },
+      "verse_key": "topic:q22-41",
+      "video_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/final_output.mp4",
+      "video_sha256": "5496aa63aa2b18d4669b2262ebfd3b136ae76dc927ed3f46cf5e0628954cc661",
+      "visual_plan": {
+        "opening": {
+          "shots": [
+            {
+              "elements": [
+                {
+                  "animation": "fade_in",
+                  "position": "center",
+                  "size": "medium",
+                  "type": "light_rays"
+                }
+              ],
+              "image_prompt": "A wide shot of a vast, golden wheat field swaying in the gentle breeze under a clear blue sky, symbolizing potential and growth.",
+              "mood": "day",
+              "stock_query": "golden wheat field"
+            },
+            {
+              "elements": [
+                {
+                  "animation": "fade_in",
+                  "position": "center",
+                  "size": "medium",
+                  "type": "light_rays"
+                }
+              ],
+              "image_prompt": "Close up of a single ancient stone pillar standing firm in a desert landscape, representing stability and foundation.",
+              "mood": "day",
+              "stock_query": "stone pillar desert"
+            }
+          ]
+        },
+        "scenes": [
+          {
+            "elements": [
+              {
+                "animation": "fade_in",
+                "position": "center",
+                "size": "medium",
+                "type": "book"
+              }
+            ],
+            "image_prompt": "An open antique book resting on a wooden table near a window, with soft sunlight streaming through, creating a peaceful atmosphere.",
+            "mood": "calm",
+            "stock_query": "open book window",
+            "text_span": "اسمع، قال تعالى:",
+            "word_start": 0
+          },
+          {
+            "elements": [
+              {
+                "animation": "float",
+                "position": "center",
+                "size": "medium",
+                "type": "path"
+              }
+            ],
+            "image_prompt": "A path leading towards a bright horizon at dawn, symbolizing the journey and the promise of a better outcome.",
+            "mood": "warm",
+            "stock_query": "path at dawn",
+            "text_span": "هؤلاء هم من",
+            "word_start": 3
+          },
+          {
+            "elements": [
+              {
+                "animation": "fade_in",
+                "position": "center",
+                "size": "medium",
+                "type": "light_rays"
+              }
+            ],
+            "image_prompt": "A view from above of a lush green valley with a winding river, representing the earth and the responsibility of stewardship.",
+            "mood": "day",
+            "stock_query": "green valley river",
+            "text_span": "مكنهم في الأرض",
+            "word_start": 10
+          },
+          {
+            "elements": [
+              {
+                "animation": "pulse",
+                "position": "center",
+                "size": "medium",
+                "type": "hands"
+              }
+            ],
+            "image_prompt": "A pair of hands gently holding a small plant, symbolizing humility and care for what is entrusted.",
+            "mood": "calm",
+            "stock_query": "hands holding plant",
+            "text_span": "لا يغترون بالقوة،",
+            "word_start": 15
+          },
+          {
+            "elements": [
+              {
+                "animation": "fade_in",
+                "position": "center",
+                "size": "medium",
+                "type": "light_rays"
+              }
+            ],
+            "image_prompt": "A quiet, empty space with soft light rays filtering through, suggesting a place of reflection and connection.",
+            "mood": "calm",
+            "stock_query": "light rays interior",
+            "text_span": "بل يقيمون الصلاة",
+            "word_start": 18
+          },
+          {
+            "elements": [
+              {
+                "animation": "fade_in",
+                "position": "center",
+                "size": "medium",
+                "type": "light_rays"
+              }
+            ],
+            "image_prompt": "A simple wooden bowl with grains, symbolizing sharing and the act of giving to those in need.",
+            "mood": "warm",
+            "stock_query": "wooden bowl grains",
+            "text_span": "ويؤدون الزكاة لمستحقيها،",
+            "word_start": 23
+          },
+          {
+            "elements": [
+              {
+                "animation": "fade_in",
+                "position": "center",
+                "size": "medium",
+                "type": "light_rays"
+              }
+            ],
+            "image_prompt": "Two roads diverging in a forest, representing the choice between good and bad paths.",
+            "mood": "day",
+            "stock_query": "forest path fork",
+            "text_span": "ويأمرون بالمعروف وينهون",
+            "word_start": 26
+          },
+          {
+            "elements": [
+              {
+                "animation": "fade_in",
+                "position": "center",
+                "size": "medium",
+                "type": "light_rays"
+              }
+            ],
+            "image_prompt": "A mountain peak reaching towards the sun, symbolizing the ultimate goal and the strength of righteousness.",
+            "mood": "warm",
+            "stock_query": "mountain peak sun",
+            "text_span": "فالعاقبة دائماً للتقوى.",
+            "word_start": 31
+          },
+          {
+            "elements": [
+              {
+                "animation": "fade_in",
+                "position": "center",
+                "size": "medium",
+                "type": "light_rays"
+              }
+            ],
+            "image_prompt": "A peaceful sunset over a calm sea, reflecting light and tranquility.",
+            "mood": "calm",
+            "stock_query": "calm sea sunset",
+            "text_span": "تابعني لنتدبّر معاني",
+            "word_start": 34
+          }
+        ],
+        "visual_theme": "soft morning light, golden hour, serene landscapes, minimalist aesthetic, calm atmosphere"
+      }
     }
   ],
   "version": 1

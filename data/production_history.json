@@ -54991,6 +54991,885 @@
         ],
         "visual_theme": "soft natural light, minimalist aesthetic, calm desert landscape, warm earth tones, high contrast shadows"
       }
+    },
+    {
+      "attempt_count": 1,
+      "created_at": "2026-12-25T18:44:47.791858+00:00",
+      "last_error": null,
+      "local_date": "2026-12-25",
+      "media_sources": [
+        {
+          "external_assets": false,
+          "kind": "procedural_background",
+          "metadata": {
+            "asset_notes": [],
+            "duration_seconds": 72.949,
+            "external_assets": false,
+            "fps": 30,
+            "height": 1920,
+            "image_scenes": 23,
+            "kind": "script_synced_scenes",
+            "operator_supplied_assets": [],
+            "render_height": 960,
+            "render_scale": 0.5,
+            "render_width": 540,
+            "scenes": [
+              {
+                "elements": [
+                  "scale"
+                ],
+                "end": 2.364,
+                "image": true,
+                "mood": "calm",
+                "name": "hook-1",
+                "start": 0.0
+              },
+              {
+                "elements": [
+                  "scale"
+                ],
+                "end": 4.727,
+                "image": true,
+                "mood": "calm",
+                "name": "hook-2",
+                "start": 2.364
+              },
+              {
+                "elements": [
+                  "scale"
+                ],
+                "end": 7.091,
+                "image": true,
+                "mood": "calm",
+                "name": "hook-3",
+                "start": 4.727
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 9.837,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-1",
+                "start": 7.091
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 12.582,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-2",
+                "start": 9.837
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 16.469,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-3",
+                "start": 12.582
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 20.356,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-4",
+                "start": 16.469
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 24.244,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-5",
+                "start": 20.356
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 28.131,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-6",
+                "start": 24.244
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 32.018,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-7",
+                "start": 28.131
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 35.905,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-8",
+                "start": 32.018
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 39.793,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-9",
+                "start": 35.905
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 43.68,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-10",
+                "start": 39.793
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 47.567,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-11",
+                "start": 43.68
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 50.761,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-12",
+                "start": 47.567
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 53.955,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-13",
+                "start": 50.761
+              },
+              {
+                "elements": [
+                  "tree"
+                ],
+                "end": 56.584,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-14",
+                "start": 53.955
+              },
+              {
+                "elements": [
+                  "tree"
+                ],
+                "end": 59.212,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-15",
+                "start": 56.584
+              },
+              {
+                "elements": [
+                  "tree"
+                ],
+                "end": 61.841,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-16",
+                "start": 59.212
+              },
+              {
+                "elements": [
+                  "wave"
+                ],
+                "end": 64.618,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-17",
+                "start": 61.841
+              },
+              {
+                "elements": [
+                  "wave"
+                ],
+                "end": 67.395,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-18",
+                "start": 64.618
+              },
+              {
+                "elements": [
+                  "wave"
+                ],
+                "end": 70.172,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-19",
+                "start": 67.395
+              },
+              {
+                "elements": [
+                  "wave"
+                ],
+                "end": 72.949,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-20",
+                "start": 70.172
+              }
+            ],
+            "speech_timing_sources": {
+              "closing": "estimated",
+              "hook": "estimated",
+              "talk-1": "estimated",
+              "talk-2": "estimated"
+            },
+            "theme_hash": "918bae48eeca8637",
+            "width": 1080
+          },
+          "provider": "Pillow + FFmpeg"
+        },
+        {
+          "fragment": "24:37",
+          "kind": "quran_text",
+          "license_status": "operator-confirmed right to reproduce source text in published video",
+          "license_url": "https://quran.foundation/",
+          "provider": "Quran Foundation Content API v4",
+          "source_url": "https://apis.quran.foundation/content/api/v4/verses/by_key/24:37",
+          "verse_key": "24:37"
+        },
+        {
+          "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/24.mp3",
+          "fragment": "24:37",
+          "kind": "recitation",
+          "license_status": "operator-confirmed commercial reproduction permission",
+          "license_url": "https://quran.com/privacy",
+          "provider": "Quran Foundation Content API v4",
+          "reciter_id": 7,
+          "reciter_name": "Mishari Rashid al-`Afasy",
+          "source_url": "https://apis.quran.foundation/content/api/v4/chapter_recitations/7/24?segments=true",
+          "verse_key": "24:37"
+        },
+        {
+          "kind": "tafsir",
+          "license_status": "operator-confirmed commercial reproduction permission",
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/24:37",
+          "verse_key": "24:37"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A busy marketplace seen from a distance, blurred movement of people, soft morning sunlight filtering through, a single stationary scale in the foreground.",
+          "provider": "cloudflare",
+          "scene": "opening-1",
+          "sha256": "a152dfc35695b6ce8f740d679f2119e1fff884faa31011b17c97874f8232e39c"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A quiet corner of a room with a wooden table, a single ray of light hitting a plain surface, dust particles dancing in the air.",
+          "provider": "cloudflare",
+          "scene": "scene-1",
+          "sha256": "0763628f5c135b2790341ff8e254c81786b6b6de473ccd2d0317db803eeb8c3d"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A view of a vast horizon at sunset, the sky shifting colors from orange to deep blue, a single tree silhouette on the edge.",
+          "provider": "cloudflare",
+          "scene": "scene-3",
+          "sha256": "818b5685248f0f87e67971b8cb95dba747d2964b67fd5c2fc0c24b9c51ebce18"
+        },
+        {
+          "kind": "ai_generated_image",
+          "license_status": "operator-confirmed current provider terms; AI-generated",
+          "license_url": "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/",
+          "model": "@cf/black-forest-labs/flux-1-schnell",
+          "prompt": "A calm lake reflecting the sky, ripples moving slowly towards the shore, a sense of stillness and depth.",
+          "provider": "cloudflare",
+          "scene": "scene-4",
+          "sha256": "50f3d0f0814e6a8424455be0c9da37294b313822aa357cd38c896737242d852d"
+        },
+        {
+          "kind": "tts",
+          "license_status": "operator-confirmed current usage terms",
+          "license_url": "https://ai.google.dev/gemini-api/terms",
+          "provider": "gemini-tts (gemini-2.5-flash-preview-tts)",
+          "voice": "Algieba"
+        },
+        {
+          "kind": "font",
+          "license": "SIL Open Font License 1.1",
+          "license_url": "https://scripts.sil.org/OFL",
+          "name": "Noto Arabic font package",
+          "path": "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf"
+        }
+      ],
+      "mode": "auto",
+      "platforms": {
+        "facebook": {
+          "attempts": 0,
+          "status": "disabled",
+          "video_id": null
+        },
+        "make": {
+          "attempts": 1,
+          "delivered_to": "make.com",
+          "sha256": "0ebcbed9c35696e77cf66e353c890d68604317315b77a3056057b7d17db31f48",
+          "status": "published",
+          "video_id": "video-0ebcbed9c35696e7",
+          "video_url": "https://github.com/said0400/Quran-Cinematic-AI-Factory/releases/download/video-0ebcbed9c35696e7/video-0ebcbed9c35696e7.mp4"
+        },
+        "youtube": {
+          "attempts": 0,
+          "status": "disabled",
+          "video_id": null
+        }
+      },
+      "publication_metadata": {
+        "description": "هل تساءلت يوماً كيف يمكن للإنسان أن يعيش في قلب معترك الحياة وتجارتها، ومع ذلك يظل قلبه معلقاً بالله؟ في هذا الفيديو، نتأمل في صفات رجال لا تلهيهم الدنيا عن الآخرة، وكيف يجمعون بين السعي في الرزق والخشوع في الصلاة. نكشف من خلال الآيات الكريمة كيف يضبط الخوف من يوم القيامة ميزان القلب، ليظل ثابتاً وسط تقلبات الحياة. اكتشف المعنى العميق للثبات النفسي والروحي الذي يغفل عنه الكثيرون في زحمة العمل. تابعني للمزيد من التدبر في آيات القرآن.\n\nالكلمات المفتاحية: ذكر الله، الرزق والعبادة، توازن الحياة، تدبر القرآن، الخشوع في الصلاة، العمل والآخرة، القلب المطمئن، معاني القرآن، الرزق الحلال، الخوف من الله\n\n#تدبر #القرآن_الكريم #ذكر_الله #توازن_الحياة #الرزق #العبادة #الطمأنينة #آيات #تطوير_الذات #الآخرة",
+        "title": "كيف توازن بين عملك وذكر الله في قلبك؟"
+      },
+      "report_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/reports/2026-12-25-q24-37-aa23f832-report.json",
+      "run_id": "2026-12-25-q24-37-aa23f832",
+      "script": {
+        "call_to_action": "شاركنا تدبّرك، وتابعني لنستمر في فهم دلالات القرآن.",
+        "hook": "كيف يجمع الإنسان بين صخب التجارة في الأسواق وخشوع القلب في الصلاة؟",
+        "parts": [
+          {
+            "text": "تأمل في حال هؤلاء الرجال، اسمع، قال تعالى:",
+            "type": "speech"
+          },
+          {
+            "type": "verse",
+            "verse_index": 1
+          },
+          {
+            "text": "لا تشغلهم صفقات البيع عن ذكر الله، ولا عن إقامة الصلاة، لأن قلوبهم خائفة من يوم تتقلب فيه القلوب والأبصار بين الرجاء والخوف، فاستقر في يقينهم أن الآخرة هي الباقية.",
+            "type": "speech"
+          }
+        ],
+        "spoken_word_budget": [
+          42,
+          57
+        ],
+        "spoken_words": 58
+      },
+      "source_tafsir": [
+        {
+          "commercial_license_verified_by_operator": true,
+          "license_url": "https://quran.com/privacy",
+          "resource_id": 16,
+          "source_name": "المیسر",
+          "source_url": "https://apis.quran.foundation/content/api/v4/tafsirs/16/by_ayah/24:37",
+          "verse_key": "24:37"
+        }
+      ],
+      "status": "published",
+      "topic_id": "q24-37",
+      "updated_at": "2026-12-25T18:48:27.321938+00:00",
+      "verification": {
+        "checks": {
+          "audio_content_identity": {
+            "audio_sent_to_gemini": false,
+            "basis": "Quran Foundation verse key and word-level timestamps only",
+            "status": "not_independently_transcribed"
+          },
+          "background": {
+            "asset_notes": [],
+            "duration_seconds": 72.949,
+            "external_assets": false,
+            "fps": 30,
+            "height": 1920,
+            "image_scenes": 23,
+            "kind": "script_synced_scenes",
+            "operator_supplied_assets": [],
+            "render_height": 960,
+            "render_scale": 0.5,
+            "render_width": 540,
+            "scenes": [
+              {
+                "elements": [
+                  "scale"
+                ],
+                "end": 2.364,
+                "image": true,
+                "mood": "calm",
+                "name": "hook-1",
+                "start": 0.0
+              },
+              {
+                "elements": [
+                  "scale"
+                ],
+                "end": 4.727,
+                "image": true,
+                "mood": "calm",
+                "name": "hook-2",
+                "start": 2.364
+              },
+              {
+                "elements": [
+                  "scale"
+                ],
+                "end": 7.091,
+                "image": true,
+                "mood": "calm",
+                "name": "hook-3",
+                "start": 4.727
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 9.837,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-1",
+                "start": 7.091
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 12.582,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-2",
+                "start": 9.837
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 16.469,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-3",
+                "start": 12.582
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 20.356,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-4",
+                "start": 16.469
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 24.244,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-5",
+                "start": 20.356
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 28.131,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-6",
+                "start": 24.244
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 32.018,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-7",
+                "start": 28.131
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 35.905,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-8",
+                "start": 32.018
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 39.793,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-9",
+                "start": 35.905
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 43.68,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-10",
+                "start": 39.793
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 47.567,
+                "image": true,
+                "mood": "calm",
+                "name": "recitation-11",
+                "start": 43.68
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 50.761,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-12",
+                "start": 47.567
+              },
+              {
+                "elements": [
+                  "light_rays"
+                ],
+                "end": 53.955,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-13",
+                "start": 50.761
+              },
+              {
+                "elements": [
+                  "tree"
+                ],
+                "end": 56.584,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-14",
+                "start": 53.955
+              },
+              {
+                "elements": [
+                  "tree"
+                ],
+                "end": 59.212,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-15",
+                "start": 56.584
+              },
+              {
+                "elements": [
+                  "tree"
+                ],
+                "end": 61.841,
+                "image": true,
+                "mood": "warm",
+                "name": "scene-16",
+                "start": 59.212
+              },
+              {
+                "elements": [
+                  "wave"
+                ],
+                "end": 64.618,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-17",
+                "start": 61.841
+              },
+              {
+                "elements": [
+                  "wave"
+                ],
+                "end": 67.395,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-18",
+                "start": 64.618
+              },
+              {
+                "elements": [
+                  "wave"
+                ],
+                "end": 70.172,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-19",
+                "start": 67.395
+              },
+              {
+                "elements": [
+                  "wave"
+                ],
+                "end": 72.949,
+                "image": true,
+                "mood": "calm",
+                "name": "scene-20",
+                "start": 70.172
+              }
+            ],
+            "speech_timing_sources": {
+              "closing": "estimated",
+              "hook": "estimated",
+              "talk-1": "estimated",
+              "talk-2": "estimated"
+            },
+            "theme_hash": "918bae48eeca8637",
+            "width": 1080
+          },
+          "content": {
+            "hashtags": 10,
+            "hook_words": 12,
+            "keywords": 10,
+            "parts": [
+              "speech",
+              "verse",
+              "speech"
+            ],
+            "spoken_word_budget": [
+              42,
+              57
+            ],
+            "spoken_words": 58,
+            "visual_shots": 4
+          },
+          "honorific_occurrences_in_generated_text": 0,
+          "model_content_schema": true,
+          "model_source_review": {
+            "grounded_in_source": true,
+            "needs_review": false,
+            "no_contradiction": true,
+            "no_unsupported_claims": true,
+            "reason": "النص يعتمد على الآية والتفسير المرفق بشكل دقيق، والادعاءات الواردة فيه متوافقة مع المعاني المذكورة في المصادر دون إضافة أحكام شرعية أو ادعاءات غيبية خارجة عن سياق الآية."
+          },
+          "recitation_fx": {
+            "clips": [],
+            "notes": [],
+            "reason": "معطل: أكد أن ترخيص التلاوة يسمح بتعديل الصوت عبر RECITATION_FX_LICENSE_CONFIRMED=true",
+            "status": "skipped"
+          },
+          "recitation_total_seconds": 34.985,
+          "scene_images": {
+            "entries_reusing_a_neighbour_picture": 0,
+            "generated": 4,
+            "notes": [
+              "الصور الاحتياطية معطلة: اضبط STOCK_LICENSE_CONFIRMED=true بعد مراجعة شروط Pexels وPixabay."
+            ],
+            "providers": [
+              "cloudflare"
+            ],
+            "requested": 4,
+            "shots": 4,
+            "stock_photos": 0,
+            "timeline_entries": 23
+          },
+          "topic": {
+            "facts": 0,
+            "id": "q24-37",
+            "question": "كيف جمع هؤلاء الرجال بين التجارة وذكر الله؟"
+          },
+          "verses": [
+            {
+              "label": "24:37",
+              "seconds": 34.985,
+              "text": "رِجَالٌ لَّا تُلْهِيهِمْ تِجَـٰرَةٌ وَلَا بَيْعٌ عَن ذِكْرِ ٱللَّهِ وَإِقَامِ ٱلصَّلَوٰةِ وَإِيتَآءِ ٱلزَّكَوٰةِ ۙ يَخَافُونَ يَوْمًا تَتَقَلَّبُ فِيهِ ٱلْقُلُوبُ وَٱلْأَبْصَـٰرُ",
+              "words": 23
+            }
+          ],
+          "video": {
+            "audio_codec": "aac",
+            "audio_duration_seconds": 72.949,
+            "audio_segments": {
+              "closing": {
+                "end": 72.949,
+                "start": 66.418
+              },
+              "hook": {
+                "end": 7.091,
+                "start": 0.0
+              },
+              "talk-1": {
+                "end": 12.582,
+                "start": 7.091
+              },
+              "talk-2": {
+                "end": 66.418,
+                "start": 47.567
+              },
+              "verse-1": {
+                "end": 47.567,
+                "start": 12.582
+              }
+            },
+            "commentary_pages": {
+              "closing": 2,
+              "hook": 3,
+              "talk-1": 2,
+              "talk-2": 6
+            },
+            "commentary_style": "captions",
+            "dim_strength": 0.3,
+            "duration_seconds": 72.967,
+            "file_size_bytes": 23957689,
+            "font_source": {
+              "license": "SIL Open Font License 1.1",
+              "license_url": "https://scripts.sil.org/OFL",
+              "name": "Noto Arabic font package",
+              "path": "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf"
+            },
+            "fps": 30.0,
+            "height": 1920,
+            "padding_seconds": 0,
+            "path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/final_output.mp4",
+            "recitation_total_seconds": 34.985,
+            "sha256_ready": true,
+            "target_duration_met": true,
+            "tts_word_timing": {
+              "closing": "estimated",
+              "hook": "estimated",
+              "talk-1": "estimated",
+              "talk-2": "estimated"
+            },
+            "valid": true,
+            "verse_count": 1,
+            "video_codec": "h264",
+            "width": 1080
+          }
+        },
+        "status": "validated"
+      },
+      "verse_key": "topic:q24-37",
+      "video_path": "/home/runner/work/Quran-Cinematic-AI-Factory/Quran-Cinematic-AI-Factory/output/final_output.mp4",
+      "video_sha256": "0ebcbed9c35696e77cf66e353c890d68604317315b77a3056057b7d17db31f48",
+      "visual_plan": {
+        "opening": {
+          "shots": [
+            {
+              "elements": [
+                {
+                  "animation": "none",
+                  "position": "center",
+                  "size": "medium",
+                  "type": "scale"
+                }
+              ],
+              "image_prompt": "A busy marketplace seen from a distance, blurred movement of people, soft morning sunlight filtering through, a single stationary scale in the foreground.",
+              "mood": "calm",
+              "stock_query": "busy marketplace blurred"
+            }
+          ]
+        },
+        "scenes": [
+          {
+            "elements": [
+              {
+                "animation": "pulse",
+                "position": "center",
+                "size": "medium",
+                "type": "light_rays"
+              }
+            ],
+            "image_prompt": "A quiet corner of a room with a wooden table, a single ray of light hitting a plain surface, dust particles dancing in the air.",
+            "mood": "calm",
+            "stock_query": "light ray interior",
+            "text_span": "تأمل في حال",
+            "word_start": 0
+          },
+          {
+            "elements": [
+              {
+                "animation": "none",
+                "position": "center",
+                "size": "medium",
+                "type": "hands"
+              }
+            ],
+            "image_prompt": "A close up of a person's hands resting peacefully on a table, no work being done, soft focus background of a window.",
+            "mood": "day",
+            "stock_query": "hands resting table",
+            "text_span": "لا تشغلهم صفقات",
+            "word_start": 8
+          },
+          {
+            "elements": [
+              {
+                "animation": "none",
+                "position": "right",
+                "size": "medium",
+                "type": "tree"
+              }
+            ],
+            "image_prompt": "A view of a vast horizon at sunset, the sky shifting colors from orange to deep blue, a single tree silhouette on the edge.",
+            "mood": "warm",
+            "stock_query": "sunset horizon tree",
+            "text_span": "لأن قلوبهم خائفة",
+            "word_start": 19
+          },
+          {
+            "elements": [
+              {
+                "animation": "float",
+                "position": "center",
+                "size": "medium",
+                "type": "wave"
+              }
+            ],
+            "image_prompt": "A calm lake reflecting the sky, ripples moving slowly towards the shore, a sense of stillness and depth.",
+            "mood": "calm",
+            "stock_query": "calm lake reflection",
+            "text_span": "فاستقر في يقينهم",
+            "word_start": 31
+          }
+        ],
+        "visual_theme": "soft morning light, minimalist interior, calm atmosphere, neutral tones"
+      }
     }
   ],
   "version": 1
